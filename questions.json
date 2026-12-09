@@ -1,0 +1,2832 @@
+[
+  {
+    "name": "Chợ quê thông thái",
+    "emoji": "🛍️",
+    "questions": [
+      {
+        "q": "Sổ bán hàng ghi số 4 305 218. Bạn An nói chữ số 3 có giá trị 3 000. Em phát hiện điều gì?",
+        "a": [
+          "An đúng",
+          "Chữ số 3 có giá trị 300 000",
+          "Chữ số 3 có giá trị 30 000"
+        ],
+        "right": 1,
+        "why": [
+          "Hãy tách số thành ba lớp: 4 | 305 | 218 rồi xác định hàng của chữ số 3.",
+          "Chính xác! Chữ số 3 ở hàng trăm nghìn nên có giá trị 300 000.",
+          "30 000 là giá trị của chữ số ở hàng chục nghìn. Hãy đếm lại từ phải sang trái."
+        ],
+        "level": "Cơ bản",
+        "steps": "Bước 1 – Nhận diện: Viết hoặc tách số theo từng lớp, sau đó xác định hàng của chữ số được hỏi từ phải sang trái.\nBước 2 – Thực hiện: Chữ số 3 ở hàng trăm nghìn nên có giá trị 300 000.\nBước 3 – Kiểm tra: Giá trị của chữ số bằng chính chữ số đó nhân với giá trị của hàng; kiểm tra lại vị trí của chữ số.\nKết luận: Chữ số 3 có giá trị 300 000.",
+        "mistake": "Lỗi thường gặp: nhầm hàng nghìn với hàng chục nghìn hoặc hàng trăm nghìn; nhớ đếm các hàng từ phải sang trái.",
+        "tip": "HÀNG VÀ LỚP: Từ phải qua trái là đơn vị, chục, trăm | nghìn, chục nghìn, trăm nghìn | triệu…",
+        "id": "LS4-01-01",
+        "topic": "Số tự nhiên, hàng và lớp"
+      },
+      {
+        "q": "Bản ghi 684 520 được làm tròn đến hàng trăm nghìn thành 600 000. Kết quả đúng là gì?",
+        "a": [
+          "600 000",
+          "680 000",
+          "700 000"
+        ],
+        "right": 2,
+        "why": [
+          "Hãy xem chữ số hàng chục nghìn: số 8 làm tròn lên hay xuống?",
+          "Đây là làm tròn đến hàng chục nghìn, không phải hàng trăm nghìn.",
+          "Chính xác! 8 ở hàng chục nghìn nên 6 trăm nghìn tăng thành 7 trăm nghìn."
+        ],
+        "level": "Cơ bản",
+        "steps": "Bước 1 – Nhận diện: Xác định hàng cần làm tròn được nêu trong đề, rồi tìm chữ số ở hàng ngay bên phải.\nBước 2 – Thực hiện: 8 ở hàng chục nghìn nên 6 trăm nghìn tăng thành 7 trăm nghìn.\nBước 3 – Kiểm tra: Áp dụng quy tắc: chữ số bên phải từ 0 đến 4 thì giữ nguyên; từ 5 đến 9 thì tăng hàng làm tròn thêm 1. Các chữ số ở phía sau thay bằng 0.\nKết luận: 700 000.",
+        "mistake": "Lỗi thường gặp: nhìn nhầm sang hàng chục hoặc hàng đơn vị, hoặc quên đổi các chữ số phía sau hàng làm tròn thành 0.",
+        "tip": "LÀM TRÒN: Nhìn một hàng bên phải → 0–4 giữ, 5–9 tăng → đổi các hàng phía sau thành 0.",
+        "id": "LS4-01-02",
+        "topic": "Số tự nhiên, hàng và lớp"
+      },
+      {
+        "q": "Cần xếp số 900 050 và 899 999 từ bé đến lớn. Cách nào đúng?",
+        "a": [
+          "899 999; 900 050",
+          "900 050; 899 999",
+          "Hai số bằng nhau"
+        ],
+        "right": 0,
+        "why": [
+          "Giỏi lắm! So sánh từ hàng lớn nhất: 8 trăm nghìn < 9 trăm nghìn.",
+          "Em đang so sánh các chữ số cuối. Hãy bắt đầu từ hàng trăm nghìn.",
+          "Hai số có chữ số khác nhau ở hàng trăm nghìn nên không thể bằng nhau."
+        ],
+        "level": "Cơ bản",
+        "steps": "Bước 1 – Nhận diện: Viết các số thẳng hàng và bắt đầu so sánh từ hàng có giá trị lớn nhất.\nBước 2 – Thực hiện: So sánh từ hàng lớn nhất: 8 trăm nghìn < 9 trăm nghìn.\nBước 3 – Kiểm tra: Ở hàng đầu tiên có chữ số khác nhau, số có chữ số lớn hơn thì lớn hơn; từ đó sắp xếp đúng thứ tự yêu cầu.\nKết luận: 899 999; 900 050.",
+        "mistake": "Lỗi thường gặp: chỉ nhìn những chữ số ở cuối số hoặc đảo thứ tự từ bé đến lớn.",
+        "tip": "SO SÁNH SỐ: So sánh số chữ số trước; nếu bằng nhau, so sánh từng hàng từ trái sang phải.",
+        "id": "LS4-01-03",
+        "topic": "Số tự nhiên, hàng và lớp"
+      },
+      {
+        "q": "Một phiếu số liệu của chợ ghi 507 040. Chữ số 7 thuộc hàng nào?",
+        "a": [
+          "Hàng nghìn",
+          "Hàng chục nghìn",
+          "Hàng trăm"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! 507 040 có chữ số 7 ở hàng nghìn.",
+          "Chữ số hàng chục nghìn là 0. Hãy tách 507 | 040.",
+          "Chữ số hàng trăm là 0. Hãy đếm lại các vị trí."
+        ],
+        "level": "Cơ bản",
+        "steps": "Bước 1 – Nhận diện: Viết hoặc tách số theo từng lớp, sau đó xác định hàng của chữ số được hỏi từ phải sang trái.\nBước 2 – Thực hiện: 507 040 có chữ số 7 ở hàng nghìn.\nBước 3 – Kiểm tra: Giá trị của chữ số bằng chính chữ số đó nhân với giá trị của hàng; kiểm tra lại vị trí của chữ số.\nKết luận: Hàng nghìn.",
+        "mistake": "Lỗi thường gặp: nhầm hàng nghìn với hàng chục nghìn hoặc hàng trăm nghìn; nhớ đếm các hàng từ phải sang trái.",
+        "tip": "HÀNG VÀ LỚP: Từ phải qua trái là đơn vị, chục, trăm | nghìn, chục nghìn, trăm nghìn | triệu…",
+        "id": "LS4-01-04",
+        "topic": "Số tự nhiên, hàng và lớp"
+      },
+      {
+        "q": "Một bảng thống kê minh họa tại chợ ghi 2 142 719 lượt mua bán. Chữ số 1 ở hàng trăm nghìn có giá trị bao nhiêu?",
+        "a": [
+          "10 000",
+          "1",
+          "100 000"
+        ],
+        "right": 2,
+        "why": [
+          "💡 Em đã nhân với 10 000, ứng với hàng chục nghìn.",
+          "💡 Chữ số và giá trị chữ số là hai khái niệm khác nhau.",
+          "✅ Hàng trăm nghìn có giá trị bằng chữ số × 100 000 = 100 000."
+        ],
+        "level": "Cơ bản",
+        "steps": "Bước 1 – Nhận diện: Viết hoặc tách số theo từng lớp, sau đó xác định hàng của chữ số được hỏi từ phải sang trái.\nBước 2 – Thực hiện: Hàng trăm nghìn có giá trị bằng chữ số × 100 000 = 100 000.\nBước 3 – Kiểm tra: Giá trị của chữ số bằng chính chữ số đó nhân với giá trị của hàng; kiểm tra lại vị trí của chữ số.\nKết luận: 100 000.",
+        "mistake": "Lỗi thường gặp: nhầm hàng nghìn với hàng chục nghìn hoặc hàng trăm nghìn; nhớ đếm các hàng từ phải sang trái.",
+        "tip": "HÀNG VÀ LỚP: Từ phải qua trái là đơn vị, chục, trăm | nghìn, chục nghìn, trăm nghìn | triệu…",
+        "id": "LS4-01-05",
+        "topic": "Số tự nhiên, hàng và lớp"
+      },
+      {
+        "q": "Một bản báo cáo ghi 137 349 lượt hàng. Làm tròn đến hàng chục nghìn được số nào?",
+        "a": [
+          "140 000",
+          "130 000",
+          "137 000"
+        ],
+        "right": 0,
+        "why": [
+          "✅ Xem chữ số hàng nghìn rồi làm tròn đến hàng chục nghìn: 140 000.",
+          "💡 Em có thể đã bỏ qua quy tắc nếu chữ số bên phải từ 5 trở lên.",
+          "💡 Đây có thể là làm tròn đến hàng nghìn, không phải hàng chục nghìn."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1 – Nhận diện: Xác định hàng cần làm tròn được nêu trong đề, rồi tìm chữ số ở hàng ngay bên phải.\nBước 2 – Thực hiện: Xem chữ số hàng nghìn rồi làm tròn đến hàng chục nghìn: 140 000.\nBước 3 – Kiểm tra: Áp dụng quy tắc: chữ số bên phải từ 0 đến 4 thì giữ nguyên; từ 5 đến 9 thì tăng hàng làm tròn thêm 1. Các chữ số ở phía sau thay bằng 0.\nKết luận: 140 000.",
+        "mistake": "Lỗi thường gặp: nhìn nhầm sang hàng chục hoặc hàng đơn vị, hoặc quên đổi các chữ số phía sau hàng làm tròn thành 0.",
+        "tip": "LÀM TRÒN: Nhìn một hàng bên phải → 0–4 giữ, 5–9 tăng → đổi các hàng phía sau thành 0.",
+        "id": "LS4-01-06",
+        "topic": "Số tự nhiên, hàng và lớp"
+      },
+      {
+        "q": "Ở một hội chợ giả định, quầy A ghi 602 826 sản phẩm, quầy B ghi 602 806 sản phẩm. Sau đó quầy A nhập thêm 25 sản phẩm. Quầy A nhiều hơn quầy B bao nhiêu sản phẩm?",
+        "a": [
+          "45 sản phẩm",
+          "20 sản phẩm",
+          "25 sản phẩm"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Sau khi nhập thêm, chênh lệch là 20 + 25 = 45 sản phẩm.",
+          "Cần làm đúng thứ tự các bước: Ban đầu quầy A nhiều hơn quầy B 602 826 − 602 806 = 20 sản phẩm. Sau khi nhập thêm, chênh lệch là 20 + 25 = 45 sản phẩm.",
+          "Thử tính lại và kiểm tra đơn vị: Sau khi nhập thêm, chênh lệch là 20 + 25 = 45 sản phẩm."
+        ],
+        "level": "Vận dụng",
+        "steps": "Bước 1: Ban đầu quầy A nhiều hơn quầy B 602 826 − 602 806 = 20 sản phẩm.\nBước 2: Sau khi nhập thêm, chênh lệch là 20 + 25 = 45 sản phẩm.\nKết luận: 45 sản phẩm.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "SO SÁNH VÀ TÍNH CHÊNH LỆCH: Tìm chênh lệch ban đầu rồi xét sự thay đổi.",
+        "id": "LS4-01-07",
+        "topic": "Số tự nhiên, hàng và lớp"
+      },
+      {
+        "q": "Sổ kho ghi số 308 029. Số đó gồm bao nhiêu nghìn đầy đủ?",
+        "a": [
+          "29 nghìn",
+          "308 029 nghìn",
+          "308 nghìn"
+        ],
+        "right": 2,
+        "why": [
+          "💡 Đây là phần còn lại sau khi tách nghìn.",
+          "💡 Đây là số lượng đơn vị, không phải số nghìn đầy đủ.",
+          "✅ Vì 308 029 = 308 × 1 000 + 29, số nghìn đầy đủ là 308."
+        ],
+        "level": "Cơ bản",
+        "steps": "Bước 1 – Nhận diện: Tách số đã cho thành số nghìn tròn và phần còn lại nhỏ hơn 1 000.\nBước 2 – Thực hiện: Vì 308 029 = 308 × 1 000 + 29, số nghìn đầy đủ là 308.\nBước 3 – Kiểm tra: Số nghìn đầy đủ chính là số lần có đủ 1 000; không tính phần lẻ còn lại.\nKết luận: 308 nghìn.",
+        "mistake": "Lỗi thường gặp: đọc cả ba chữ số cuối thành phần nghìn, hoặc làm tròn thay vì chỉ lấy số nghìn đầy đủ.",
+        "tip": "ĐẾM NGHÌN ĐẦY ĐỦ: Chia số thành lớp nghìn | lớp đơn vị; lấy phần phía trước ba chữ số cuối.",
+        "id": "LS4-01-08",
+        "topic": "Số tự nhiên, hàng và lớp"
+      },
+      {
+        "q": "Hai quầy chợ ghi lần lượt 108 936 và 100 860 sản phẩm. Quầy thứ nhất nhiều hơn bao nhiêu?",
+        "a": [
+          "8 076",
+          "209 796",
+          "-8 076"
+        ],
+        "right": 0,
+        "why": [
+          "✅ Lấy 108 936 − 100 860 = 8 076.",
+          "💡 Em đã cộng thay vì tìm hiệu.",
+          "💡 Lấy số lớn trừ số nhỏ để được số lượng chênh lệch."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1 – Nhận diện: Xác định số lượng ở hai quầy. Bài hỏi số nhiều hơn nên cần tìm hiệu của hai số.\nBước 2 – Thực hiện: Lấy 108 936 − 100 860 = 8 076.\nBước 3 – Kiểm tra: Kiểm tra bằng phép cộng: số ít hơn cộng phần chênh lệch phải bằng số nhiều hơn.\nKết luận: 8 076.",
+        "mistake": "Lỗi thường gặp: cộng hai số khi đề hỏi “nhiều hơn bao nhiêu”; phải lấy số lớn trừ số bé.",
+        "tip": "HỎI HƠN BAO NHIÊU → lấy số lớn trừ số bé; lấy hiệu cộng lại để kiểm tra.",
+        "id": "LS4-01-09",
+        "topic": "Số tự nhiên, hàng và lớp"
+      },
+      {
+        "q": "Một kho ghi nhận 416 355 kiện hàng (số liệu giả định), sau đó nhập thêm 17 200 kiện. Làm tròn tổng số kiện đến hàng chục nghìn được số nào?",
+        "a": [
+          "430 000",
+          "420 000",
+          "440 000"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Làm tròn 433 555 đến hàng chục nghìn: xét chữ số hàng nghìn là 3 nên được 430 000.",
+          "Cần làm đúng thứ tự các bước: Tổng số kiện là 416 355 + 17 200 = 433 555. Làm tròn 433 555 đến hàng chục nghìn: xét chữ số hàng nghìn là 3 nên được 430 000.",
+          "Thử tính lại và kiểm tra đơn vị: Làm tròn 433 555 đến hàng chục nghìn: xét chữ số hàng nghìn là 3 nên được 430 000."
+        ],
+        "level": "Vận dụng",
+        "steps": "Bước 1: Tổng số kiện là 416 355 + 17 200 = 433 555.\nBước 2: Làm tròn 433 555 đến hàng chục nghìn: xét chữ số hàng nghìn là 3 nên được 430 000.\nKết luận: 430 000.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "LÀM TRÒN: Phải tính số thực tế trước, sau đó mới làm tròn.",
+        "id": "LS4-01-10",
+        "topic": "Số tự nhiên, hàng và lớp"
+      },
+      {
+        "q": "Một bảng thống kê minh họa tại chợ ghi 2 742 719 lượt mua bán. Chữ số 7 ở hàng trăm nghìn có giá trị bao nhiêu?",
+        "a": [
+          "70 000",
+          "7",
+          "700 000"
+        ],
+        "right": 2,
+        "why": [
+          "💡 Em đã nhân với 10 000, ứng với hàng chục nghìn.",
+          "💡 Chữ số và giá trị chữ số là hai khái niệm khác nhau.",
+          "✅ Hàng trăm nghìn có giá trị bằng chữ số × 100 000 = 700 000."
+        ],
+        "level": "Cơ bản",
+        "steps": "Bước 1 – Nhận diện: Viết hoặc tách số theo từng lớp, sau đó xác định hàng của chữ số được hỏi từ phải sang trái.\nBước 2 – Thực hiện: Hàng trăm nghìn có giá trị bằng chữ số × 100 000 = 700 000.\nBước 3 – Kiểm tra: Giá trị của chữ số bằng chính chữ số đó nhân với giá trị của hàng; kiểm tra lại vị trí của chữ số.\nKết luận: 700 000.",
+        "mistake": "Lỗi thường gặp: nhầm hàng nghìn với hàng chục nghìn hoặc hàng trăm nghìn; nhớ đếm các hàng từ phải sang trái.",
+        "tip": "HÀNG VÀ LỚP: Từ phải qua trái là đơn vị, chục, trăm | nghìn, chục nghìn, trăm nghìn | triệu…",
+        "id": "LS4-01-11",
+        "topic": "Số tự nhiên, hàng và lớp"
+      },
+      {
+        "q": "Một bản báo cáo ghi 241 443 lượt hàng. Làm tròn đến hàng chục nghìn được số nào?",
+        "a": [
+          "240 000",
+          "250 000",
+          "241 000"
+        ],
+        "right": 0,
+        "why": [
+          "✅ Xem chữ số hàng nghìn rồi làm tròn đến hàng chục nghìn: 240 000.",
+          "💡 Em có thể đã bỏ qua quy tắc nếu chữ số bên phải từ 5 trở lên.",
+          "💡 Đây có thể là làm tròn đến hàng nghìn, không phải hàng chục nghìn."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1 – Nhận diện: Xác định hàng cần làm tròn được nêu trong đề, rồi tìm chữ số ở hàng ngay bên phải.\nBước 2 – Thực hiện: Xem chữ số hàng nghìn rồi làm tròn đến hàng chục nghìn: 240 000.\nBước 3 – Kiểm tra: Áp dụng quy tắc: chữ số bên phải từ 0 đến 4 thì giữ nguyên; từ 5 đến 9 thì tăng hàng làm tròn thêm 1. Các chữ số ở phía sau thay bằng 0.\nKết luận: 240 000.",
+        "mistake": "Lỗi thường gặp: nhìn nhầm sang hàng chục hoặc hàng đơn vị, hoặc quên đổi các chữ số phía sau hàng làm tròn thành 0.",
+        "tip": "LÀM TRÒN: Nhìn một hàng bên phải → 0–4 giữ, 5–9 tăng → đổi các hàng phía sau thành 0.",
+        "id": "LS4-01-12",
+        "topic": "Số tự nhiên, hàng và lớp"
+      },
+      {
+        "q": "Trong một bài toán giả định, kho A có 611 304 hộp hàng. Kho B ít hơn kho A 18 250 hộp. Cả hai kho có tất cả bao nhiêu hộp?",
+        "a": [
+          "1 204 358 hộp",
+          "1 222 608 hộp",
+          "593 054 hộp"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Cả hai kho có 611 304 + 593 054 = 1 204 358 hộp.",
+          "Cần làm đúng thứ tự các bước: Kho B có 611 304 − 18 250 = 593 054 hộp. Cả hai kho có 611 304 + 593 054 = 1 204 358 hộp.",
+          "Thử tính lại và kiểm tra đơn vị: Cả hai kho có 611 304 + 593 054 = 1 204 358 hộp."
+        ],
+        "level": "Vận dụng",
+        "steps": "Bước 1: Kho B có 611 304 − 18 250 = 593 054 hộp.\nBước 2: Cả hai kho có 611 304 + 593 054 = 1 204 358 hộp.\nKết luận: 1 204 358 hộp.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "BÀI TOÁN HAI BƯỚC: Tìm số của kho thứ hai trước khi cộng.",
+        "id": "LS4-01-13",
+        "topic": "Số tự nhiên, hàng và lớp"
+      },
+      {
+        "q": "Sổ kho ghi số 314 047. Số đó gồm bao nhiêu nghìn đầy đủ?",
+        "a": [
+          "47 nghìn",
+          "314 047 nghìn",
+          "314 nghìn"
+        ],
+        "right": 2,
+        "why": [
+          "💡 Đây là phần còn lại sau khi tách nghìn.",
+          "💡 Đây là số lượng đơn vị, không phải số nghìn đầy đủ.",
+          "✅ Vì 314 047 = 314 × 1 000 + 47, số nghìn đầy đủ là 314."
+        ],
+        "level": "Cơ bản",
+        "steps": "Bước 1 – Nhận diện: Tách số đã cho thành số nghìn tròn và phần còn lại nhỏ hơn 1 000.\nBước 2 – Thực hiện: Vì 314 047 = 314 × 1 000 + 47, số nghìn đầy đủ là 314.\nBước 3 – Kiểm tra: Số nghìn đầy đủ chính là số lần có đủ 1 000; không tính phần lẻ còn lại.\nKết luận: 314 nghìn.",
+        "mistake": "Lỗi thường gặp: đọc cả ba chữ số cuối thành phần nghìn, hoặc làm tròn thay vì chỉ lấy số nghìn đầy đủ.",
+        "tip": "ĐẾM NGHÌN ĐẦY ĐỦ: Chia số thành lớp nghìn | lớp đơn vị; lấy phần phía trước ba chữ số cuối.",
+        "id": "LS4-01-14",
+        "topic": "Số tự nhiên, hàng và lớp"
+      },
+      {
+        "q": "Hai quầy chợ ghi lần lượt 116 340 và 105 150 sản phẩm. Quầy thứ nhất nhiều hơn bao nhiêu?",
+        "a": [
+          "11 190",
+          "221 490",
+          "-11 190"
+        ],
+        "right": 0,
+        "why": [
+          "✅ Lấy 116 340 − 105 150 = 11 190.",
+          "💡 Em đã cộng thay vì tìm hiệu.",
+          "💡 Lấy số lớn trừ số nhỏ để được số lượng chênh lệch."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1 – Nhận diện: Xác định số lượng ở hai quầy. Bài hỏi số nhiều hơn nên cần tìm hiệu của hai số.\nBước 2 – Thực hiện: Lấy 116 340 − 105 150 = 11 190.\nBước 3 – Kiểm tra: Kiểm tra bằng phép cộng: số ít hơn cộng phần chênh lệch phải bằng số nhiều hơn.\nKết luận: 11 190.",
+        "mistake": "Lỗi thường gặp: cộng hai số khi đề hỏi “nhiều hơn bao nhiêu”; phải lấy số lớn trừ số bé.",
+        "tip": "HỎI HƠN BAO NHIÊU → lấy số lớn trừ số bé; lấy hiệu cộng lại để kiểm tra.",
+        "id": "LS4-01-15",
+        "topic": "Số tự nhiên, hàng và lớp"
+      },
+      {
+        "q": "Một báo cáo minh họa có 435 981 lượt. Sau kiểm tra, người ta bỏ 65 000 lượt bị ghi trùng. Làm tròn số lượt còn lại đến hàng trăm nghìn được bao nhiêu?",
+        "a": [
+          "400 000",
+          "300 000",
+          "500 000"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Xét hàng chục nghìn của 370 981 là 7, nên làm tròn đến hàng trăm nghìn thành 400 000.",
+          "Cần làm đúng thứ tự các bước: Số lượt còn lại là 435 981 − 65 000 = 370 981. Xét hàng chục nghìn của 370 981 là 7, nên làm tròn đến hàng trăm nghìn thành 400 000.",
+          "Thử tính lại và kiểm tra đơn vị: Xét hàng chục nghìn của 370 981 là 7, nên làm tròn đến hàng trăm nghìn thành 400 000."
+        ],
+        "level": "Vận dụng",
+        "steps": "Bước 1: Số lượt còn lại là 435 981 − 65 000 = 370 981.\nBước 2: Xét hàng chục nghìn của 370 981 là 7, nên làm tròn đến hàng trăm nghìn thành 400 000.\nKết luận: 400 000.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "LÀM TRÒN THEO HAI BƯỚC: Điều chỉnh số liệu xong rồi mới làm tròn.",
+        "id": "LS4-01-16",
+        "topic": "Số tự nhiên, hàng và lớp"
+      },
+      {
+        "q": "Một bảng thống kê minh họa tại chợ ghi 2 542 719 lượt mua bán. Chữ số 5 ở hàng trăm nghìn có giá trị bao nhiêu?",
+        "a": [
+          "50 000",
+          "5",
+          "500 000"
+        ],
+        "right": 2,
+        "why": [
+          "💡 Em đã nhân với 10 000, ứng với hàng chục nghìn.",
+          "💡 Chữ số và giá trị chữ số là hai khái niệm khác nhau.",
+          "✅ Hàng trăm nghìn có giá trị bằng chữ số × 100 000 = 500 000."
+        ],
+        "level": "Cơ bản",
+        "steps": "Bước 1 – Nhận diện: Viết hoặc tách số theo từng lớp, sau đó xác định hàng của chữ số được hỏi từ phải sang trái.\nBước 2 – Thực hiện: Hàng trăm nghìn có giá trị bằng chữ số × 100 000 = 500 000.\nBước 3 – Kiểm tra: Giá trị của chữ số bằng chính chữ số đó nhân với giá trị của hàng; kiểm tra lại vị trí của chữ số.\nKết luận: 500 000.",
+        "mistake": "Lỗi thường gặp: nhầm hàng nghìn với hàng chục nghìn hoặc hàng trăm nghìn; nhớ đếm các hàng từ phải sang trái.",
+        "tip": "HÀNG VÀ LỚP: Từ phải qua trái là đơn vị, chục, trăm | nghìn, chục nghìn, trăm nghìn | triệu…",
+        "id": "LS4-01-17",
+        "topic": "Số tự nhiên, hàng và lớp"
+      },
+      {
+        "q": "Một bản báo cáo ghi 345 537 lượt hàng. Làm tròn đến hàng chục nghìn được số nào?",
+        "a": [
+          "350 000",
+          "340 000",
+          "346 000"
+        ],
+        "right": 0,
+        "why": [
+          "✅ Xem chữ số hàng nghìn rồi làm tròn đến hàng chục nghìn: 350 000.",
+          "💡 Em có thể đã bỏ qua quy tắc nếu chữ số bên phải từ 5 trở lên.",
+          "💡 Đây có thể là làm tròn đến hàng nghìn, không phải hàng chục nghìn."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1 – Nhận diện: Xác định hàng cần làm tròn được nêu trong đề, rồi tìm chữ số ở hàng ngay bên phải.\nBước 2 – Thực hiện: Xem chữ số hàng nghìn rồi làm tròn đến hàng chục nghìn: 350 000.\nBước 3 – Kiểm tra: Áp dụng quy tắc: chữ số bên phải từ 0 đến 4 thì giữ nguyên; từ 5 đến 9 thì tăng hàng làm tròn thêm 1. Các chữ số ở phía sau thay bằng 0.\nKết luận: 350 000.",
+        "mistake": "Lỗi thường gặp: nhìn nhầm sang hàng chục hoặc hàng đơn vị, hoặc quên đổi các chữ số phía sau hàng làm tròn thành 0.",
+        "tip": "LÀM TRÒN: Nhìn một hàng bên phải → 0–4 giữ, 5–9 tăng → đổi các hàng phía sau thành 0.",
+        "id": "LS4-01-18",
+        "topic": "Số tự nhiên, hàng và lớp"
+      },
+      {
+        "q": "Hai tổ thu gom giấy vụn (số liệu giả định): tổ A có 619 782 g, tổ B có 619 764 g. Tổ B nhận thêm 30 g. Tổ nào có nhiều hơn và nhiều hơn bao nhiêu?",
+        "a": [
+          "Tổ B nhiều hơn 12 g",
+          "Tổ A nhiều hơn 18 g",
+          "Hai tổ bằng nhau"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Sau khi B nhận thêm 30 g, B nhiều hơn A: 30 − 18 = 12 g.",
+          "Cần làm đúng thứ tự các bước: Ban đầu A nhiều hơn B: 619 782 − 619 764 = 18 g. Sau khi B nhận thêm 30 g, B nhiều hơn A: 30 − 18 = 12 g.",
+          "Thử tính lại và kiểm tra đơn vị: Sau khi B nhận thêm 30 g, B nhiều hơn A: 30 − 18 = 12 g."
+        ],
+        "level": "Vận dụng",
+        "steps": "Bước 1: Ban đầu A nhiều hơn B: 619 782 − 619 764 = 18 g.\nBước 2: Sau khi B nhận thêm 30 g, B nhiều hơn A: 30 − 18 = 12 g.\nKết luận: Tổ B nhiều hơn 12 g.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "SO SÁNH SAU THAY ĐỔI: Kiểm tra bên nào nhiều hơn ở thời điểm cuối.",
+        "id": "LS4-01-19",
+        "topic": "Số tự nhiên, hàng và lớp"
+      },
+      {
+        "q": "Sổ kho ghi số 320 065. Số đó gồm bao nhiêu nghìn đầy đủ?",
+        "a": [
+          "65 nghìn",
+          "320 065 nghìn",
+          "320 nghìn"
+        ],
+        "right": 2,
+        "why": [
+          "💡 Đây là phần còn lại sau khi tách nghìn.",
+          "💡 Đây là số lượng đơn vị, không phải số nghìn đầy đủ.",
+          "✅ Vì 320 065 = 320 × 1 000 + 65, số nghìn đầy đủ là 320."
+        ],
+        "level": "Cơ bản",
+        "steps": "Bước 1 – Nhận diện: Tách số đã cho thành số nghìn tròn và phần còn lại nhỏ hơn 1 000.\nBước 2 – Thực hiện: Vì 320 065 = 320 × 1 000 + 65, số nghìn đầy đủ là 320.\nBước 3 – Kiểm tra: Số nghìn đầy đủ chính là số lần có đủ 1 000; không tính phần lẻ còn lại.\nKết luận: 320 nghìn.",
+        "mistake": "Lỗi thường gặp: đọc cả ba chữ số cuối thành phần nghìn, hoặc làm tròn thay vì chỉ lấy số nghìn đầy đủ.",
+        "tip": "ĐẾM NGHÌN ĐẦY ĐỦ: Chia số thành lớp nghìn | lớp đơn vị; lấy phần phía trước ba chữ số cuối.",
+        "id": "LS4-01-20",
+        "topic": "Số tự nhiên, hàng và lớp"
+      },
+      {
+        "q": "Hai quầy chợ ghi lần lượt 123 744 và 109 440 sản phẩm. Quầy thứ nhất nhiều hơn bao nhiêu?",
+        "a": [
+          "14 304",
+          "233 184",
+          "-14 304"
+        ],
+        "right": 0,
+        "why": [
+          "✅ Lấy 123 744 − 109 440 = 14 304.",
+          "💡 Em đã cộng thay vì tìm hiệu.",
+          "💡 Lấy số lớn trừ số nhỏ để được số lượng chênh lệch."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1 – Nhận diện: Xác định số lượng ở hai quầy. Bài hỏi số nhiều hơn nên cần tìm hiệu của hai số.\nBước 2 – Thực hiện: Lấy 123 744 − 109 440 = 14 304.\nBước 3 – Kiểm tra: Kiểm tra bằng phép cộng: số ít hơn cộng phần chênh lệch phải bằng số nhiều hơn.\nKết luận: 14 304.",
+        "mistake": "Lỗi thường gặp: cộng hai số khi đề hỏi “nhiều hơn bao nhiêu”; phải lấy số lớn trừ số bé.",
+        "tip": "HỎI HƠN BAO NHIÊU → lấy số lớn trừ số bé; lấy hiệu cộng lại để kiểm tra.",
+        "id": "LS4-01-21",
+        "topic": "Số tự nhiên, hàng và lớp"
+      },
+      {
+        "q": "Một bảng thống kê giả định ghi 455 607 lượt, sau đó bổ sung thêm 49 000 lượt. Nếu làm tròn số mới đến hàng trăm nghìn, kết quả là bao nhiêu?",
+        "a": [
+          "500 000",
+          "400 000",
+          "600 000"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Làm tròn đến hàng trăm nghìn: hàng chục nghìn là 0, nên được 500 000.",
+          "Cần làm đúng thứ tự các bước: Cộng số lượt: 455 607 + 49 000 = 504 607. Làm tròn đến hàng trăm nghìn: hàng chục nghìn là 0, nên được 500 000.",
+          "Thử tính lại và kiểm tra đơn vị: Làm tròn đến hàng trăm nghìn: hàng chục nghìn là 0, nên được 500 000."
+        ],
+        "level": "Vận dụng",
+        "steps": "Bước 1: Cộng số lượt: 455 607 + 49 000 = 504 607.\nBước 2: Làm tròn đến hàng trăm nghìn: hàng chục nghìn là 0, nên được 500 000.\nKết luận: 500 000.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "THỨ TỰ THỰC HIỆN: Cộng số liệu trước, làm tròn sau.",
+        "id": "LS4-01-22",
+        "topic": "Số tự nhiên, hàng và lớp"
+      },
+      {
+        "q": "Một bảng thống kê minh họa tại chợ ghi 2 342 719 lượt mua bán. Chữ số 3 ở hàng trăm nghìn có giá trị bao nhiêu?",
+        "a": [
+          "30 000",
+          "3",
+          "300 000"
+        ],
+        "right": 2,
+        "why": [
+          "💡 Em đã nhân với 10 000, ứng với hàng chục nghìn.",
+          "💡 Chữ số và giá trị chữ số là hai khái niệm khác nhau.",
+          "✅ Hàng trăm nghìn có giá trị bằng chữ số × 100 000 = 300 000."
+        ],
+        "level": "Cơ bản",
+        "steps": "Bước 1 – Nhận diện: Viết hoặc tách số theo từng lớp, sau đó xác định hàng của chữ số được hỏi từ phải sang trái.\nBước 2 – Thực hiện: Hàng trăm nghìn có giá trị bằng chữ số × 100 000 = 300 000.\nBước 3 – Kiểm tra: Giá trị của chữ số bằng chính chữ số đó nhân với giá trị của hàng; kiểm tra lại vị trí của chữ số.\nKết luận: 300 000.",
+        "mistake": "Lỗi thường gặp: nhầm hàng nghìn với hàng chục nghìn hoặc hàng trăm nghìn; nhớ đếm các hàng từ phải sang trái.",
+        "tip": "HÀNG VÀ LỚP: Từ phải qua trái là đơn vị, chục, trăm | nghìn, chục nghìn, trăm nghìn | triệu…",
+        "id": "LS4-01-23",
+        "topic": "Số tự nhiên, hàng và lớp"
+      },
+      {
+        "q": "Một bản báo cáo ghi 449 631 lượt hàng. Làm tròn đến hàng chục nghìn được số nào?",
+        "a": [
+          "450 000",
+          "440 000",
+          "Không có đáp án nào đúng"
+        ],
+        "right": 0,
+        "why": [
+          "✅ Xem chữ số hàng nghìn rồi làm tròn đến hàng chục nghìn: 450 000.",
+          "💡 Em có thể đã bỏ qua quy tắc nếu chữ số bên phải từ 5 trở lên.",
+          "💡 Đây có thể là làm tròn đến hàng nghìn, không phải hàng chục nghìn."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1 – Nhận diện: Xác định hàng cần làm tròn được nêu trong đề, rồi tìm chữ số ở hàng ngay bên phải.\nBước 2 – Thực hiện: Xem chữ số hàng nghìn rồi làm tròn đến hàng chục nghìn: 450 000.\nBước 3 – Kiểm tra: Áp dụng quy tắc: chữ số bên phải từ 0 đến 4 thì giữ nguyên; từ 5 đến 9 thì tăng hàng làm tròn thêm 1. Các chữ số ở phía sau thay bằng 0.\nKết luận: 450 000.",
+        "mistake": "Lỗi thường gặp: nhìn nhầm sang hàng chục hoặc hàng đơn vị, hoặc quên đổi các chữ số phía sau hàng làm tròn thành 0.",
+        "tip": "LÀM TRÒN: Nhìn một hàng bên phải → 0–4 giữ, 5–9 tăng → đổi các hàng phía sau thành 0.",
+        "id": "LS4-01-24",
+        "topic": "Số tự nhiên, hàng và lớp"
+      },
+      {
+        "q": "Hai phiếu bán hàng ghi 628 260 và 628 236 sản phẩm. Số nào lớn hơn?",
+        "a": [
+          "Hai số bằng nhau",
+          "628 260",
+          "628 236"
+        ],
+        "right": 1,
+        "why": [
+          "💡 Hai số không bằng nhau; thử so sánh theo từng hàng.",
+          "✅ So sánh từ hàng lớn nhất: 628 260 > 628 236.",
+          "💡 Số này nhỏ hơn; đừng chỉ nhìn chữ số cuối."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1 – Nhận diện: Viết các số thẳng hàng và bắt đầu so sánh từ hàng có giá trị lớn nhất.\nBước 2 – Thực hiện: So sánh từ hàng lớn nhất: 628 260 > 628 236.\nBước 3 – Kiểm tra: Ở hàng đầu tiên có chữ số khác nhau, số có chữ số lớn hơn thì lớn hơn; từ đó sắp xếp đúng thứ tự yêu cầu.\nKết luận: 628 260.",
+        "mistake": "Lỗi thường gặp: chỉ nhìn những chữ số ở cuối số hoặc đảo thứ tự từ bé đến lớn.",
+        "tip": "SO SÁNH SỐ: So sánh số chữ số trước; nếu bằng nhau, so sánh từng hàng từ trái sang phải.",
+        "id": "LS4-01-25",
+        "topic": "Số tự nhiên, hàng và lớp"
+      },
+      {
+        "q": "Sổ kho ghi số 326 083. Số đó gồm bao nhiêu nghìn đầy đủ?",
+        "a": [
+          "83 nghìn",
+          "326 083 nghìn",
+          "326 nghìn"
+        ],
+        "right": 2,
+        "why": [
+          "💡 Đây là phần còn lại sau khi tách nghìn.",
+          "💡 Đây là số lượng đơn vị, không phải số nghìn đầy đủ.",
+          "✅ Vì 326 083 = 326 × 1 000 + 83, số nghìn đầy đủ là 326."
+        ],
+        "level": "Cơ bản",
+        "steps": "Bước 1 – Nhận diện: Tách số đã cho thành số nghìn tròn và phần còn lại nhỏ hơn 1 000.\nBước 2 – Thực hiện: Vì 326 083 = 326 × 1 000 + 83, số nghìn đầy đủ là 326.\nBước 3 – Kiểm tra: Số nghìn đầy đủ chính là số lần có đủ 1 000; không tính phần lẻ còn lại.\nKết luận: 326 nghìn.",
+        "mistake": "Lỗi thường gặp: đọc cả ba chữ số cuối thành phần nghìn, hoặc làm tròn thay vì chỉ lấy số nghìn đầy đủ.",
+        "tip": "ĐẾM NGHÌN ĐẦY ĐỦ: Chia số thành lớp nghìn | lớp đơn vị; lấy phần phía trước ba chữ số cuối.",
+        "id": "LS4-01-26",
+        "topic": "Số tự nhiên, hàng và lớp"
+      },
+      {
+        "q": "Hai quầy chợ ghi lần lượt 131 148 và 113 730 sản phẩm. Quầy thứ nhất nhiều hơn bao nhiêu?",
+        "a": [
+          "17 418",
+          "244 878",
+          "-17 418"
+        ],
+        "right": 0,
+        "why": [
+          "✅ Lấy 131 148 − 113 730 = 17 418.",
+          "💡 Em đã cộng thay vì tìm hiệu.",
+          "💡 Lấy số lớn trừ số nhỏ để được số lượng chênh lệch."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1 – Nhận diện: Xác định số lượng ở hai quầy. Bài hỏi số nhiều hơn nên cần tìm hiệu của hai số.\nBước 2 – Thực hiện: Lấy 131 148 − 113 730 = 17 418.\nBước 3 – Kiểm tra: Kiểm tra bằng phép cộng: số ít hơn cộng phần chênh lệch phải bằng số nhiều hơn.\nKết luận: 17 418.",
+        "mistake": "Lỗi thường gặp: cộng hai số khi đề hỏi “nhiều hơn bao nhiêu”; phải lấy số lớn trừ số bé.",
+        "tip": "HỎI HƠN BAO NHIÊU → lấy số lớn trừ số bé; lấy hiệu cộng lại để kiểm tra.",
+        "id": "LS4-01-27",
+        "topic": "Số tự nhiên, hàng và lớp"
+      },
+      {
+        "q": "Một con số là 475 233. Làm tròn đến hàng trăm nghìn được bao nhiêu?",
+        "a": [
+          "470 000",
+          "500 000",
+          "400 000"
+        ],
+        "right": 1,
+        "why": [
+          "💡 Em có thể đã làm tròn sai hàng.",
+          "✅ Quan sát chữ số hàng chục nghìn để làm tròn tới hàng trăm nghìn: 500 000.",
+          "💡 Hãy xem chữ số ngay bên phải hàng trăm nghìn."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1 – Nhận diện: Xác định hàng cần làm tròn được nêu trong đề, rồi tìm chữ số ở hàng ngay bên phải.\nBước 2 – Thực hiện: Quan sát chữ số hàng chục nghìn để làm tròn tới hàng trăm nghìn: 500 000.\nBước 3 – Kiểm tra: Áp dụng quy tắc: chữ số bên phải từ 0 đến 4 thì giữ nguyên; từ 5 đến 9 thì tăng hàng làm tròn thêm 1. Các chữ số ở phía sau thay bằng 0.\nKết luận: 500 000.",
+        "mistake": "Lỗi thường gặp: nhìn nhầm sang hàng chục hoặc hàng đơn vị, hoặc quên đổi các chữ số phía sau hàng làm tròn thành 0.",
+        "tip": "LÀM TRÒN: Nhìn một hàng bên phải → 0–4 giữ, 5–9 tăng → đổi các hàng phía sau thành 0.",
+        "id": "LS4-01-28",
+        "topic": "Số tự nhiên, hàng và lớp"
+      },
+      {
+        "q": "Một bảng số liệu minh họa ghi 6 271 450. Chữ số 2 ở hàng nào?",
+        "a": [
+          "Hàng chục nghìn",
+          "Hàng trăm nghìn",
+          "Hàng triệu"
+        ],
+        "right": 1,
+        "why": [
+          "💡 Chữ số 2 có giá trị 200 000 nên ở hàng trăm nghìn.",
+          "✅ Chữ số 2 có giá trị 200 000 nên ở hàng trăm nghìn.",
+          "💡 Chữ số 2 có giá trị 200 000 nên ở hàng trăm nghìn."
+        ],
+        "level": "Cơ bản",
+        "steps": "Bước 1 – Nhận diện: Viết hoặc tách số theo từng lớp, sau đó xác định hàng của chữ số được hỏi từ phải sang trái.\nBước 2 – Thực hiện: Chữ số 2 có giá trị 200 000 nên ở hàng trăm nghìn.\nBước 3 – Kiểm tra: Giá trị của chữ số bằng chính chữ số đó nhân với giá trị của hàng; kiểm tra lại vị trí của chữ số.\nKết luận: Hàng trăm nghìn.",
+        "mistake": "Lỗi thường gặp: nhầm hàng nghìn với hàng chục nghìn hoặc hàng trăm nghìn; nhớ đếm các hàng từ phải sang trái.",
+        "tip": "HÀNG VÀ LỚP: Từ phải qua trái là đơn vị, chục, trăm | nghìn, chục nghìn, trăm nghìn | triệu…",
+        "id": "LS4-01-29",
+        "topic": "Số tự nhiên, hàng và lớp"
+      },
+      {
+        "q": "Một bản báo cáo ghi 553 725 lượt hàng. Làm tròn đến hàng chục nghìn được số nào?",
+        "a": [
+          "550 000",
+          "560 000",
+          "554 000"
+        ],
+        "right": 0,
+        "why": [
+          "✅ Xem chữ số hàng nghìn rồi làm tròn đến hàng chục nghìn: 550 000.",
+          "💡 Em có thể đã bỏ qua quy tắc nếu chữ số bên phải từ 5 trở lên.",
+          "💡 Đây có thể là làm tròn đến hàng nghìn, không phải hàng chục nghìn."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1 – Nhận diện: Xác định hàng cần làm tròn được nêu trong đề, rồi tìm chữ số ở hàng ngay bên phải.\nBước 2 – Thực hiện: Xem chữ số hàng nghìn rồi làm tròn đến hàng chục nghìn: 550 000.\nBước 3 – Kiểm tra: Áp dụng quy tắc: chữ số bên phải từ 0 đến 4 thì giữ nguyên; từ 5 đến 9 thì tăng hàng làm tròn thêm 1. Các chữ số ở phía sau thay bằng 0.\nKết luận: 550 000.",
+        "mistake": "Lỗi thường gặp: nhìn nhầm sang hàng chục hoặc hàng đơn vị, hoặc quên đổi các chữ số phía sau hàng làm tròn thành 0.",
+        "tip": "LÀM TRÒN: Nhìn một hàng bên phải → 0–4 giữ, 5–9 tăng → đổi các hàng phía sau thành 0.",
+        "id": "LS4-01-30",
+        "topic": "Số tự nhiên, hàng và lớp"
+      }
+    ]
+  },
+  {
+    "name": "Mùa na Chi Lăng",
+    "emoji": "🍈",
+    "questions": [
+      {
+        "q": "Một điểm thu hoạch có 3 tạ na. Khối lượng đó bằng bao nhiêu ki-lô-gam?",
+        "a": [
+          "30 kg",
+          "300 kg",
+          "3 000 kg"
+        ],
+        "right": 1,
+        "why": [
+          "Em có thể nhầm tạ với yến: 1 yến = 10 kg, còn 1 tạ = 100 kg.",
+          "Chính xác! 3 × 100 = 300 kg.",
+          "1 tấn = 1 000 kg. Hãy phân biệt tạ và tấn."
+        ],
+        "level": "Cơ bản",
+        "steps": "Bước 1 – Nhận diện: Đánh dấu số liệu và đơn vị khối lượng trong đề. Trước khi tính, hãy đưa các đại lượng về cùng một đơn vị nếu cần.\nBước 2 – Thực hiện: 3 × 100 = 300 kg.\nBước 3 – Kiểm tra: Thực hiện phép cộng, trừ hoặc phép đổi đơn vị theo yêu cầu, rồi ghi rõ đơn vị trong đáp số.\nKết luận: 300 kg.",
+        "mistake": "Lỗi thường gặp: cộng hoặc trừ trực tiếp hai số khi đơn vị chưa giống nhau; hoặc nhầm 1 tạ với 10 kg.",
+        "tip": "NHỚ ĐỔI KHỐI LƯỢNG: 1 yến = 10 kg; 1 tạ = 100 kg; 1 tấn = 1 000 kg = 10 tạ.",
+        "id": "LS4-02-01",
+        "topic": "Đơn vị khối lượng"
+      },
+      {
+        "q": "Một nhóm đóng gói 8 yến na. Bạn Bình ghi 800 kg. Em sửa thành?",
+        "a": [
+          "80 kg",
+          "8 kg",
+          "800 kg"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! 1 yến = 10 kg nên 8 yến = 80 kg.",
+          "Em đang quên nhân với 10.",
+          "800 kg sẽ tương ứng 8 tạ. Hãy nhớ 1 yến = 10 kg."
+        ],
+        "level": "Cơ bản",
+        "steps": "Bước 1 – Nhận diện: Đánh dấu số liệu và đơn vị khối lượng trong đề. Trước khi tính, hãy đưa các đại lượng về cùng một đơn vị nếu cần.\nBước 2 – Thực hiện: 1 yến = 10 kg nên 8 yến = 80 kg.\nBước 3 – Kiểm tra: Thực hiện phép cộng, trừ hoặc phép đổi đơn vị theo yêu cầu, rồi ghi rõ đơn vị trong đáp số.\nKết luận: 80 kg.",
+        "mistake": "Lỗi thường gặp: cộng hoặc trừ trực tiếp hai số khi đơn vị chưa giống nhau; hoặc nhầm 1 tạ với 10 kg.",
+        "tip": "NHỚ ĐỔI KHỐI LƯỢNG: 1 yến = 10 kg; 1 tạ = 100 kg; 1 tấn = 1 000 kg = 10 tạ.",
+        "id": "LS4-02-02",
+        "topic": "Đơn vị khối lượng"
+      },
+      {
+        "q": "Hai chuyến vận chuyển lần lượt là 2 tạ và 5 yến. Tổng khối lượng bằng bao nhiêu kg?",
+        "a": [
+          "7 kg",
+          "250 kg",
+          "700 kg"
+        ],
+        "right": 1,
+        "why": [
+          "Không thể cộng 2 và 5 ngay khi hai số khác đơn vị.",
+          "Chính xác! 2 tạ = 200 kg; 5 yến = 50 kg; tổng 250 kg.",
+          "Hãy đổi từng số về ki-lô-gam: 200 kg và 50 kg."
+        ],
+        "level": "Cơ bản",
+        "steps": "Bước 1 – Nhận diện: Đánh dấu số liệu và đơn vị khối lượng trong đề. Trước khi tính, hãy đưa các đại lượng về cùng một đơn vị nếu cần.\nBước 2 – Thực hiện: 2 tạ = 200 kg; 5 yến = 50 kg; tổng 250 kg.\nBước 3 – Kiểm tra: Thực hiện phép cộng, trừ hoặc phép đổi đơn vị theo yêu cầu, rồi ghi rõ đơn vị trong đáp số.\nKết luận: 250 kg.",
+        "mistake": "Lỗi thường gặp: cộng hoặc trừ trực tiếp hai số khi đơn vị chưa giống nhau; hoặc nhầm 1 tạ với 10 kg.",
+        "tip": "NHỚ ĐỔI KHỐI LƯỢNG: 1 yến = 10 kg; 1 tạ = 100 kg; 1 tấn = 1 000 kg = 10 tạ.",
+        "id": "LS4-02-03",
+        "topic": "Đơn vị khối lượng"
+      },
+      {
+        "q": "Một kho có 1 tấn na, đã chuyển đi 4 tạ. Còn lại bao nhiêu tạ?",
+        "a": [
+          "6 tạ",
+          "4 tạ",
+          "96 tạ"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! 1 tấn = 10 tạ; 10 − 4 = 6 tạ.",
+          "Đây là số đã chuyển đi, chưa phải số còn lại.",
+          "Em đã nhầm hệ số đổi. 1 tấn chỉ bằng 10 tạ."
+        ],
+        "level": "Cơ bản",
+        "steps": "Bước 1 – Nhận diện: Đánh dấu số liệu và đơn vị khối lượng trong đề. Trước khi tính, hãy đưa các đại lượng về cùng một đơn vị nếu cần.\nBước 2 – Thực hiện: 1 tấn = 10 tạ; 10 − 4 = 6 tạ.\nBước 3 – Kiểm tra: Thực hiện phép cộng, trừ hoặc phép đổi đơn vị theo yêu cầu, rồi ghi rõ đơn vị trong đáp số.\nKết luận: 6 tạ.",
+        "mistake": "Lỗi thường gặp: cộng hoặc trừ trực tiếp hai số khi đơn vị chưa giống nhau; hoặc nhầm 1 tạ với 10 kg.",
+        "tip": "NHỚ ĐỔI KHỐI LƯỢNG: 1 yến = 10 kg; 1 tạ = 100 kg; 1 tấn = 1 000 kg = 10 tạ.",
+        "id": "LS4-02-04",
+        "topic": "Đơn vị khối lượng"
+      },
+      {
+        "q": "Một điểm đóng gói na có 2 tạ na. Đổi ra ki-lô-gam bằng bao nhiêu?",
+        "a": [
+          "20 kg",
+          "2000 kg",
+          "200 kg"
+        ],
+        "right": 2,
+        "why": [
+          "💡 Đây là hệ số đổi yến sang kg.",
+          "💡 Đây là hệ số đổi tấn sang kg.",
+          "✅ 1 tạ = 100 kg nên 2 tạ = 200 kg."
+        ],
+        "level": "Cơ bản",
+        "steps": "Bước 1 – Nhận diện: Đánh dấu số liệu và đơn vị khối lượng trong đề. Trước khi tính, hãy đưa các đại lượng về cùng một đơn vị nếu cần.\nBước 2 – Thực hiện: 1 tạ = 100 kg nên 2 tạ = 200 kg.\nBước 3 – Kiểm tra: Thực hiện phép cộng, trừ hoặc phép đổi đơn vị theo yêu cầu, rồi ghi rõ đơn vị trong đáp số.\nKết luận: 200 kg.",
+        "mistake": "Lỗi thường gặp: cộng hoặc trừ trực tiếp hai số khi đơn vị chưa giống nhau; hoặc nhầm 1 tạ với 10 kg.",
+        "tip": "NHỚ ĐỔI KHỐI LƯỢNG: 1 yến = 10 kg; 1 tạ = 100 kg; 1 tấn = 1 000 kg = 10 tạ.",
+        "id": "LS4-02-05",
+        "topic": "Đơn vị khối lượng"
+      },
+      {
+        "q": "Một hộ thu hoạch 4 yến na. Khối lượng này bằng bao nhiêu ki-lô-gam?",
+        "a": [
+          "40 kg",
+          "400 kg",
+          "4 kg"
+        ],
+        "right": 0,
+        "why": [
+          "✅ 1 yến = 10 kg nên 4 yến = 40 kg.",
+          "💡 Đây là hệ số đổi tạ sang kg.",
+          "💡 Cần nhân với 10."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1 – Nhận diện: Đánh dấu số liệu và đơn vị khối lượng trong đề. Trước khi tính, hãy đưa các đại lượng về cùng một đơn vị nếu cần.\nBước 2 – Thực hiện: 1 yến = 10 kg nên 4 yến = 40 kg.\nBước 3 – Kiểm tra: Thực hiện phép cộng, trừ hoặc phép đổi đơn vị theo yêu cầu, rồi ghi rõ đơn vị trong đáp số.\nKết luận: 40 kg.",
+        "mistake": "Lỗi thường gặp: cộng hoặc trừ trực tiếp hai số khi đơn vị chưa giống nhau; hoặc nhầm 1 tạ với 10 kg.",
+        "tip": "NHỚ ĐỔI KHỐI LƯỢNG: 1 yến = 10 kg; 1 tạ = 100 kg; 1 tấn = 1 000 kg = 10 tạ.",
+        "id": "LS4-02-06",
+        "topic": "Đơn vị khối lượng"
+      },
+      {
+        "q": "Một gia đình ở Chi Lăng thu hoạch 5 tạ 4 yến na. Gia đình thứ hai thu ít hơn 80 kg. Hỏi cả hai gia đình thu được bao nhiêu ki-lô-gam na?",
+        "a": [
+          "1 000 kg",
+          "920 kg",
+          "540 kg"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Tổng là 540 + 460 = 1 000 kg.",
+          "Cần làm đúng thứ tự các bước: Đổi 5 tạ 4 yến = 500 + 40 = 540 kg. Tổng là 540 + 460 = 1 000 kg.",
+          "Thử tính lại và kiểm tra đơn vị: Tổng là 540 + 460 = 1 000 kg."
+        ],
+        "level": "Vận dụng",
+        "steps": "Bước 1: Đổi 5 tạ 4 yến = 500 + 40 = 540 kg.\nBước 2: Gia đình thứ hai thu 540 − 80 = 460 kg.\nBước 3: Tổng là 540 + 460 = 1 000 kg.\nKết luận: 1 000 kg.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "ĐỔI ĐƠN VỊ TRƯỚC: 1 tạ = 100 kg; 1 yến = 10 kg.",
+        "id": "LS4-02-07",
+        "topic": "Đơn vị khối lượng"
+      },
+      {
+        "q": "Kho có 2 tấn hàng, xuất đi 4 tạ. Còn lại bao nhiêu tạ?",
+        "a": [
+          "196 tạ",
+          "24 tạ",
+          "16 tạ"
+        ],
+        "right": 2,
+        "why": [
+          "💡 1 tấn không bằng 100 tạ.",
+          "💡 Đề hỏi số còn lại, phải trừ hàng xuất đi.",
+          "✅ 1 tấn = 10 tạ, nên còn 20 − 4 = 16 tạ."
+        ],
+        "level": "Cơ bản",
+        "steps": "Bước 1 – Nhận diện: Đánh dấu số liệu và đơn vị khối lượng trong đề. Trước khi tính, hãy đưa các đại lượng về cùng một đơn vị nếu cần.\nBước 2 – Thực hiện: 1 tấn = 10 tạ, nên còn 20 − 4 = 16 tạ.\nBước 3 – Kiểm tra: Thực hiện phép cộng, trừ hoặc phép đổi đơn vị theo yêu cầu, rồi ghi rõ đơn vị trong đáp số.\nKết luận: 16 tạ.",
+        "mistake": "Lỗi thường gặp: cộng hoặc trừ trực tiếp hai số khi đơn vị chưa giống nhau; hoặc nhầm 1 tạ với 10 kg.",
+        "tip": "NHỚ ĐỔI KHỐI LƯỢNG: 1 yến = 10 kg; 1 tạ = 100 kg; 1 tấn = 1 000 kg = 10 tạ.",
+        "id": "LS4-02-08",
+        "topic": "Đơn vị khối lượng"
+      },
+      {
+        "q": "Một cửa hàng đã bán 8 yến na buổi sáng và 6 yến buổi chiều. Tổng cộng bán bao nhiêu kg?",
+        "a": [
+          "140 kg",
+          "14 kg",
+          "1400 kg"
+        ],
+        "right": 0,
+        "why": [
+          "✅ Cộng 8+6=14 yến, rồi đổi × 10 = 140 kg.",
+          "💡 Em còn thiếu bước đổi yến sang kg.",
+          "💡 Đây là hệ số của tạ."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1 – Nhận diện: Đánh dấu số liệu và đơn vị khối lượng trong đề. Trước khi tính, hãy đưa các đại lượng về cùng một đơn vị nếu cần.\nBước 2 – Thực hiện: Cộng 8+6=14 yến, rồi đổi × 10 = 140 kg.\nBước 3 – Kiểm tra: Thực hiện phép cộng, trừ hoặc phép đổi đơn vị theo yêu cầu, rồi ghi rõ đơn vị trong đáp số.\nKết luận: 140 kg.",
+        "mistake": "Lỗi thường gặp: cộng hoặc trừ trực tiếp hai số khi đơn vị chưa giống nhau; hoặc nhầm 1 tạ với 10 kg.",
+        "tip": "NHỚ ĐỔI KHỐI LƯỢNG: 1 yến = 10 kg; 1 tạ = 100 kg; 1 tấn = 1 000 kg = 10 tạ.",
+        "id": "LS4-02-09",
+        "topic": "Đơn vị khối lượng"
+      },
+      {
+        "q": "Một xe có 4 tạ na, đã giao 7 yến. Số na còn lại chia đều vào 11 túi. Mỗi túi nặng bao nhiêu ki-lô-gam?",
+        "a": [
+          "30 kg",
+          "33 kg",
+          "40 kg"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Mỗi túi: 330 : 11 = 30 kg.",
+          "Cần làm đúng thứ tự các bước: Đổi 4 tạ = 400 kg và 7 yến = 70 kg. Mỗi túi: 330 : 11 = 30 kg.",
+          "Thử tính lại và kiểm tra đơn vị: Mỗi túi: 330 : 11 = 30 kg."
+        ],
+        "level": "Vận dụng",
+        "steps": "Bước 1: Đổi 4 tạ = 400 kg và 7 yến = 70 kg.\nBước 2: Khối lượng còn lại: 400 − 70 = 330 kg.\nBước 3: Mỗi túi: 330 : 11 = 30 kg.\nKết luận: 30 kg.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "GIẢI THEO TRÌNH TỰ: Đổi đơn vị → trừ phần đã giao → chia đều.",
+        "id": "LS4-02-10",
+        "topic": "Đơn vị khối lượng"
+      },
+      {
+        "q": "Một điểm đóng gói na có 8 tạ na. Đổi ra ki-lô-gam bằng bao nhiêu?",
+        "a": [
+          "80 kg",
+          "8000 kg",
+          "800 kg"
+        ],
+        "right": 2,
+        "why": [
+          "💡 Đây là hệ số đổi yến sang kg.",
+          "💡 Đây là hệ số đổi tấn sang kg.",
+          "✅ 1 tạ = 100 kg nên 8 tạ = 800 kg."
+        ],
+        "level": "Cơ bản",
+        "steps": "Bước 1 – Nhận diện: Đánh dấu số liệu và đơn vị khối lượng trong đề. Trước khi tính, hãy đưa các đại lượng về cùng một đơn vị nếu cần.\nBước 2 – Thực hiện: 1 tạ = 100 kg nên 8 tạ = 800 kg.\nBước 3 – Kiểm tra: Thực hiện phép cộng, trừ hoặc phép đổi đơn vị theo yêu cầu, rồi ghi rõ đơn vị trong đáp số.\nKết luận: 800 kg.",
+        "mistake": "Lỗi thường gặp: cộng hoặc trừ trực tiếp hai số khi đơn vị chưa giống nhau; hoặc nhầm 1 tạ với 10 kg.",
+        "tip": "NHỚ ĐỔI KHỐI LƯỢNG: 1 yến = 10 kg; 1 tạ = 100 kg; 1 tấn = 1 000 kg = 10 tạ.",
+        "id": "LS4-02-11",
+        "topic": "Đơn vị khối lượng"
+      },
+      {
+        "q": "Một hộ thu hoạch 10 yến na. Khối lượng này bằng bao nhiêu ki-lô-gam?",
+        "a": [
+          "100 kg",
+          "1000 kg",
+          "10 kg"
+        ],
+        "right": 0,
+        "why": [
+          "✅ 1 yến = 10 kg nên 10 yến = 100 kg.",
+          "💡 Đây là hệ số đổi tạ sang kg.",
+          "💡 Cần nhân với 10."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1 – Nhận diện: Đánh dấu số liệu và đơn vị khối lượng trong đề. Trước khi tính, hãy đưa các đại lượng về cùng một đơn vị nếu cần.\nBước 2 – Thực hiện: 1 yến = 10 kg nên 10 yến = 100 kg.\nBước 3 – Kiểm tra: Thực hiện phép cộng, trừ hoặc phép đổi đơn vị theo yêu cầu, rồi ghi rõ đơn vị trong đáp số.\nKết luận: 100 kg.",
+        "mistake": "Lỗi thường gặp: cộng hoặc trừ trực tiếp hai số khi đơn vị chưa giống nhau; hoặc nhầm 1 tạ với 10 kg.",
+        "tip": "NHỚ ĐỔI KHỐI LƯỢNG: 1 yến = 10 kg; 1 tạ = 100 kg; 1 tấn = 1 000 kg = 10 tạ.",
+        "id": "LS4-02-12",
+        "topic": "Đơn vị khối lượng"
+      },
+      {
+        "q": "Hai kho na có tổng cộng 1 tấn na. Kho thứ nhất có 3 tạ 4 yến. Kho thứ hai có bao nhiêu ki-lô-gam na?",
+        "a": [
+          "660 kg",
+          "760 kg",
+          "340 kg"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Kho thứ hai có: 1 000 − 340 = 660 kg.",
+          "Cần làm đúng thứ tự các bước: Đổi 1 tấn = 1 000 kg, 3 tạ 4 yến = 340 kg. Kho thứ hai có: 1 000 − 340 = 660 kg.",
+          "Thử tính lại và kiểm tra đơn vị: Kho thứ hai có: 1 000 − 340 = 660 kg."
+        ],
+        "level": "Vận dụng",
+        "steps": "Bước 1: Đổi 1 tấn = 1 000 kg, 3 tạ 4 yến = 340 kg.\nBước 2: Kho thứ hai có: 1 000 − 340 = 660 kg.\nKết luận: 660 kg.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "KHỐI LƯỢNG: Đưa về cùng đơn vị rồi trừ.",
+        "id": "LS4-02-13",
+        "topic": "Đơn vị khối lượng"
+      },
+      {
+        "q": "Kho có 2 tấn hàng, xuất đi 3 tạ. Còn lại bao nhiêu tạ?",
+        "a": [
+          "197 tạ",
+          "23 tạ",
+          "17 tạ"
+        ],
+        "right": 2,
+        "why": [
+          "💡 1 tấn không bằng 100 tạ.",
+          "💡 Đề hỏi số còn lại, phải trừ hàng xuất đi.",
+          "✅ 1 tấn = 10 tạ, nên còn 20 − 3 = 17 tạ."
+        ],
+        "level": "Cơ bản",
+        "steps": "Bước 1 – Nhận diện: Đánh dấu số liệu và đơn vị khối lượng trong đề. Trước khi tính, hãy đưa các đại lượng về cùng một đơn vị nếu cần.\nBước 2 – Thực hiện: 1 tấn = 10 tạ, nên còn 20 − 3 = 17 tạ.\nBước 3 – Kiểm tra: Thực hiện phép cộng, trừ hoặc phép đổi đơn vị theo yêu cầu, rồi ghi rõ đơn vị trong đáp số.\nKết luận: 17 tạ.",
+        "mistake": "Lỗi thường gặp: cộng hoặc trừ trực tiếp hai số khi đơn vị chưa giống nhau; hoặc nhầm 1 tạ với 10 kg.",
+        "tip": "NHỚ ĐỔI KHỐI LƯỢNG: 1 yến = 10 kg; 1 tạ = 100 kg; 1 tấn = 1 000 kg = 10 tạ.",
+        "id": "LS4-02-14",
+        "topic": "Đơn vị khối lượng"
+      },
+      {
+        "q": "Một cửa hàng đã bán 8 yến na buổi sáng và 2 yến buổi chiều. Tổng cộng bán bao nhiêu kg?",
+        "a": [
+          "100 kg",
+          "10 kg",
+          "1000 kg"
+        ],
+        "right": 0,
+        "why": [
+          "✅ Cộng 8+2=10 yến, rồi đổi × 10 = 100 kg.",
+          "💡 Em còn thiếu bước đổi yến sang kg.",
+          "💡 Đây là hệ số của tạ."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1 – Nhận diện: Đánh dấu số liệu và đơn vị khối lượng trong đề. Trước khi tính, hãy đưa các đại lượng về cùng một đơn vị nếu cần.\nBước 2 – Thực hiện: Cộng 8+2=10 yến, rồi đổi × 10 = 100 kg.\nBước 3 – Kiểm tra: Thực hiện phép cộng, trừ hoặc phép đổi đơn vị theo yêu cầu, rồi ghi rõ đơn vị trong đáp số.\nKết luận: 100 kg.",
+        "mistake": "Lỗi thường gặp: cộng hoặc trừ trực tiếp hai số khi đơn vị chưa giống nhau; hoặc nhầm 1 tạ với 10 kg.",
+        "tip": "NHỚ ĐỔI KHỐI LƯỢNG: 1 yến = 10 kg; 1 tạ = 100 kg; 1 tấn = 1 000 kg = 10 tạ.",
+        "id": "LS4-02-15",
+        "topic": "Đơn vị khối lượng"
+      },
+      {
+        "q": "Có 6 tạ na đóng vào các thùng, mỗi thùng 25 kg. Sau khi giao 8 thùng, còn lại bao nhiêu ki-lô-gam na?",
+        "a": [
+          "400 kg",
+          "200 kg",
+          "592 kg"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Khối lượng còn lại là 600 − 200 = 400 kg.",
+          "Cần làm đúng thứ tự các bước: Đổi 6 tạ = 600 kg. Khối lượng còn lại là 600 − 200 = 400 kg.",
+          "Thử tính lại và kiểm tra đơn vị: Khối lượng còn lại là 600 − 200 = 400 kg."
+        ],
+        "level": "Vận dụng",
+        "steps": "Bước 1: Đổi 6 tạ = 600 kg.\nBước 2: Tám thùng đã giao nặng 8 × 25 = 200 kg.\nBước 3: Khối lượng còn lại là 600 − 200 = 400 kg.\nKết luận: 400 kg.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "GỘP PHÉP NHÂN VÀ TRỪ: Tìm khối lượng đã giao trước.",
+        "id": "LS4-02-16",
+        "topic": "Đơn vị khối lượng"
+      },
+      {
+        "q": "Một điểm đóng gói na có 6 tạ na. Đổi ra ki-lô-gam bằng bao nhiêu?",
+        "a": [
+          "60 kg",
+          "6000 kg",
+          "600 kg"
+        ],
+        "right": 2,
+        "why": [
+          "💡 Đây là hệ số đổi yến sang kg.",
+          "💡 Đây là hệ số đổi tấn sang kg.",
+          "✅ 1 tạ = 100 kg nên 6 tạ = 600 kg."
+        ],
+        "level": "Cơ bản",
+        "steps": "Bước 1 – Nhận diện: Đánh dấu số liệu và đơn vị khối lượng trong đề. Trước khi tính, hãy đưa các đại lượng về cùng một đơn vị nếu cần.\nBước 2 – Thực hiện: 1 tạ = 100 kg nên 6 tạ = 600 kg.\nBước 3 – Kiểm tra: Thực hiện phép cộng, trừ hoặc phép đổi đơn vị theo yêu cầu, rồi ghi rõ đơn vị trong đáp số.\nKết luận: 600 kg.",
+        "mistake": "Lỗi thường gặp: cộng hoặc trừ trực tiếp hai số khi đơn vị chưa giống nhau; hoặc nhầm 1 tạ với 10 kg.",
+        "tip": "NHỚ ĐỔI KHỐI LƯỢNG: 1 yến = 10 kg; 1 tạ = 100 kg; 1 tấn = 1 000 kg = 10 tạ.",
+        "id": "LS4-02-17",
+        "topic": "Đơn vị khối lượng"
+      },
+      {
+        "q": "Một hộ thu hoạch 7 yến na. Khối lượng này bằng bao nhiêu ki-lô-gam?",
+        "a": [
+          "70 kg",
+          "700 kg",
+          "7 kg"
+        ],
+        "right": 0,
+        "why": [
+          "✅ 1 yến = 10 kg nên 7 yến = 70 kg.",
+          "💡 Đây là hệ số đổi tạ sang kg.",
+          "💡 Cần nhân với 10."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1 – Nhận diện: Đánh dấu số liệu và đơn vị khối lượng trong đề. Trước khi tính, hãy đưa các đại lượng về cùng một đơn vị nếu cần.\nBước 2 – Thực hiện: 1 yến = 10 kg nên 7 yến = 70 kg.\nBước 3 – Kiểm tra: Thực hiện phép cộng, trừ hoặc phép đổi đơn vị theo yêu cầu, rồi ghi rõ đơn vị trong đáp số.\nKết luận: 70 kg.",
+        "mistake": "Lỗi thường gặp: cộng hoặc trừ trực tiếp hai số khi đơn vị chưa giống nhau; hoặc nhầm 1 tạ với 10 kg.",
+        "tip": "NHỚ ĐỔI KHỐI LƯỢNG: 1 yến = 10 kg; 1 tạ = 100 kg; 1 tấn = 1 000 kg = 10 tạ.",
+        "id": "LS4-02-18",
+        "topic": "Đơn vị khối lượng"
+      },
+      {
+        "q": "Một điểm thu mua có 7 tạ na. Chuyển đi 12 thùng, mỗi thùng 35 kg. Số na còn lại nặng bao nhiêu ki-lô-gam?",
+        "a": [
+          "280 kg",
+          "420 kg",
+          "688 kg"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Còn lại 700 − 420 = 280 kg.",
+          "Cần làm đúng thứ tự các bước: Đổi 7 tạ = 700 kg. Còn lại 700 − 420 = 280 kg.",
+          "Thử tính lại và kiểm tra đơn vị: Còn lại 700 − 420 = 280 kg."
+        ],
+        "level": "Vận dụng",
+        "steps": "Bước 1: Đổi 7 tạ = 700 kg.\nBước 2: Đã chuyển 12 × 35 = 420 kg.\nBước 3: Còn lại 700 − 420 = 280 kg.\nKết luận: 280 kg.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "TẠ VÀ KI-LÔ-GAM: Đổi trước, nhân sau, cuối cùng mới trừ.",
+        "id": "LS4-02-19",
+        "topic": "Đơn vị khối lượng"
+      },
+      {
+        "q": "Kho có 2 tấn hàng, xuất đi 2 tạ. Còn lại bao nhiêu tạ?",
+        "a": [
+          "198 tạ",
+          "22 tạ",
+          "18 tạ"
+        ],
+        "right": 2,
+        "why": [
+          "💡 1 tấn không bằng 100 tạ.",
+          "💡 Đề hỏi số còn lại, phải trừ hàng xuất đi.",
+          "✅ 1 tấn = 10 tạ, nên còn 20 − 2 = 18 tạ."
+        ],
+        "level": "Cơ bản",
+        "steps": "Bước 1 – Nhận diện: Đánh dấu số liệu và đơn vị khối lượng trong đề. Trước khi tính, hãy đưa các đại lượng về cùng một đơn vị nếu cần.\nBước 2 – Thực hiện: 1 tấn = 10 tạ, nên còn 20 − 2 = 18 tạ.\nBước 3 – Kiểm tra: Thực hiện phép cộng, trừ hoặc phép đổi đơn vị theo yêu cầu, rồi ghi rõ đơn vị trong đáp số.\nKết luận: 18 tạ.",
+        "mistake": "Lỗi thường gặp: cộng hoặc trừ trực tiếp hai số khi đơn vị chưa giống nhau; hoặc nhầm 1 tạ với 10 kg.",
+        "tip": "NHỚ ĐỔI KHỐI LƯỢNG: 1 yến = 10 kg; 1 tạ = 100 kg; 1 tấn = 1 000 kg = 10 tạ.",
+        "id": "LS4-02-20",
+        "topic": "Đơn vị khối lượng"
+      },
+      {
+        "q": "Một cửa hàng đã bán 8 yến na buổi sáng và 3 yến buổi chiều. Tổng cộng bán bao nhiêu kg?",
+        "a": [
+          "110 kg",
+          "11 kg",
+          "1100 kg"
+        ],
+        "right": 0,
+        "why": [
+          "✅ Cộng 8+3=11 yến, rồi đổi × 10 = 110 kg.",
+          "💡 Em còn thiếu bước đổi yến sang kg.",
+          "💡 Đây là hệ số của tạ."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1 – Nhận diện: Đánh dấu số liệu và đơn vị khối lượng trong đề. Trước khi tính, hãy đưa các đại lượng về cùng một đơn vị nếu cần.\nBước 2 – Thực hiện: Cộng 8+3=11 yến, rồi đổi × 10 = 110 kg.\nBước 3 – Kiểm tra: Thực hiện phép cộng, trừ hoặc phép đổi đơn vị theo yêu cầu, rồi ghi rõ đơn vị trong đáp số.\nKết luận: 110 kg.",
+        "mistake": "Lỗi thường gặp: cộng hoặc trừ trực tiếp hai số khi đơn vị chưa giống nhau; hoặc nhầm 1 tạ với 10 kg.",
+        "tip": "NHỚ ĐỔI KHỐI LƯỢNG: 1 yến = 10 kg; 1 tạ = 100 kg; 1 tấn = 1 000 kg = 10 tạ.",
+        "id": "LS4-02-21",
+        "topic": "Đơn vị khối lượng"
+      },
+      {
+        "q": "Một hộ có 6 yến na; hộ khác có nhiều gấp 3 lần. Tổng na của hai hộ là bao nhiêu ki-lô-gam?",
+        "a": [
+          "240 kg",
+          "180 kg",
+          "360 kg"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Hai hộ có 60 + 180 = 240 kg.",
+          "Cần làm đúng thứ tự các bước: Hộ thứ nhất: 6 yến = 60 kg. Hai hộ có 60 + 180 = 240 kg.",
+          "Thử tính lại và kiểm tra đơn vị: Hai hộ có 60 + 180 = 240 kg."
+        ],
+        "level": "Vận dụng",
+        "steps": "Bước 1: Hộ thứ nhất: 6 yến = 60 kg.\nBước 2: Hộ thứ hai có 60 × 3 = 180 kg.\nBước 3: Hai hộ có 60 + 180 = 240 kg.\nKết luận: 240 kg.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "GẤP NHIỀU LẦN: Tìm phần gấp rồi cộng hai phần.",
+        "id": "LS4-02-22",
+        "topic": "Đơn vị khối lượng"
+      },
+      {
+        "q": "Một điểm đóng gói na có 4 tạ na. Đổi ra ki-lô-gam bằng bao nhiêu?",
+        "a": [
+          "40 kg",
+          "4000 kg",
+          "400 kg"
+        ],
+        "right": 2,
+        "why": [
+          "💡 Đây là hệ số đổi yến sang kg.",
+          "💡 Đây là hệ số đổi tấn sang kg.",
+          "✅ 1 tạ = 100 kg nên 4 tạ = 400 kg."
+        ],
+        "level": "Cơ bản",
+        "steps": "Bước 1 – Nhận diện: Đánh dấu số liệu và đơn vị khối lượng trong đề. Trước khi tính, hãy đưa các đại lượng về cùng một đơn vị nếu cần.\nBước 2 – Thực hiện: 1 tạ = 100 kg nên 4 tạ = 400 kg.\nBước 3 – Kiểm tra: Thực hiện phép cộng, trừ hoặc phép đổi đơn vị theo yêu cầu, rồi ghi rõ đơn vị trong đáp số.\nKết luận: 400 kg.",
+        "mistake": "Lỗi thường gặp: cộng hoặc trừ trực tiếp hai số khi đơn vị chưa giống nhau; hoặc nhầm 1 tạ với 10 kg.",
+        "tip": "NHỚ ĐỔI KHỐI LƯỢNG: 1 yến = 10 kg; 1 tạ = 100 kg; 1 tấn = 1 000 kg = 10 tạ.",
+        "id": "LS4-02-23",
+        "topic": "Đơn vị khối lượng"
+      },
+      {
+        "q": "Một chuyến chở 8 tạ và 2 yến na. Khối lượng là bao nhiêu ki-lô-gam?",
+        "a": [
+          "820 kg",
+          "802 kg",
+          "82 kg"
+        ],
+        "right": 0,
+        "why": [
+          "✅ 8 tạ = 800 kg; 2 yến = 20 kg, tổng 820 kg.",
+          "💡 8 tạ = 800 kg; 2 yến = 20 kg, tổng 820 kg.",
+          "💡 8 tạ = 800 kg; 2 yến = 20 kg, tổng 820 kg."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1 – Nhận diện: Đánh dấu số liệu và đơn vị khối lượng trong đề. Trước khi tính, hãy đưa các đại lượng về cùng một đơn vị nếu cần.\nBước 2 – Thực hiện: 8 tạ = 800 kg; 2 yến = 20 kg, tổng 820 kg.\nBước 3 – Kiểm tra: Thực hiện phép cộng, trừ hoặc phép đổi đơn vị theo yêu cầu, rồi ghi rõ đơn vị trong đáp số.\nKết luận: 820 kg.",
+        "mistake": "Lỗi thường gặp: cộng hoặc trừ trực tiếp hai số khi đơn vị chưa giống nhau; hoặc nhầm 1 tạ với 10 kg.",
+        "tip": "NHỚ ĐỔI KHỐI LƯỢNG: 1 yến = 10 kg; 1 tạ = 100 kg; 1 tấn = 1 000 kg = 10 tạ.",
+        "id": "LS4-02-24",
+        "topic": "Đơn vị khối lượng"
+      },
+      {
+        "q": "Một xe chở 5 tạ na, đã giao 9 yến. Còn lại bao nhiêu ki-lô-gam?",
+        "a": [
+          "410 kg",
+          "590 kg",
+          "41 kg"
+        ],
+        "right": 0,
+        "why": [
+          "✅ 5 tạ = 500 kg; 9 yến = 90 kg; còn lại 410 kg.",
+          "💡 5 tạ = 500 kg; 9 yến = 90 kg; còn lại 410 kg.",
+          "💡 5 tạ = 500 kg; 9 yến = 90 kg; còn lại 410 kg."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1 – Nhận diện: Đánh dấu số liệu và đơn vị khối lượng trong đề. Trước khi tính, hãy đưa các đại lượng về cùng một đơn vị nếu cần.\nBước 2 – Thực hiện: 5 tạ = 500 kg; 9 yến = 90 kg; còn lại 410 kg.\nBước 3 – Kiểm tra: Thực hiện phép cộng, trừ hoặc phép đổi đơn vị theo yêu cầu, rồi ghi rõ đơn vị trong đáp số.\nKết luận: 410 kg.",
+        "mistake": "Lỗi thường gặp: cộng hoặc trừ trực tiếp hai số khi đơn vị chưa giống nhau; hoặc nhầm 1 tạ với 10 kg.",
+        "tip": "NHỚ ĐỔI KHỐI LƯỢNG: 1 yến = 10 kg; 1 tạ = 100 kg; 1 tấn = 1 000 kg = 10 tạ.",
+        "id": "LS4-02-25",
+        "topic": "Đơn vị khối lượng"
+      },
+      {
+        "q": "Kho có 2 tấn hàng, xuất đi 1 tạ. Còn lại bao nhiêu tạ?",
+        "a": [
+          "199 tạ",
+          "21 tạ",
+          "19 tạ"
+        ],
+        "right": 2,
+        "why": [
+          "💡 1 tấn không bằng 100 tạ.",
+          "💡 Đề hỏi số còn lại, phải trừ hàng xuất đi.",
+          "✅ 1 tấn = 10 tạ, nên còn 20 − 1 = 19 tạ."
+        ],
+        "level": "Cơ bản",
+        "steps": "Bước 1 – Nhận diện: Đánh dấu số liệu và đơn vị khối lượng trong đề. Trước khi tính, hãy đưa các đại lượng về cùng một đơn vị nếu cần.\nBước 2 – Thực hiện: 1 tấn = 10 tạ, nên còn 20 − 1 = 19 tạ.\nBước 3 – Kiểm tra: Thực hiện phép cộng, trừ hoặc phép đổi đơn vị theo yêu cầu, rồi ghi rõ đơn vị trong đáp số.\nKết luận: 19 tạ.",
+        "mistake": "Lỗi thường gặp: cộng hoặc trừ trực tiếp hai số khi đơn vị chưa giống nhau; hoặc nhầm 1 tạ với 10 kg.",
+        "tip": "NHỚ ĐỔI KHỐI LƯỢNG: 1 yến = 10 kg; 1 tạ = 100 kg; 1 tấn = 1 000 kg = 10 tạ.",
+        "id": "LS4-02-26",
+        "topic": "Đơn vị khối lượng"
+      },
+      {
+        "q": "Một cửa hàng đã bán 8 yến na buổi sáng và 4 yến buổi chiều. Tổng cộng bán bao nhiêu kg?",
+        "a": [
+          "120 kg",
+          "12 kg",
+          "1200 kg"
+        ],
+        "right": 0,
+        "why": [
+          "✅ Cộng 8+4=12 yến, rồi đổi × 10 = 120 kg.",
+          "💡 Em còn thiếu bước đổi yến sang kg.",
+          "💡 Đây là hệ số của tạ."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1 – Nhận diện: Đánh dấu số liệu và đơn vị khối lượng trong đề. Trước khi tính, hãy đưa các đại lượng về cùng một đơn vị nếu cần.\nBước 2 – Thực hiện: Cộng 8+4=12 yến, rồi đổi × 10 = 120 kg.\nBước 3 – Kiểm tra: Thực hiện phép cộng, trừ hoặc phép đổi đơn vị theo yêu cầu, rồi ghi rõ đơn vị trong đáp số.\nKết luận: 120 kg.",
+        "mistake": "Lỗi thường gặp: cộng hoặc trừ trực tiếp hai số khi đơn vị chưa giống nhau; hoặc nhầm 1 tạ với 10 kg.",
+        "tip": "NHỚ ĐỔI KHỐI LƯỢNG: 1 yến = 10 kg; 1 tạ = 100 kg; 1 tấn = 1 000 kg = 10 tạ.",
+        "id": "LS4-02-27",
+        "topic": "Đơn vị khối lượng"
+      },
+      {
+        "q": "Một điểm thu gom được 15 yến na. Đổi ra ki-lô-gam?",
+        "a": [
+          "150 kg",
+          "1 500 kg",
+          "15 kg"
+        ],
+        "right": 0,
+        "why": [
+          "✅ 15 yến = 15 × 10 = 150 kg.",
+          "💡 15 yến = 15 × 10 = 150 kg.",
+          "💡 15 yến = 15 × 10 = 150 kg."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1 – Nhận diện: Đánh dấu số liệu và đơn vị khối lượng trong đề. Trước khi tính, hãy đưa các đại lượng về cùng một đơn vị nếu cần.\nBước 2 – Thực hiện: 15 yến = 15 × 10 = 150 kg.\nBước 3 – Kiểm tra: Thực hiện phép cộng, trừ hoặc phép đổi đơn vị theo yêu cầu, rồi ghi rõ đơn vị trong đáp số.\nKết luận: 150 kg.",
+        "mistake": "Lỗi thường gặp: cộng hoặc trừ trực tiếp hai số khi đơn vị chưa giống nhau; hoặc nhầm 1 tạ với 10 kg.",
+        "tip": "NHỚ ĐỔI KHỐI LƯỢNG: 1 yến = 10 kg; 1 tạ = 100 kg; 1 tấn = 1 000 kg = 10 tạ.",
+        "id": "LS4-02-28",
+        "topic": "Đơn vị khối lượng"
+      },
+      {
+        "q": "Một chuyến chở 2 tạ và 7 yến na. Khối lượng là bao nhiêu ki-lô-gam?",
+        "a": [
+          "270 kg",
+          "207 kg",
+          "2 700 kg"
+        ],
+        "right": 0,
+        "why": [
+          "✅ 2 tạ = 200 kg, 7 yến = 70 kg; tổng 270 kg.",
+          "💡 2 tạ = 200 kg, 7 yến = 70 kg; tổng 270 kg.",
+          "💡 2 tạ = 200 kg, 7 yến = 70 kg; tổng 270 kg."
+        ],
+        "level": "Cơ bản",
+        "steps": "Bước 1 – Nhận diện: Đánh dấu số liệu và đơn vị khối lượng trong đề. Trước khi tính, hãy đưa các đại lượng về cùng một đơn vị nếu cần.\nBước 2 – Thực hiện: 2 tạ = 200 kg, 7 yến = 70 kg; tổng 270 kg.\nBước 3 – Kiểm tra: Thực hiện phép cộng, trừ hoặc phép đổi đơn vị theo yêu cầu, rồi ghi rõ đơn vị trong đáp số.\nKết luận: 270 kg.",
+        "mistake": "Lỗi thường gặp: cộng hoặc trừ trực tiếp hai số khi đơn vị chưa giống nhau; hoặc nhầm 1 tạ với 10 kg.",
+        "tip": "NHỚ ĐỔI KHỐI LƯỢNG: 1 yến = 10 kg; 1 tạ = 100 kg; 1 tấn = 1 000 kg = 10 tạ.",
+        "id": "LS4-02-29",
+        "topic": "Đơn vị khối lượng"
+      },
+      {
+        "q": "Một xe chở 9 tạ na, giao 4 yến. Còn bao nhiêu ki-lô-gam?",
+        "a": [
+          "860 kg",
+          "940 kg",
+          "500 kg"
+        ],
+        "right": 0,
+        "why": [
+          "✅ 9 tạ = 900 kg, 4 yến = 40 kg; còn 860 kg.",
+          "💡 9 tạ = 900 kg, 4 yến = 40 kg; còn 860 kg.",
+          "💡 9 tạ = 900 kg, 4 yến = 40 kg; còn 860 kg."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1 – Nhận diện: Đánh dấu số liệu và đơn vị khối lượng trong đề. Trước khi tính, hãy đưa các đại lượng về cùng một đơn vị nếu cần.\nBước 2 – Thực hiện: 9 tạ = 900 kg, 4 yến = 40 kg; còn 860 kg.\nBước 3 – Kiểm tra: Thực hiện phép cộng, trừ hoặc phép đổi đơn vị theo yêu cầu, rồi ghi rõ đơn vị trong đáp số.\nKết luận: 860 kg.",
+        "mistake": "Lỗi thường gặp: cộng hoặc trừ trực tiếp hai số khi đơn vị chưa giống nhau; hoặc nhầm 1 tạ với 10 kg.",
+        "tip": "NHỚ ĐỔI KHỐI LƯỢNG: 1 yến = 10 kg; 1 tạ = 100 kg; 1 tấn = 1 000 kg = 10 tạ.",
+        "id": "LS4-02-30",
+        "topic": "Đơn vị khối lượng"
+      }
+    ]
+  },
+  {
+    "name": "Những nét đẹp quê hương",
+    "emoji": "⛰️",
+    "questions": [
+      {
+        "q": "Trên bản đồ tưởng tượng, một góc mở 125°. Đây là loại góc gì?",
+        "a": [
+          "Góc nhọn",
+          "Góc vuông",
+          "Góc tù"
+        ],
+        "right": 2,
+        "why": [
+          "Góc nhọn nhỏ hơn 90°.",
+          "Góc vuông bằng đúng 90°.",
+          "Chính xác! Góc tù lớn hơn 90° và nhỏ hơn 180°."
+        ],
+        "level": "Cơ bản",
+        "steps": "Bước 1 – Nhận diện: Quan sát số đo góc được ghi trong đề hoặc xác định góc cần phân loại.\nBước 2 – Thực hiện: Góc tù lớn hơn 90° và nhỏ hơn 180°.\nBước 3 – Kiểm tra: So sánh số đo với các mốc 90° và 180° để gọi đúng tên góc.\nKết luận: Góc tù.",
+        "mistake": "Lỗi thường gặp: nhầm góc tù với góc nhọn; nhớ so sánh số đo với 90° trước khi chọn.",
+        "tip": "GÓC NHỌN < 90°; GÓC VUÔNG = 90°; 90° < GÓC TÙ < 180°; GÓC BẸT = 180°.",
+        "id": "LS4-03-01",
+        "topic": "Góc và hình học"
+      },
+      {
+        "q": "Một góc của đường rẽ trong hình minh họa có số đo đúng 90°. Em gọi là?",
+        "a": [
+          "Góc vuông",
+          "Góc tù",
+          "Góc bẹt"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Góc 90° là góc vuông.",
+          "Góc tù lớn hơn 90°.",
+          "Góc bẹt có số đo 180°."
+        ],
+        "level": "Cơ bản",
+        "steps": "Bước 1 – Nhận diện: Quan sát số đo góc được ghi trong đề hoặc xác định góc cần phân loại.\nBước 2 – Thực hiện: Góc 90° là góc vuông.\nBước 3 – Kiểm tra: So sánh số đo với các mốc 90° và 180° để gọi đúng tên góc.\nKết luận: Góc vuông.",
+        "mistake": "Lỗi thường gặp: nhầm góc tù với góc nhọn; nhớ so sánh số đo với 90° trước khi chọn.",
+        "tip": "GÓC NHỌN < 90°; GÓC VUÔNG = 90°; 90° < GÓC TÙ < 180°; GÓC BẸT = 180°.",
+        "id": "LS4-03-02",
+        "topic": "Góc và hình học"
+      },
+      {
+        "q": "Bạn An cho rằng góc 60° là góc tù. Em sửa như thế nào?",
+        "a": [
+          "Góc bẹt",
+          "Góc nhọn",
+          "Góc vuông"
+        ],
+        "right": 1,
+        "why": [
+          "Góc bẹt bằng 180°.",
+          "Chính xác! 60° nhỏ hơn 90° nên là góc nhọn.",
+          "Góc vuông phải bằng 90°."
+        ],
+        "level": "Cơ bản",
+        "steps": "Bước 1 – Nhận diện: Quan sát số đo góc được ghi trong đề hoặc xác định góc cần phân loại.\nBước 2 – Thực hiện: 60° nhỏ hơn 90° nên là góc nhọn.\nBước 3 – Kiểm tra: So sánh số đo với các mốc 90° và 180° để gọi đúng tên góc.\nKết luận: Góc nhọn.",
+        "mistake": "Lỗi thường gặp: nhầm góc tù với góc nhọn; nhớ so sánh số đo với 90° trước khi chọn.",
+        "tip": "GÓC NHỌN < 90°; GÓC VUÔNG = 90°; 90° < GÓC TÙ < 180°; GÓC BẸT = 180°.",
+        "id": "LS4-03-03",
+        "topic": "Góc và hình học"
+      },
+      {
+        "q": "Khi đọc thước đo góc có hai thang số, em cần bắt đầu ở đâu?",
+        "a": [
+          "Thang số có số lớn hơn",
+          "Vạch 0° cùng phía với cạnh gốc của góc",
+          "Luôn chọn thang bên ngoài"
+        ],
+        "right": 1,
+        "why": [
+          "Không có quy tắc luôn chọn số lớn hơn.",
+          "Đúng! Căn tâm thước tại đỉnh và đọc thang bắt đầu ở 0° theo cạnh gốc.",
+          "Cần xem cạnh gốc trùng với vạch 0° của thang nào, không luôn là thang ngoài."
+        ],
+        "level": "Cơ bản",
+        "steps": "Bước 1 – Nhận diện: Quan sát số đo góc được ghi trong đề hoặc xác định góc cần phân loại.\nBước 2 – Thực hiện: Căn tâm thước tại đỉnh và đọc thang bắt đầu ở 0° theo cạnh gốc.\nBước 3 – Kiểm tra: So sánh số đo với các mốc 90° và 180° để gọi đúng tên góc.\nKết luận: Vạch 0° cùng phía với cạnh gốc của góc.",
+        "mistake": "Lỗi thường gặp: nhầm góc tù với góc nhọn; nhớ so sánh số đo với 90° trước khi chọn.",
+        "tip": "GÓC NHỌN < 90°; GÓC VUÔNG = 90°; 90° < GÓC TÙ < 180°; GÓC BẸT = 180°.",
+        "id": "LS4-03-04",
+        "topic": "Góc và hình học"
+      },
+      {
+        "q": "Trên bản đồ tưởng tượng Mẫu Sơn, góc tại ngã rẽ có số đo 20°. Đây là góc gì?",
+        "a": [
+          "Góc tù",
+          "Góc vuông",
+          "Góc nhọn"
+        ],
+        "right": 2,
+        "why": [
+          "💡 Góc tù phải lớn hơn 90° và nhỏ hơn 180°.",
+          "💡 Góc vuông bằng đúng 90°.",
+          "✅ 20° nhỏ hơn 90° nên là góc nhọn."
+        ],
+        "level": "Cơ bản",
+        "steps": "Bước 1 – Nhận diện: Quan sát số đo góc được ghi trong đề hoặc xác định góc cần phân loại.\nBước 2 – Thực hiện: 20° nhỏ hơn 90° nên là góc nhọn.\nBước 3 – Kiểm tra: So sánh số đo với các mốc 90° và 180° để gọi đúng tên góc.\nKết luận: Góc nhọn.",
+        "mistake": "Lỗi thường gặp: nhầm góc tù với góc nhọn; nhớ so sánh số đo với 90° trước khi chọn.",
+        "tip": "GÓC NHỌN < 90°; GÓC VUÔNG = 90°; 90° < GÓC TÙ < 180°; GÓC BẸT = 180°.",
+        "id": "LS4-03-05",
+        "topic": "Góc và hình học"
+      },
+      {
+        "q": "Theo sơ đồ ở Mẫu Sơn, một góc có số đo 107°. Hãy phân loại góc.",
+        "a": [
+          "Góc tù",
+          "Góc nhọn",
+          "Góc bẹt"
+        ],
+        "right": 0,
+        "why": [
+          "✅ 90° < 107° < 180°, nên đây là góc tù.",
+          "💡 Góc nhọn nhỏ hơn 90°.",
+          "💡 Góc bẹt bằng đúng 180°."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1 – Nhận diện: Quan sát số đo góc được ghi trong đề hoặc xác định góc cần phân loại.\nBước 2 – Thực hiện: 90° < 107° < 180°, nên đây là góc tù.\nBước 3 – Kiểm tra: So sánh số đo với các mốc 90° và 180° để gọi đúng tên góc.\nKết luận: Góc tù.",
+        "mistake": "Lỗi thường gặp: nhầm góc tù với góc nhọn; nhớ so sánh số đo với 90° trước khi chọn.",
+        "tip": "GÓC NHỌN < 90°; GÓC VUÔNG = 90°; 90° < GÓC TÙ < 180°; GÓC BẸT = 180°.",
+        "id": "LS4-03-06",
+        "topic": "Góc và hình học"
+      },
+      {
+        "q": "Trên một sơ đồ đường đi, ba góc kề nhau tạo thành góc bẹt 180°. Góc thứ nhất 50°, góc thứ hai lớn hơn góc thứ nhất 20°. Góc thứ ba bằng bao nhiêu?",
+        "a": [
+          "60°",
+          "70°",
+          "110°"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Góc thứ ba: 180° − 120° = 60°.",
+          "Cần làm đúng thứ tự các bước: Góc thứ hai: 50° + 20° = 70°. Góc thứ ba: 180° − 120° = 60°.",
+          "Thử tính lại và kiểm tra đơn vị: Góc thứ ba: 180° − 120° = 60°."
+        ],
+        "level": "Vận dụng",
+        "steps": "Bước 1: Góc thứ hai: 50° + 20° = 70°.\nBước 2: Tổng hai góc đầu: 50° + 70° = 120°.\nBước 3: Góc thứ ba: 180° − 120° = 60°.\nKết luận: 60°.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "GÓC BẸT: Tổng các góc tạo thành một góc bẹt là 180°. Các góc được giả định kề nhau và không chồng lấn.",
+        "id": "LS4-03-07",
+        "topic": "Góc và hình học"
+      },
+      {
+        "q": "Bản đồ minh họa ghi góc rẽ 140°. Góc này lớn hơn góc vuông bao nhiêu độ?",
+        "a": [
+          "230°",
+          "40°",
+          "50°"
+        ],
+        "right": 2,
+        "why": [
+          "💡 Câu hỏi yêu cầu tìm phần hơn, cần phép trừ.",
+          "💡 Em đang tính phần thiếu để đủ góc bẹt.",
+          "✅ Lấy 140° − 90° = 50°."
+        ],
+        "level": "Cơ bản",
+        "steps": "Bước 1 – Nhận diện: Vẽ hình dung góc theo đề và xác định góc mốc: góc vuông 90° hoặc góc bẹt 180°.\nBước 2 – Thực hiện: Lấy 140° − 90° = 50°.\nBước 3 – Kiểm tra: Muốn tìm phần góc còn lại hay độ chênh lệch, hãy lấy tổng số đo hoặc số đo lớn trừ đi số đo đã biết.\nKết luận: 50°.",
+        "mistake": "Lỗi thường gặp: cộng các góc trong khi đề yêu cầu phần còn thiếu hoặc độ chênh lệch.",
+        "tip": "GÓC VUÔNG = 90°; GÓC BẸT = 180°. Hai góc kề bù có tổng số đo 180°.",
+        "id": "LS4-03-08",
+        "topic": "Góc và hình học"
+      },
+      {
+        "q": "Một kim chỉ hướng trên sơ đồ quay 55° từ tia gốc. Muốn quay đủ góc vuông, cần quay thêm bao nhiêu?",
+        "a": [
+          "35°",
+          "125°",
+          "145°"
+        ],
+        "right": 0,
+        "why": [
+          "✅ Góc vuông 90°; còn thiếu 90° − 55° = 35°.",
+          "💡 Đây là số độ để đủ góc bẹt 180°.",
+          "💡 Muốn biết phần thiếu phải lấy 90° trừ số đã quay."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1 – Nhận diện: Vẽ hình dung góc theo đề và xác định góc mốc: góc vuông 90° hoặc góc bẹt 180°.\nBước 2 – Thực hiện: Góc vuông 90°; còn thiếu 90° − 55° = 35°.\nBước 3 – Kiểm tra: Muốn tìm phần góc còn lại hay độ chênh lệch, hãy lấy tổng số đo hoặc số đo lớn trừ đi số đo đã biết.\nKết luận: 35°.",
+        "mistake": "Lỗi thường gặp: cộng các góc trong khi đề yêu cầu phần còn thiếu hoặc độ chênh lệch.",
+        "tip": "GÓC VUÔNG = 90°; GÓC BẸT = 180°. Hai góc kề bù có tổng số đo 180°.",
+        "id": "LS4-03-09",
+        "topic": "Góc và hình học"
+      },
+      {
+        "q": "Trên sơ đồ, ba góc kề nhau tạo thành góc bẹt. Góc thứ nhất 45°, góc thứ hai gấp đôi góc thứ nhất. Góc thứ ba bằng bao nhiêu?",
+        "a": [
+          "45°",
+          "90°",
+          "135°"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Góc còn lại: 180° − (45° + 90°) = 45°.",
+          "Cần làm đúng thứ tự các bước: Góc thứ hai: 45° × 2 = 90°. Góc còn lại: 180° − (45° + 90°) = 45°.",
+          "Thử tính lại và kiểm tra đơn vị: Góc còn lại: 180° − (45° + 90°) = 45°."
+        ],
+        "level": "Vận dụng",
+        "steps": "Bước 1: Góc thứ hai: 45° × 2 = 90°.\nBước 2: Góc còn lại: 180° − (45° + 90°) = 45°.\nKết luận: 45°.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "GÓC KỀ: Tổng ba góc ở đây bằng 180°. Các góc được giả định kề nhau và không chồng lấn.",
+        "id": "LS4-03-10",
+        "topic": "Góc và hình học"
+      },
+      {
+        "q": "Trên bản đồ tưởng tượng Mẫu Sơn, góc tại ngã rẽ có số đo 33°. Đây là góc gì?",
+        "a": [
+          "Góc tù",
+          "Góc vuông",
+          "Góc nhọn"
+        ],
+        "right": 2,
+        "why": [
+          "💡 Góc tù phải lớn hơn 90° và nhỏ hơn 180°.",
+          "💡 Góc vuông bằng đúng 90°.",
+          "✅ 33° nhỏ hơn 90° nên là góc nhọn."
+        ],
+        "level": "Cơ bản",
+        "steps": "Bước 1 – Nhận diện: Quan sát số đo góc được ghi trong đề hoặc xác định góc cần phân loại.\nBước 2 – Thực hiện: 33° nhỏ hơn 90° nên là góc nhọn.\nBước 3 – Kiểm tra: So sánh số đo với các mốc 90° và 180° để gọi đúng tên góc.\nKết luận: Góc nhọn.",
+        "mistake": "Lỗi thường gặp: nhầm góc tù với góc nhọn; nhớ so sánh số đo với 90° trước khi chọn.",
+        "tip": "GÓC NHỌN < 90°; GÓC VUÔNG = 90°; 90° < GÓC TÙ < 180°; GÓC BẸT = 180°.",
+        "id": "LS4-03-11",
+        "topic": "Góc và hình học"
+      },
+      {
+        "q": "Theo sơ đồ ở Mẫu Sơn, một góc có số đo 149°. Hãy phân loại góc.",
+        "a": [
+          "Góc tù",
+          "Góc nhọn",
+          "Góc bẹt"
+        ],
+        "right": 0,
+        "why": [
+          "✅ 90° < 149° < 180°, nên đây là góc tù.",
+          "💡 Góc nhọn nhỏ hơn 90°.",
+          "💡 Góc bẹt bằng đúng 180°."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1 – Nhận diện: Quan sát số đo góc được ghi trong đề hoặc xác định góc cần phân loại.\nBước 2 – Thực hiện: 90° < 149° < 180°, nên đây là góc tù.\nBước 3 – Kiểm tra: So sánh số đo với các mốc 90° và 180° để gọi đúng tên góc.\nKết luận: Góc tù.",
+        "mistake": "Lỗi thường gặp: nhầm góc tù với góc nhọn; nhớ so sánh số đo với 90° trước khi chọn.",
+        "tip": "GÓC NHỌN < 90°; GÓC VUÔNG = 90°; 90° < GÓC TÙ < 180°; GÓC BẸT = 180°.",
+        "id": "LS4-03-12",
+        "topic": "Góc và hình học"
+      },
+      {
+        "q": "Một kim chỉ hướng quay 30°, rồi quay tiếp cùng chiều 65°. Góc cuối cùng lớn hơn góc vuông bao nhiêu độ?",
+        "a": [
+          "5°",
+          "25°",
+          "95°"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Góc quay lớn hơn 90° là 95° − 90° = 5°.",
+          "Cần làm đúng thứ tự các bước: Tổng góc quay: 30° + 65° = 95°. Góc quay lớn hơn 90° là 95° − 90° = 5°.",
+          "Thử tính lại và kiểm tra đơn vị: Góc quay lớn hơn 90° là 95° − 90° = 5°."
+        ],
+        "level": "Vận dụng",
+        "steps": "Bước 1: Tổng góc quay: 30° + 65° = 95°.\nBước 2: Góc quay lớn hơn 90° là 95° − 90° = 5°.\nKết luận: 5°.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "GÓC VUÔNG: Dùng mốc 90° để so sánh.",
+        "id": "LS4-03-13",
+        "topic": "Góc và hình học"
+      },
+      {
+        "q": "Trên sơ đồ, góc rẽ 125° lớn hơn góc vuông bao nhiêu độ?",
+        "a": [
+          "25°",
+          "35°",
+          "45°"
+        ],
+        "right": 1,
+        "why": [
+          "💡 Lấy 125° − 90° = 35°.",
+          "✅ Lấy 125° − 90° = 35°.",
+          "💡 Lấy 125° − 90° = 35°."
+        ],
+        "level": "Cơ bản",
+        "steps": "Bước 1 – Nhận diện: Vẽ hình dung góc theo đề và xác định góc mốc: góc vuông 90° hoặc góc bẹt 180°.\nBước 2 – Thực hiện: Lấy 125° − 90° = 35°.\nBước 3 – Kiểm tra: Muốn tìm phần góc còn lại hay độ chênh lệch, hãy lấy tổng số đo hoặc số đo lớn trừ đi số đo đã biết.\nKết luận: 35°.",
+        "mistake": "Lỗi thường gặp: cộng các góc trong khi đề yêu cầu phần còn thiếu hoặc độ chênh lệch.",
+        "tip": "GÓC VUÔNG = 90°; GÓC BẸT = 180°. Hai góc kề bù có tổng số đo 180°.",
+        "id": "LS4-03-14",
+        "topic": "Góc và hình học"
+      },
+      {
+        "q": "Một hướng chuyển động tạo góc 160°. Góc này lớn hơn góc vuông bao nhiêu độ?",
+        "a": [
+          "70°",
+          "60°",
+          "80°"
+        ],
+        "right": 0,
+        "why": [
+          "✅ 160° − 90° = 70°.",
+          "💡 160° − 90° = 70°.",
+          "💡 160° − 90° = 70°."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1 – Nhận diện: Vẽ hình dung góc theo đề và xác định góc mốc: góc vuông 90° hoặc góc bẹt 180°.\nBước 2 – Thực hiện: 160° − 90° = 70°.\nBước 3 – Kiểm tra: Muốn tìm phần góc còn lại hay độ chênh lệch, hãy lấy tổng số đo hoặc số đo lớn trừ đi số đo đã biết.\nKết luận: 70°.",
+        "mistake": "Lỗi thường gặp: cộng các góc trong khi đề yêu cầu phần còn thiếu hoặc độ chênh lệch.",
+        "tip": "GÓC VUÔNG = 90°; GÓC BẸT = 180°. Hai góc kề bù có tổng số đo 180°.",
+        "id": "LS4-03-15",
+        "topic": "Góc và hình học"
+      },
+      {
+        "q": "Cánh cửa mô hình đang mở 120°. Người ta khép bớt 35°. Góc mở còn lại thuộc loại góc nào?",
+        "a": [
+          "Góc nhọn",
+          "Góc vuông",
+          "Góc tù"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Vì 85° nhỏ hơn 90° và lớn hơn 0° nên đó là góc nhọn.",
+          "Cần làm đúng thứ tự các bước: Góc mở còn lại: 120° − 35° = 85°. Vì 85° nhỏ hơn 90° và lớn hơn 0° nên đó là góc nhọn.",
+          "Thử tính lại và kiểm tra đơn vị: Vì 85° nhỏ hơn 90° và lớn hơn 0° nên đó là góc nhọn."
+        ],
+        "level": "Vận dụng",
+        "steps": "Bước 1: Góc mở còn lại: 120° − 35° = 85°.\nBước 2: Vì 85° nhỏ hơn 90° và lớn hơn 0° nên đó là góc nhọn.\nKết luận: Góc nhọn.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "NHẬN BIẾT GÓC: Góc nhọn nhỏ hơn góc vuông 90°.",
+        "id": "LS4-03-16",
+        "topic": "Góc và hình học"
+      },
+      {
+        "q": "Trên bản đồ tưởng tượng Mẫu Sơn, góc tại ngã rẽ có số đo 46°. Đây là góc gì?",
+        "a": [
+          "Góc tù",
+          "Góc vuông",
+          "Góc nhọn"
+        ],
+        "right": 2,
+        "why": [
+          "💡 Góc tù phải lớn hơn 90° và nhỏ hơn 180°.",
+          "💡 Góc vuông bằng đúng 90°.",
+          "✅ 46° nhỏ hơn 90° nên là góc nhọn."
+        ],
+        "level": "Cơ bản",
+        "steps": "Bước 1 – Nhận diện: Quan sát số đo góc được ghi trong đề hoặc xác định góc cần phân loại.\nBước 2 – Thực hiện: 46° nhỏ hơn 90° nên là góc nhọn.\nBước 3 – Kiểm tra: So sánh số đo với các mốc 90° và 180° để gọi đúng tên góc.\nKết luận: Góc nhọn.",
+        "mistake": "Lỗi thường gặp: nhầm góc tù với góc nhọn; nhớ so sánh số đo với 90° trước khi chọn.",
+        "tip": "GÓC NHỌN < 90°; GÓC VUÔNG = 90°; 90° < GÓC TÙ < 180°; GÓC BẸT = 180°.",
+        "id": "LS4-03-17",
+        "topic": "Góc và hình học"
+      },
+      {
+        "q": "Theo sơ đồ ở Mẫu Sơn, một góc có số đo 121°. Hãy phân loại góc.",
+        "a": [
+          "Góc tù",
+          "Góc nhọn",
+          "Góc bẹt"
+        ],
+        "right": 0,
+        "why": [
+          "✅ 90° < 121° < 180°, nên đây là góc tù.",
+          "💡 Góc nhọn nhỏ hơn 90°.",
+          "💡 Góc bẹt bằng đúng 180°."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1 – Nhận diện: Quan sát số đo góc được ghi trong đề hoặc xác định góc cần phân loại.\nBước 2 – Thực hiện: 90° < 121° < 180°, nên đây là góc tù.\nBước 3 – Kiểm tra: So sánh số đo với các mốc 90° và 180° để gọi đúng tên góc.\nKết luận: Góc tù.",
+        "mistake": "Lỗi thường gặp: nhầm góc tù với góc nhọn; nhớ so sánh số đo với 90° trước khi chọn.",
+        "tip": "GÓC NHỌN < 90°; GÓC VUÔNG = 90°; 90° < GÓC TÙ < 180°; GÓC BẸT = 180°.",
+        "id": "LS4-03-18",
+        "topic": "Góc và hình học"
+      },
+      {
+        "q": "Một hình minh họa có ba góc kề nhau tạo thành góc bẹt. Hai góc đầu lần lượt là 70° và 35°. Góc thứ ba bằng bao nhiêu?",
+        "a": [
+          "75°",
+          "105°",
+          "110°"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Góc còn lại: 180° − 105° = 75°.",
+          "Cần làm đúng thứ tự các bước: Tổng hai góc đầu: 70° + 35° = 105°. Góc còn lại: 180° − 105° = 75°.",
+          "Thử tính lại và kiểm tra đơn vị: Góc còn lại: 180° − 105° = 75°."
+        ],
+        "level": "Vận dụng",
+        "steps": "Bước 1: Tổng hai góc đầu: 70° + 35° = 105°.\nBước 2: Góc còn lại: 180° − 105° = 75°.\nKết luận: 75°.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "PHẦN GÓC CÒN LẠI: Lấy 180° trừ tổng góc đã biết. Các góc được giả định kề nhau và không chồng lấn.",
+        "id": "LS4-03-19",
+        "topic": "Góc và hình học"
+      },
+      {
+        "q": "Góc chỉ đường bằng 110°. Độ lớn chênh với góc vuông là bao nhiêu?",
+        "a": [
+          "30°",
+          "20°",
+          "10°"
+        ],
+        "right": 1,
+        "why": [
+          "💡 110° − 90° = 20°.",
+          "✅ 110° − 90° = 20°.",
+          "💡 110° − 90° = 20°."
+        ],
+        "level": "Cơ bản",
+        "steps": "Bước 1 – Nhận diện: Vẽ hình dung góc theo đề và xác định góc mốc: góc vuông 90° hoặc góc bẹt 180°.\nBước 2 – Thực hiện: 110° − 90° = 20°.\nBước 3 – Kiểm tra: Muốn tìm phần góc còn lại hay độ chênh lệch, hãy lấy tổng số đo hoặc số đo lớn trừ đi số đo đã biết.\nKết luận: 20°.",
+        "mistake": "Lỗi thường gặp: cộng các góc trong khi đề yêu cầu phần còn thiếu hoặc độ chênh lệch.",
+        "tip": "GÓC VUÔNG = 90°; GÓC BẸT = 180°. Hai góc kề bù có tổng số đo 180°.",
+        "id": "LS4-03-20",
+        "topic": "Góc và hình học"
+      },
+      {
+        "q": "Một góc trên bản vẽ là 155°. Góc này vượt 90° bao nhiêu độ?",
+        "a": [
+          "55°",
+          "65°",
+          "45°"
+        ],
+        "right": 1,
+        "why": [
+          "💡 155° − 90° = 65°.",
+          "✅ 155° − 90° = 65°.",
+          "💡 155° − 90° = 65°."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1 – Nhận diện: Vẽ hình dung góc theo đề và xác định góc mốc: góc vuông 90° hoặc góc bẹt 180°.\nBước 2 – Thực hiện: 155° − 90° = 65°.\nBước 3 – Kiểm tra: Muốn tìm phần góc còn lại hay độ chênh lệch, hãy lấy tổng số đo hoặc số đo lớn trừ đi số đo đã biết.\nKết luận: 65°.",
+        "mistake": "Lỗi thường gặp: cộng các góc trong khi đề yêu cầu phần còn thiếu hoặc độ chênh lệch.",
+        "tip": "GÓC VUÔNG = 90°; GÓC BẸT = 180°. Hai góc kề bù có tổng số đo 180°.",
+        "id": "LS4-03-21",
+        "topic": "Góc và hình học"
+      },
+      {
+        "q": "Kim của một mô hình quay 75°, sau đó quay thêm 40° cùng chiều. Muốn đủ góc bẹt, kim phải quay thêm bao nhiêu độ?",
+        "a": [
+          "65°",
+          "25°",
+          "115°"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Để đủ góc bẹt cần thêm 180° − 115° = 65°.",
+          "Cần làm đúng thứ tự các bước: Kim đã quay 75° + 40° = 115°. Để đủ góc bẹt cần thêm 180° − 115° = 65°.",
+          "Thử tính lại và kiểm tra đơn vị: Để đủ góc bẹt cần thêm 180° − 115° = 65°."
+        ],
+        "level": "Vận dụng",
+        "steps": "Bước 1: Kim đã quay 75° + 40° = 115°.\nBước 2: Để đủ góc bẹt cần thêm 180° − 115° = 65°.\nKết luận: 65°.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "GÓC BẸT 180°: Lấy tổng góc đã quay rồi tìm phần thiếu.",
+        "id": "LS4-03-22",
+        "topic": "Góc và hình học"
+      },
+      {
+        "q": "Trên bản đồ tưởng tượng Mẫu Sơn, góc tại ngã rẽ có số đo 59°. Đây là góc gì?",
+        "a": [
+          "Góc tù",
+          "Góc vuông",
+          "Góc nhọn"
+        ],
+        "right": 2,
+        "why": [
+          "💡 Góc tù phải lớn hơn 90° và nhỏ hơn 180°.",
+          "💡 Góc vuông bằng đúng 90°.",
+          "✅ 59° nhỏ hơn 90° nên là góc nhọn."
+        ],
+        "level": "Cơ bản",
+        "steps": "Bước 1 – Nhận diện: Quan sát số đo góc được ghi trong đề hoặc xác định góc cần phân loại.\nBước 2 – Thực hiện: 59° nhỏ hơn 90° nên là góc nhọn.\nBước 3 – Kiểm tra: So sánh số đo với các mốc 90° và 180° để gọi đúng tên góc.\nKết luận: Góc nhọn.",
+        "mistake": "Lỗi thường gặp: nhầm góc tù với góc nhọn; nhớ so sánh số đo với 90° trước khi chọn.",
+        "tip": "GÓC NHỌN < 90°; GÓC VUÔNG = 90°; 90° < GÓC TÙ < 180°; GÓC BẸT = 180°.",
+        "id": "LS4-03-23",
+        "topic": "Góc và hình học"
+      },
+      {
+        "q": "Theo sơ đồ ở Mẫu Sơn, một góc có số đo 163°. Hãy phân loại góc.",
+        "a": [
+          "Góc tù",
+          "Góc nhọn",
+          "Góc bẹt"
+        ],
+        "right": 0,
+        "why": [
+          "✅ 90° < 163° < 180°, nên đây là góc tù.",
+          "💡 Góc nhọn nhỏ hơn 90°.",
+          "💡 Góc bẹt bằng đúng 180°."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1 – Nhận diện: Quan sát số đo góc được ghi trong đề hoặc xác định góc cần phân loại.\nBước 2 – Thực hiện: 90° < 163° < 180°, nên đây là góc tù.\nBước 3 – Kiểm tra: So sánh số đo với các mốc 90° và 180° để gọi đúng tên góc.\nKết luận: Góc tù.",
+        "mistake": "Lỗi thường gặp: nhầm góc tù với góc nhọn; nhớ so sánh số đo với 90° trước khi chọn.",
+        "tip": "GÓC NHỌN < 90°; GÓC VUÔNG = 90°; 90° < GÓC TÙ < 180°; GÓC BẸT = 180°.",
+        "id": "LS4-03-24",
+        "topic": "Góc và hình học"
+      },
+      {
+        "q": "Hai góc kề nhau tạo thành góc bẹt 180°. Một góc đo 30°. Góc còn lại bằng bao nhiêu?",
+        "a": [
+          "210°",
+          "150°",
+          "60°"
+        ],
+        "right": 1,
+        "why": [
+          "💡 Tổng hai góc là 180°, không phải cộng thêm.",
+          "✅ Góc bẹt 180°, nên góc còn lại = 180° − 30° = 150°.",
+          "💡 Em đang dùng mốc 90° của góc vuông."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1 – Nhận diện: Vẽ hình dung góc theo đề và xác định góc mốc: góc vuông 90° hoặc góc bẹt 180°.\nBước 2 – Thực hiện: Góc bẹt 180°, nên góc còn lại = 180° − 30° = 150°.\nBước 3 – Kiểm tra: Muốn tìm phần góc còn lại hay độ chênh lệch, hãy lấy tổng số đo hoặc số đo lớn trừ đi số đo đã biết.\nKết luận: 150°.",
+        "mistake": "Lỗi thường gặp: cộng các góc trong khi đề yêu cầu phần còn thiếu hoặc độ chênh lệch.",
+        "tip": "GÓC VUÔNG = 90°; GÓC BẸT = 180°. Hai góc kề bù có tổng số đo 180°.",
+        "id": "LS4-03-25",
+        "topic": "Góc và hình học"
+      },
+      {
+        "q": "Trên mô hình, kim chỉ hướng đã quay 35°. Cần quay thêm bao nhiêu để đủ 90°?",
+        "a": [
+          "65°",
+          "55°",
+          "45°"
+        ],
+        "right": 1,
+        "why": [
+          "💡 90° − 35° = 55°.",
+          "✅ 90° − 35° = 55°.",
+          "💡 90° − 35° = 55°."
+        ],
+        "level": "Cơ bản",
+        "steps": "Bước 1 – Nhận diện: Vẽ hình dung góc theo đề và xác định góc mốc: góc vuông 90° hoặc góc bẹt 180°.\nBước 2 – Thực hiện: 90° − 35° = 55°.\nBước 3 – Kiểm tra: Muốn tìm phần góc còn lại hay độ chênh lệch, hãy lấy tổng số đo hoặc số đo lớn trừ đi số đo đã biết.\nKết luận: 55°.",
+        "mistake": "Lỗi thường gặp: cộng các góc trong khi đề yêu cầu phần còn thiếu hoặc độ chênh lệch.",
+        "tip": "GÓC VUÔNG = 90°; GÓC BẸT = 180°. Hai góc kề bù có tổng số đo 180°.",
+        "id": "LS4-03-26",
+        "topic": "Góc và hình học"
+      },
+      {
+        "q": "Kim trên la bàn minh họa đã quay 62°. Còn bao nhiêu độ để đủ góc vuông?",
+        "a": [
+          "28°",
+          "38°",
+          "18°"
+        ],
+        "right": 0,
+        "why": [
+          "✅ 90° − 62° = 28°.",
+          "💡 90° − 62° = 28°.",
+          "💡 90° − 62° = 28°."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1 – Nhận diện: Vẽ hình dung góc theo đề và xác định góc mốc: góc vuông 90° hoặc góc bẹt 180°.\nBước 2 – Thực hiện: 90° − 62° = 28°.\nBước 3 – Kiểm tra: Muốn tìm phần góc còn lại hay độ chênh lệch, hãy lấy tổng số đo hoặc số đo lớn trừ đi số đo đã biết.\nKết luận: 28°.",
+        "mistake": "Lỗi thường gặp: cộng các góc trong khi đề yêu cầu phần còn thiếu hoặc độ chênh lệch.",
+        "tip": "GÓC VUÔNG = 90°; GÓC BẸT = 180°. Hai góc kề bù có tổng số đo 180°.",
+        "id": "LS4-03-27",
+        "topic": "Góc và hình học"
+      },
+      {
+        "q": "Trên sơ đồ đường đi, góc A là 90°. Góc B kề bù với góc A. Bằng bao nhiêu độ?",
+        "a": [
+          "270°",
+          "90°",
+          "0°"
+        ],
+        "right": 1,
+        "why": [
+          "💡 Khi tìm phần còn lại trong 180°, hãy trừ.",
+          "✅ Hai góc kề bù có tổng 180°. Góc B = 90°.",
+          "💡 Không phải hai góc phụ nhau 90°."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1 – Nhận diện: Vẽ hình dung góc theo đề và xác định góc mốc: góc vuông 90° hoặc góc bẹt 180°.\nBước 2 – Thực hiện: Hai góc kề bù có tổng 180°. Góc B = 90°.\nBước 3 – Kiểm tra: Muốn tìm phần góc còn lại hay độ chênh lệch, hãy lấy tổng số đo hoặc số đo lớn trừ đi số đo đã biết.\nKết luận: 90°.",
+        "mistake": "Lỗi thường gặp: cộng các góc trong khi đề yêu cầu phần còn thiếu hoặc độ chênh lệch.",
+        "tip": "GÓC VUÔNG = 90°; GÓC BẸT = 180°. Hai góc kề bù có tổng số đo 180°.",
+        "id": "LS4-03-28",
+        "topic": "Góc và hình học"
+      },
+      {
+        "q": "Trên bản đồ tưởng tượng Mẫu Sơn, góc tại ngã rẽ có số đo 72°. Đây là góc gì?",
+        "a": [
+          "Góc tù",
+          "Góc vuông",
+          "Góc nhọn"
+        ],
+        "right": 2,
+        "why": [
+          "💡 Góc tù phải lớn hơn 90° và nhỏ hơn 180°.",
+          "💡 Góc vuông bằng đúng 90°.",
+          "✅ 72° nhỏ hơn 90° nên là góc nhọn."
+        ],
+        "level": "Cơ bản",
+        "steps": "Bước 1 – Nhận diện: Quan sát số đo góc được ghi trong đề hoặc xác định góc cần phân loại.\nBước 2 – Thực hiện: 72° nhỏ hơn 90° nên là góc nhọn.\nBước 3 – Kiểm tra: So sánh số đo với các mốc 90° và 180° để gọi đúng tên góc.\nKết luận: Góc nhọn.",
+        "mistake": "Lỗi thường gặp: nhầm góc tù với góc nhọn; nhớ so sánh số đo với 90° trước khi chọn.",
+        "tip": "GÓC NHỌN < 90°; GÓC VUÔNG = 90°; 90° < GÓC TÙ < 180°; GÓC BẸT = 180°.",
+        "id": "LS4-03-29",
+        "topic": "Góc và hình học"
+      },
+      {
+        "q": "Theo sơ đồ ở Mẫu Sơn, một góc có số đo 135°. Hãy phân loại góc.",
+        "a": [
+          "Góc tù",
+          "Góc nhọn",
+          "Góc bẹt"
+        ],
+        "right": 0,
+        "why": [
+          "✅ 90° < 135° < 180°, nên đây là góc tù.",
+          "💡 Góc nhọn nhỏ hơn 90°.",
+          "💡 Góc bẹt bằng đúng 180°."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1 – Nhận diện: Quan sát số đo góc được ghi trong đề hoặc xác định góc cần phân loại.\nBước 2 – Thực hiện: 90° < 135° < 180°, nên đây là góc tù.\nBước 3 – Kiểm tra: So sánh số đo với các mốc 90° và 180° để gọi đúng tên góc.\nKết luận: Góc tù.",
+        "mistake": "Lỗi thường gặp: nhầm góc tù với góc nhọn; nhớ so sánh số đo với 90° trước khi chọn.",
+        "tip": "GÓC NHỌN < 90°; GÓC VUÔNG = 90°; 90° < GÓC TÙ < 180°; GÓC BẸT = 180°.",
+        "id": "LS4-03-30",
+        "topic": "Góc và hình học"
+      }
+    ]
+  },
+  {
+    "name": "Hương hồi xứ Lạng",
+    "emoji": "🌟",
+    "questions": [
+      {
+        "q": "Trong tiết học tìm hiểu hoa hồi xứ Lạng, 6 nhóm trưng bày, mỗi nhóm 8 mô hình bông hồi. Cả lớp trưng bày bao nhiêu mô hình bông hồi?",
+        "a": [
+          "40 mô hình",
+          "48 mô hình",
+          "56 mô hình"
+        ],
+        "right": 1,
+        "why": [
+          "Chưa đúng. Có 6 nhóm, mỗi nhóm 8 mô hình: 6 × 8 = 48 mô hình.",
+          "Đúng! Có 6 nhóm, mỗi nhóm 8 mô hình: 6 × 8 = 48 mô hình.",
+          "Chưa đúng. Có 6 nhóm, mỗi nhóm 8 mô hình: 6 × 8 = 48 mô hình."
+        ],
+        "steps": "Bước 1: Xác định dữ kiện và phép tính phù hợp.\nBước 2: Có 6 nhóm, mỗi nhóm 8 mô hình: 6 × 8 = 48 mô hình.\nKết luận: 48 mô hình.",
+        "mistake": "Tìm tổng số mô hình của các nhóm bằng phép nhân.",
+        "tip": "HOA HỒI: Mô hình dùng trong bài học, không phải số liệu sản lượng thực tế.",
+        "level": "Cơ bản",
+        "id": "LS4-04-01",
+        "topic": "Phép tính và giải toán với hoa hồi"
+      },
+      {
+        "q": "Trong hoạt động đóng gói giả định, 72 túi hồi được chia đều vào 8 hộp. Mỗi hộp có bao nhiêu túi?",
+        "a": [
+          "8 túi",
+          "9 túi",
+          "10 túi"
+        ],
+        "right": 1,
+        "why": [
+          "Chưa đúng. Số túi trong mỗi hộp: 72 : 8 = 9 túi.",
+          "Đúng! Số túi trong mỗi hộp: 72 : 8 = 9 túi.",
+          "Chưa đúng. Số túi trong mỗi hộp: 72 : 8 = 9 túi."
+        ],
+        "steps": "Bước 1: Xác định dữ kiện và phép tính phù hợp.\nBước 2: Số túi trong mỗi hộp: 72 : 8 = 9 túi.\nKết luận: 9 túi.",
+        "mistake": "Chia đều thì lấy tổng số túi chia cho số hộp.",
+        "tip": "CHIA ĐỀU: Tổng số lượng : số nhóm.",
+        "level": "Cơ bản",
+        "id": "LS4-04-02",
+        "topic": "Phép tính và giải toán với hoa hồi"
+      },
+      {
+        "q": "Một nhóm học sinh làm 125 tấm thẻ giới thiệu hoa hồi, sau đó làm thêm 35 tấm. Nhóm có bao nhiêu tấm thẻ?",
+        "a": [
+          "150 tấm",
+          "160 tấm",
+          "170 tấm"
+        ],
+        "right": 1,
+        "why": [
+          "Chưa đúng. Số thẻ sau khi làm thêm: 125 + 35 = 160 tấm.",
+          "Đúng! Số thẻ sau khi làm thêm: 125 + 35 = 160 tấm.",
+          "Chưa đúng. Số thẻ sau khi làm thêm: 125 + 35 = 160 tấm."
+        ],
+        "steps": "Bước 1: Xác định dữ kiện và phép tính phù hợp.\nBước 2: Số thẻ sau khi làm thêm: 125 + 35 = 160 tấm.\nKết luận: 160 tấm.",
+        "mistake": "Đọc từ “thêm” để xác định phép cộng.",
+        "tip": "CỘNG: Số ban đầu + số làm thêm.",
+        "level": "Cơ bản",
+        "id": "LS4-04-03",
+        "topic": "Phép tính và giải toán với hoa hồi"
+      },
+      {
+        "q": "Câu lạc bộ chuẩn bị 240 nhãn dán cho góc giới thiệu hồi Văn Quan, đã dùng 65 nhãn. Còn lại bao nhiêu nhãn?",
+        "a": [
+          "165 nhãn",
+          "175 nhãn",
+          "185 nhãn"
+        ],
+        "right": 1,
+        "why": [
+          "Chưa đúng. Số nhãn còn lại: 240 − 65 = 175 nhãn.",
+          "Đúng! Số nhãn còn lại: 240 − 65 = 175 nhãn.",
+          "Chưa đúng. Số nhãn còn lại: 240 − 65 = 175 nhãn."
+        ],
+        "steps": "Bước 1: Xác định dữ kiện và phép tính phù hợp.\nBước 2: Số nhãn còn lại: 240 − 65 = 175 nhãn.\nKết luận: 175 nhãn.",
+        "mistake": "Lấy số nhãn có ban đầu trừ số đã sử dụng.",
+        "tip": "TRỪ: Số ban đầu − số đã dùng.",
+        "level": "Cơ bản",
+        "id": "LS4-04-04",
+        "topic": "Phép tính và giải toán với hoa hồi"
+      },
+      {
+        "q": "Trong bài toán mô phỏng, 7 giỏ có 12 gói hồi mỗi giỏ. Có tất cả bao nhiêu gói hồi?",
+        "a": [
+          "74 gói",
+          "84 gói",
+          "94 gói"
+        ],
+        "right": 1,
+        "why": [
+          "Chưa đúng. Tổng số gói hồi: 7 × 12 = 84 gói.",
+          "Đúng! Tổng số gói hồi: 7 × 12 = 84 gói.",
+          "Chưa đúng. Tổng số gói hồi: 7 × 12 = 84 gói."
+        ],
+        "steps": "Bước 1: Xác định dữ kiện và phép tính phù hợp.\nBước 2: Tổng số gói hồi: 7 × 12 = 84 gói.\nKết luận: 84 gói.",
+        "mistake": "Mỗi giỏ có số gói như nhau, dùng phép nhân.",
+        "tip": "NHÂN: Số giỏ × số gói mỗi giỏ.",
+        "level": "Cơ bản",
+        "id": "LS4-04-05",
+        "topic": "Phép tính và giải toán với hoa hồi"
+      },
+      {
+        "q": "Ở vườn hồi Văn Quan, tổ của Lan có 345 túi hồi, đã chuyển đi 50 túi hồi. Hỏi còn lại bao nhiêu túi hồi?",
+        "a": [
+          "295",
+          "345",
+          "245"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! 345 − 50 = 295.",
+          "Chưa đúng. Không cộng khi đã chuyển đi; còn lại cần trừ. Hãy tính lại: 345 − 50 = 295.",
+          "Chưa đúng. Không cộng khi đã chuyển đi; còn lại cần trừ. Hãy tính lại: 345 − 50 = 295."
+        ],
+        "steps": "Bước 1: Xác định dữ kiện: 345 và 50; bài yêu cầu tính hiệu.\nBước 2: Chọn phép tính phù hợp với tình huống: 345 − 50 = 295.\nBước 3: Đáp số: 295 túi hồi. Đọc lại câu hỏi, kiểm tra phép tính và ghi đúng đơn vị.",
+        "mistake": "Không cộng khi đã chuyển đi; còn lại cần trừ.",
+        "tip": "“Còn lại” gợi phép trừ.",
+        "level": "Cơ bản",
+        "id": "LS4-04-06",
+        "topic": "Phép tính và giải toán với hoa hồi"
+      },
+      {
+        "q": "Ở điểm thu hoạch hồi ở xứ Lạng, mỗi thùng đựng 14 bó hồi. Có 5 thùng như vậy. Hỏi có tất cả bao nhiêu bó hồi?",
+        "a": [
+          "70",
+          "75",
+          "65"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! 14 × 5 = 70.",
+          "Chưa đúng. Có nhiều thùng như nhau, phải nhân số trong một thùng với số thùng. Hãy tính lại: 14 × 5 = 70.",
+          "Chưa đúng. Có nhiều thùng như nhau, phải nhân số trong một thùng với số thùng. Hãy tính lại: 14 × 5 = 70."
+        ],
+        "steps": "Bước 1: Xác định dữ kiện: 14 và 5; bài yêu cầu tính số lượng tất cả.\nBước 2: Chọn phép tính phù hợp với tình huống: 14 × 5 = 70.\nBước 3: Đáp số: 70 bó hồi. Đọc lại câu hỏi, kiểm tra phép tính và ghi đúng đơn vị.",
+        "mistake": "Có nhiều thùng như nhau, phải nhân số trong một thùng với số thùng.",
+        "tip": "Các nhóm bằng nhau gợi phép nhân.",
+        "level": "Cơ bản",
+        "id": "LS4-04-07",
+        "topic": "Phép tính và giải toán với hoa hồi"
+      },
+      {
+        "q": "Ở gian trưng bày hồi quê em, có 95 gói hồi được chia đều vào 5 thùng. Mỗi thùng có bao nhiêu gói hồi?",
+        "a": [
+          "19",
+          "24",
+          "14"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! 95 : 5 = 19.",
+          "Chưa đúng. Chia đều thì lấy tổng số chia cho số thùng, không nhân. Hãy tính lại: 95 : 5 = 19.",
+          "Chưa đúng. Chia đều thì lấy tổng số chia cho số thùng, không nhân. Hãy tính lại: 95 : 5 = 19."
+        ],
+        "steps": "Bước 1: Xác định dữ kiện: 95 và 5; bài yêu cầu chia đều.\nBước 2: Chọn phép tính phù hợp với tình huống: 95 : 5 = 19.\nBước 3: Đáp số: 19 gói hồi. Đọc lại câu hỏi, kiểm tra phép tính và ghi đúng đơn vị.",
+        "mistake": "Chia đều thì lấy tổng số chia cho số thùng, không nhân.",
+        "tip": "Chia đều gợi phép chia.",
+        "level": "Cơ bản",
+        "id": "LS4-04-08",
+        "topic": "Phép tính và giải toán với hoa hồi"
+      },
+      {
+        "q": "Ở hợp tác xã hồi của lớp, tổ của Lan có 168 hộp đựng hồi, rồi nhận thêm 59 hộp đựng hồi. Hỏi tổ có tất cả bao nhiêu hộp đựng hồi?",
+        "a": [
+          "227",
+          "286",
+          "168"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! 168 + 59 = 227.",
+          "Chưa đúng. Không trừ khi đề nói nhận thêm; nhận thêm cần cộng. Hãy tính lại: 168 + 59 = 227.",
+          "Chưa đúng. Không trừ khi đề nói nhận thêm; nhận thêm cần cộng. Hãy tính lại: 168 + 59 = 227."
+        ],
+        "steps": "Bước 1: Xác định dữ kiện: 168 và 59; bài yêu cầu tính tổng.\nBước 2: Chọn phép tính phù hợp với tình huống: 168 + 59 = 227.\nBước 3: Đáp số: 227 hộp đựng hồi. Đọc lại câu hỏi, kiểm tra phép tính và ghi đúng đơn vị.",
+        "mistake": "Không trừ khi đề nói nhận thêm; nhận thêm cần cộng.",
+        "tip": "“Thêm” gợi phép cộng.",
+        "level": "Cơ bản",
+        "id": "LS4-04-09",
+        "topic": "Phép tính và giải toán với hoa hồi"
+      },
+      {
+        "q": "Ở khu sơ chế hồi, tổ của Lan có 365 khay hồi, đã chuyển đi 58 khay hồi. Hỏi còn lại bao nhiêu khay hồi?",
+        "a": [
+          "307",
+          "365",
+          "249"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! 365 − 58 = 307.",
+          "Chưa đúng. Không cộng khi đã chuyển đi; còn lại cần trừ. Hãy tính lại: 365 − 58 = 307.",
+          "Chưa đúng. Không cộng khi đã chuyển đi; còn lại cần trừ. Hãy tính lại: 365 − 58 = 307."
+        ],
+        "steps": "Bước 1: Xác định dữ kiện: 365 và 58; bài yêu cầu tính hiệu.\nBước 2: Chọn phép tính phù hợp với tình huống: 365 − 58 = 307.\nBước 3: Đáp số: 307 khay hồi. Đọc lại câu hỏi, kiểm tra phép tính và ghi đúng đơn vị.",
+        "mistake": "Không cộng khi đã chuyển đi; còn lại cần trừ.",
+        "tip": "“Còn lại” gợi phép trừ.",
+        "level": "Cơ bản",
+        "id": "LS4-04-10",
+        "topic": "Phép tính và giải toán với hoa hồi"
+      },
+      {
+        "q": "Trong mô hình đóng gói hồi, mỗi thùng có 10 túi hồi. Có 4 thùng và thêm 25 túi chưa đóng thùng. Tất cả có bao nhiêu túi hồi?",
+        "a": [
+          "65 túi",
+          "40 túi",
+          "75 túi"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Cộng thêm 25 túi: 40 + 25 = 65 túi.",
+          "Cần làm đúng thứ tự các bước: Bốn thùng có 10 × 4 = 40 túi. Cộng thêm 25 túi: 40 + 25 = 65 túi.",
+          "Thử tính lại và kiểm tra đơn vị: Cộng thêm 25 túi: 40 + 25 = 65 túi."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1: Bốn thùng có 10 × 4 = 40 túi.\nBước 2: Cộng thêm 25 túi: 40 + 25 = 65 túi.\nKết luận: 65 túi.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "TÌM TỔNG: Tính phần trong thùng trước rồi thêm phần lẻ.",
+        "id": "LS4-04-11",
+        "topic": "Phép tính và giải toán với hoa hồi"
+      },
+      {
+        "q": "Có 92 bó hồi được chia đều vào 4 thùng. Sau đó mỗi thùng lấy ra 7 bó để trưng bày. Mỗi thùng còn bao nhiêu bó hồi?",
+        "a": [
+          "16 bó",
+          "23 bó",
+          "30 bó"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Mỗi thùng còn 23 − 7 = 16 bó.",
+          "Cần làm đúng thứ tự các bước: Mỗi thùng có 92 : 4 = 23 bó. Mỗi thùng còn 23 − 7 = 16 bó.",
+          "Thử tính lại và kiểm tra đơn vị: Mỗi thùng còn 23 − 7 = 16 bó."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1: Mỗi thùng có 92 : 4 = 23 bó.\nBước 2: Mỗi thùng còn 23 − 7 = 16 bó.\nKết luận: 16 bó.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "CHIA ĐỀU RỒI TRỪ: Chú ý yêu cầu là số bó còn trong mỗi thùng.",
+        "id": "LS4-04-12",
+        "topic": "Phép tính và giải toán với hoa hồi"
+      },
+      {
+        "q": "Lớp có 192 gói hồi minh họa và làm thêm 48 gói. Chia đều vào 6 gian trưng bày, mỗi gian có bao nhiêu gói?",
+        "a": [
+          "40 gói",
+          "32 gói",
+          "48 gói"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Mỗi gian có 240 : 6 = 40 gói.",
+          "Cần làm đúng thứ tự các bước: Có tất cả 192 + 48 = 240 gói. Mỗi gian có 240 : 6 = 40 gói.",
+          "Thử tính lại và kiểm tra đơn vị: Mỗi gian có 240 : 6 = 40 gói."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1: Có tất cả 192 + 48 = 240 gói.\nBước 2: Mỗi gian có 240 : 6 = 40 gói.\nKết luận: 40 gói.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "CỘNG RỒI CHIA: Tính tổng số gói trước.",
+        "id": "LS4-04-13",
+        "topic": "Phép tính và giải toán với hoa hồi"
+      },
+      {
+        "q": "Gian hàng có 385 hộp hồi, đã chuyển đi 65 hộp. Phần còn lại chia đều vào 8 thùng. Mỗi thùng có bao nhiêu hộp?",
+        "a": [
+          "40 hộp",
+          "48 hộp",
+          "56 hộp"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Mỗi thùng có: 320 : 8 = 40 hộp.",
+          "Cần làm đúng thứ tự các bước: Số hộp còn lại: 385 − 65 = 320. Mỗi thùng có: 320 : 8 = 40 hộp.",
+          "Thử tính lại và kiểm tra đơn vị: Mỗi thùng có: 320 : 8 = 40 hộp."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1: Số hộp còn lại: 385 − 65 = 320.\nBước 2: Mỗi thùng có: 320 : 8 = 40 hộp.\nKết luận: 40 hộp.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "TRỪ RỒI CHIA: Chia số còn lại, không chia số ban đầu.",
+        "id": "LS4-04-14",
+        "topic": "Phép tính và giải toán với hoa hồi"
+      },
+      {
+        "q": "Một hoạt động mô phỏng thu được 135 kg hồi buổi sáng và 165 kg buổi chiều. Đóng đều vào 6 bao, mỗi bao nặng bao nhiêu?",
+        "a": [
+          "50 kg",
+          "45 kg",
+          "60 kg"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Mỗi bao có 300 : 6 = 50 kg.",
+          "Cần làm đúng thứ tự các bước: Tổng khối lượng: 135 + 165 = 300 kg. Mỗi bao có 300 : 6 = 50 kg.",
+          "Thử tính lại và kiểm tra đơn vị: Mỗi bao có 300 : 6 = 50 kg."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1: Tổng khối lượng: 135 + 165 = 300 kg.\nBước 2: Mỗi bao có 300 : 6 = 50 kg.\nKết luận: 50 kg.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "HAI BƯỚC: Cộng hai buổi rồi chia cho số bao.",
+        "id": "LS4-04-15",
+        "topic": "Phép tính và giải toán với hoa hồi"
+      },
+      {
+        "q": "Ba nhóm học sinh đóng gói mô hình, mỗi nhóm có 48 túi hồi. Để riêng 24 túi làm mẫu, số còn lại chia đều vào 6 thùng. Mỗi thùng có bao nhiêu túi?",
+        "a": [
+          "20 túi",
+          "24 túi",
+          "28 túi"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Mỗi thùng có 120 : 6 = 20 túi.",
+          "Cần làm đúng thứ tự các bước: Ba nhóm có 3 × 48 = 144 túi. Mỗi thùng có 120 : 6 = 20 túi.",
+          "Thử tính lại và kiểm tra đơn vị: Mỗi thùng có 120 : 6 = 20 túi."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1: Ba nhóm có 3 × 48 = 144 túi.\nBước 2: Sau khi để riêng còn 144 − 24 = 120 túi.\nBước 3: Mỗi thùng có 120 : 6 = 20 túi.\nKết luận: 20 túi.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "THEO TRÌNH TỰ: Nhân → trừ → chia.",
+        "id": "LS4-04-16",
+        "topic": "Phép tính và giải toán với hoa hồi"
+      },
+      {
+        "q": "Chuyến thứ nhất vận chuyển 4 tạ hồi, chuyến thứ hai vận chuyển 250 kg. Hai chuyến vận chuyển được bao nhiêu ki-lô-gam?",
+        "a": [
+          "650 kg",
+          "254 kg",
+          "290 kg"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Tổng là 400 + 250 = 650 kg.",
+          "Cần làm đúng thứ tự các bước: Đổi 4 tạ = 400 kg. Tổng là 400 + 250 = 650 kg.",
+          "Thử tính lại và kiểm tra đơn vị: Tổng là 400 + 250 = 650 kg."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1: Đổi 4 tạ = 400 kg.\nBước 2: Tổng là 400 + 250 = 650 kg.\nKết luận: 650 kg.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "TẠ VÀ KG: 1 tạ = 100 kg.",
+        "id": "LS4-04-17",
+        "topic": "Phép tính và giải toán với hoa hồi"
+      },
+      {
+        "q": "Có 8 kệ, mỗi kệ đặt 12 khay hồi. Sau đó chuyển đi 36 khay. Còn lại bao nhiêu khay hồi?",
+        "a": [
+          "60 khay",
+          "96 khay",
+          "72 khay"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Số khay còn lại: 96 − 36 = 60.",
+          "Cần làm đúng thứ tự các bước: Tổng số khay là 8 × 12 = 96. Số khay còn lại: 96 − 36 = 60.",
+          "Thử tính lại và kiểm tra đơn vị: Số khay còn lại: 96 − 36 = 60."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1: Tổng số khay là 8 × 12 = 96.\nBước 2: Số khay còn lại: 96 − 36 = 60.\nKết luận: 60 khay.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "NHÂN RỒI TRỪ: Tìm tổng trước khi chuyển đi.",
+        "id": "LS4-04-18",
+        "topic": "Phép tính và giải toán với hoa hồi"
+      },
+      {
+        "q": "Kho mô phỏng có 360 kg hồi. Đã giao 4 bao, mỗi bao 45 kg. Số hồi còn lại chia đều cho 6 nhóm đóng gói. Mỗi nhóm nhận bao nhiêu?",
+        "a": [
+          "30 kg",
+          "45 kg",
+          "60 kg"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Mỗi nhóm nhận 180 : 6 = 30 kg.",
+          "Cần làm đúng thứ tự các bước: Đã giao 4 × 45 = 180 kg. Mỗi nhóm nhận 180 : 6 = 30 kg.",
+          "Thử tính lại và kiểm tra đơn vị: Mỗi nhóm nhận 180 : 6 = 30 kg."
+        ],
+        "level": "Vận dụng",
+        "steps": "Bước 1: Đã giao 4 × 45 = 180 kg.\nBước 2: Còn lại 360 − 180 = 180 kg.\nBước 3: Mỗi nhóm nhận 180 : 6 = 30 kg.\nKết luận: 30 kg.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "VẬN DỤNG: Kết hợp phép nhân, trừ và chia trong cùng tình huống.",
+        "id": "LS4-04-19",
+        "topic": "Phép tính và giải toán với hoa hồi"
+      },
+      {
+        "q": "Một cơ sở mô phỏng có 240 gói hồi, đã đóng 8 hộp, mỗi hộp 15 gói. Số còn lại chia đều vào 6 túi lớn. Mỗi túi lớn có bao nhiêu gói?",
+        "a": [
+          "20 gói",
+          "40 gói",
+          "15 gói"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Mỗi túi có 120 : 6 = 20 gói.",
+          "Cần làm đúng thứ tự các bước: Đã đóng hộp 8 × 15 = 120 gói. Mỗi túi có 120 : 6 = 20 gói.",
+          "Thử tính lại và kiểm tra đơn vị: Mỗi túi có 120 : 6 = 20 gói."
+        ],
+        "level": "Vận dụng",
+        "steps": "Bước 1: Đã đóng hộp 8 × 15 = 120 gói.\nBước 2: Còn lại 240 − 120 = 120 gói.\nBước 3: Mỗi túi có 120 : 6 = 20 gói.\nKết luận: 20 gói.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "ĐÓNG GÓI: Phải trừ phần đã sử dụng trước khi chia phần còn lại.",
+        "id": "LS4-04-20",
+        "topic": "Phép tính và giải toán với hoa hồi"
+      },
+      {
+        "q": "Một nhóm sơ chế hồi làm được 35 kg mỗi ngày trong 4 ngày; trong kho đã có sẵn 60 kg. Toàn bộ chia đều vào 5 giỏ. Mỗi giỏ có bao nhiêu ki-lô-gam?",
+        "a": [
+          "40 kg",
+          "28 kg",
+          "52 kg"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Mỗi giỏ có 200 : 5 = 40 kg.",
+          "Cần làm đúng thứ tự các bước: Bốn ngày làm được 35 × 4 = 140 kg. Mỗi giỏ có 200 : 5 = 40 kg.",
+          "Thử tính lại và kiểm tra đơn vị: Mỗi giỏ có 200 : 5 = 40 kg."
+        ],
+        "level": "Vận dụng",
+        "steps": "Bước 1: Bốn ngày làm được 35 × 4 = 140 kg.\nBước 2: Có tất cả 140 + 60 = 200 kg.\nBước 3: Mỗi giỏ có 200 : 5 = 40 kg.\nKết luận: 40 kg.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "NHIỀU BƯỚC: Nhân số ngày, cộng lượng có sẵn rồi chia đều.",
+        "id": "LS4-04-21",
+        "topic": "Phép tính và giải toán với hoa hồi"
+      },
+      {
+        "q": "Ba tổ của lớp, mỗi tổ làm 72 hộp hồi mô hình. Sau khi dành 48 hộp để trưng bày, số còn lại chia đều cho 6 quầy. Mỗi quầy nhận bao nhiêu hộp?",
+        "a": [
+          "28 hộp",
+          "36 hộp",
+          "24 hộp"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Mỗi quầy nhận 168 : 6 = 28 hộp.",
+          "Cần làm đúng thứ tự các bước: Ba tổ làm 3 × 72 = 216 hộp. Mỗi quầy nhận 168 : 6 = 28 hộp.",
+          "Thử tính lại và kiểm tra đơn vị: Mỗi quầy nhận 168 : 6 = 28 hộp."
+        ],
+        "level": "Vận dụng",
+        "steps": "Bước 1: Ba tổ làm 3 × 72 = 216 hộp.\nBước 2: Còn lại 216 − 48 = 168 hộp.\nBước 3: Mỗi quầy nhận 168 : 6 = 28 hộp.\nKết luận: 28 hộp.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "CHUỖI PHÉP TÍNH: Nhân → trừ → chia.",
+        "id": "LS4-04-22",
+        "topic": "Phép tính và giải toán với hoa hồi"
+      },
+      {
+        "q": "Một điểm thu gom minh họa có 150 kg hồi, sau đó nhận thêm 2 tạ. Đóng tất cả vào 7 bao như nhau. Mỗi bao nặng bao nhiêu ki-lô-gam?",
+        "a": [
+          "50 kg",
+          "35 kg",
+          "70 kg"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Mỗi bao nặng 350 : 7 = 50 kg.",
+          "Cần làm đúng thứ tự các bước: Đổi 2 tạ = 200 kg. Mỗi bao nặng 350 : 7 = 50 kg.",
+          "Thử tính lại và kiểm tra đơn vị: Mỗi bao nặng 350 : 7 = 50 kg."
+        ],
+        "level": "Vận dụng",
+        "steps": "Bước 1: Đổi 2 tạ = 200 kg.\nBước 2: Tất cả có 150 + 200 = 350 kg.\nBước 3: Mỗi bao nặng 350 : 7 = 50 kg.\nKết luận: 50 kg.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "ĐỔI ĐƠN VỊ TRƯỚC KHI CHIA: 2 tạ bằng 200 kg.",
+        "id": "LS4-04-23",
+        "topic": "Phép tính và giải toán với hoa hồi"
+      },
+      {
+        "q": "Lớp có 6 thùng mô hình, mỗi thùng 18 kg hồi, rồi bổ sung thêm 72 kg. Nếu chia thành túi 9 kg, cần bao nhiêu túi?",
+        "a": [
+          "20 túi",
+          "12 túi",
+          "18 túi"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Số túi cần là 180 : 9 = 20.",
+          "Cần làm đúng thứ tự các bước: Sáu thùng có 6 × 18 = 108 kg. Số túi cần là 180 : 9 = 20.",
+          "Thử tính lại và kiểm tra đơn vị: Số túi cần là 180 : 9 = 20."
+        ],
+        "level": "Vận dụng",
+        "steps": "Bước 1: Sáu thùng có 6 × 18 = 108 kg.\nBước 2: Tổng khối lượng là 108 + 72 = 180 kg.\nBước 3: Số túi cần là 180 : 9 = 20.\nKết luận: 20 túi.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "BÀI TOÁN ĐÓNG TÚI: Tính khối lượng tổng rồi chia theo dung lượng túi.",
+        "id": "LS4-04-24",
+        "topic": "Phép tính và giải toán với hoa hồi"
+      },
+      {
+        "q": "Kho mô phỏng có 2 tạ và 6 yến hồi. Đã bán 80 kg, số còn lại đóng vào các gói 5 kg. Đóng được bao nhiêu gói?",
+        "a": [
+          "36 gói",
+          "52 gói",
+          "28 gói"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Số gói là 180 : 5 = 36.",
+          "Cần làm đúng thứ tự các bước: Đổi 2 tạ 6 yến = 200 + 60 = 260 kg. Số gói là 180 : 5 = 36.",
+          "Thử tính lại và kiểm tra đơn vị: Số gói là 180 : 5 = 36."
+        ],
+        "level": "Vận dụng",
+        "steps": "Bước 1: Đổi 2 tạ 6 yến = 200 + 60 = 260 kg.\nBước 2: Còn lại 260 − 80 = 180 kg.\nBước 3: Số gói là 180 : 5 = 36.\nKết luận: 36 gói.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "ĐỔI TẠ, YẾN: Đưa tất cả về kg rồi tính tiếp.",
+        "id": "LS4-04-25",
+        "topic": "Phép tính và giải toán với hoa hồi"
+      }
+    ]
+  },
+  {
+    "name": "Sắc màu nông sản",
+    "emoji": "🍊",
+    "questions": [
+      {
+        "q": "Trong buổi giới thiệu thạch đen Tràng Định, có 4 bàn, mỗi bàn 9 gói sản phẩm mẫu. Có tất cả bao nhiêu gói?",
+        "a": [
+          "32 gói",
+          "36 gói",
+          "40 gói"
+        ],
+        "right": 1,
+        "why": [
+          "Chưa đúng. Tổng số gói: 4 × 9 = 36 gói.",
+          "Đúng! Tổng số gói: 4 × 9 = 36 gói.",
+          "Chưa đúng. Tổng số gói: 4 × 9 = 36 gói."
+        ],
+        "steps": "Bước 1: Xác định dữ kiện và phép tính phù hợp.\nBước 2: Tổng số gói: 4 × 9 = 36 gói.\nKết luận: 36 gói.",
+        "mistake": "Tính theo nhóm bằng phép nhân.",
+        "tip": "MÔ HÌNH: Số liệu bài tập do giáo viên đặt ra.",
+        "level": "Cơ bản",
+        "id": "LS4-05-01",
+        "topic": "Phép tính, số liệu nông sản"
+      },
+      {
+        "q": "Một vườn quýt trong bài toán giả định có 75 quả được chia đều vào 5 giỏ. Mỗi giỏ có bao nhiêu quả?",
+        "a": [
+          "10 quả",
+          "15 quả",
+          "20 quả"
+        ],
+        "right": 1,
+        "why": [
+          "Chưa đúng. Số quýt mỗi giỏ: 75 : 5 = 15 quả.",
+          "Đúng! Số quýt mỗi giỏ: 75 : 5 = 15 quả.",
+          "Chưa đúng. Số quýt mỗi giỏ: 75 : 5 = 15 quả."
+        ],
+        "steps": "Bước 1: Xác định dữ kiện và phép tính phù hợp.\nBước 2: Số quýt mỗi giỏ: 75 : 5 = 15 quả.\nKết luận: 15 quả.",
+        "mistake": "Lấy tổng số quả chia cho số giỏ.",
+        "tip": "CHIA ĐỀU: 75 : 5.",
+        "level": "Cơ bản",
+        "id": "LS4-05-02",
+        "topic": "Phép tính, số liệu nông sản"
+      },
+      {
+        "q": "Góc triển lãm nông sản lớp 4 có 136 phiếu giới thiệu, giáo viên bổ sung 24 phiếu. Có tất cả bao nhiêu phiếu?",
+        "a": [
+          "150 phiếu",
+          "160 phiếu",
+          "170 phiếu"
+        ],
+        "right": 1,
+        "why": [
+          "Chưa đúng. Tổng số phiếu: 136 + 24 = 160 phiếu.",
+          "Đúng! Tổng số phiếu: 136 + 24 = 160 phiếu.",
+          "Chưa đúng. Tổng số phiếu: 136 + 24 = 160 phiếu."
+        ],
+        "steps": "Bước 1: Xác định dữ kiện và phép tính phù hợp.\nBước 2: Tổng số phiếu: 136 + 24 = 160 phiếu.\nKết luận: 160 phiếu.",
+        "mistake": "Cộng số phiếu ban đầu với số được bổ sung.",
+        "tip": "CỘNG: Kiểm tra tổng theo từng hàng.",
+        "level": "Cơ bản",
+        "id": "LS4-05-03",
+        "topic": "Phép tính, số liệu nông sản"
+      },
+      {
+        "q": "Một phiên chợ mô phỏng chuẩn bị 320 vé tham quan, đã phát 85 vé. Còn lại bao nhiêu vé?",
+        "a": [
+          "225 vé",
+          "235 vé",
+          "245 vé"
+        ],
+        "right": 1,
+        "why": [
+          "Chưa đúng. Số vé còn lại: 320 − 85 = 235 vé.",
+          "Đúng! Số vé còn lại: 320 − 85 = 235 vé.",
+          "Chưa đúng. Số vé còn lại: 320 − 85 = 235 vé."
+        ],
+        "steps": "Bước 1: Xác định dữ kiện và phép tính phù hợp.\nBước 2: Số vé còn lại: 320 − 85 = 235 vé.\nKết luận: 235 vé.",
+        "mistake": "Dùng phép trừ để tìm số chưa phát.",
+        "tip": "TRỪ: Có ban đầu − đã phát.",
+        "level": "Cơ bản",
+        "id": "LS4-05-04",
+        "topic": "Phép tính, số liệu nông sản"
+      },
+      {
+        "q": "Trong hoạt động trưng bày nông sản, 6 kệ có 14 hộp quà quê mỗi kệ. Có tất cả bao nhiêu hộp quà?",
+        "a": [
+          "74 hộp",
+          "84 hộp",
+          "94 hộp"
+        ],
+        "right": 1,
+        "why": [
+          "Chưa đúng. Tổng số hộp: 6 × 14 = 84 hộp.",
+          "Đúng! Tổng số hộp: 6 × 14 = 84 hộp.",
+          "Chưa đúng. Tổng số hộp: 6 × 14 = 84 hộp."
+        ],
+        "steps": "Bước 1: Xác định dữ kiện và phép tính phù hợp.\nBước 2: Tổng số hộp: 6 × 14 = 84 hộp.\nKết luận: 84 hộp.",
+        "mistake": "Mỗi kệ có số hộp bằng nhau, dùng phép nhân.",
+        "tip": "NHÂN: Số kệ × số hộp mỗi kệ.",
+        "level": "Cơ bản",
+        "id": "LS4-05-05",
+        "topic": "Phép tính, số liệu nông sản"
+      },
+      {
+        "q": "Ở gian thạch đen Tràng Định, có 126 gói thạch đen được chia đều vào 9 thùng. Mỗi thùng có bao nhiêu gói thạch đen?",
+        "a": [
+          "14",
+          "23",
+          "5"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! 126 : 9 = 14.",
+          "Chưa đúng. Chia đều thì lấy tổng số chia cho số thùng, không nhân. Hãy tính lại: 126 : 9 = 14.",
+          "Chưa đúng. Chia đều thì lấy tổng số chia cho số thùng, không nhân. Hãy tính lại: 126 : 9 = 14."
+        ],
+        "steps": "Bước 1: Xác định dữ kiện: 126 và 9; bài yêu cầu chia đều.\nBước 2: Chọn phép tính phù hợp với tình huống: 126 : 9 = 14.\nBước 3: Đáp số: 14 gói thạch đen. Đọc lại câu hỏi, kiểm tra phép tính và ghi đúng đơn vị.",
+        "mistake": "Chia đều thì lấy tổng số chia cho số thùng, không nhân.",
+        "tip": "Chia đều gợi phép chia.",
+        "level": "Cơ bản",
+        "id": "LS4-05-06",
+        "topic": "Phép tính, số liệu nông sản"
+      },
+      {
+        "q": "Ở vườn quýt Bắc Sơn, tổ của Lan có 164 quả quýt, rồi nhận thêm 34 quả quýt. Hỏi tổ có tất cả bao nhiêu quả quýt?",
+        "a": [
+          "198",
+          "232",
+          "164"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! 164 + 34 = 198.",
+          "Chưa đúng. Không trừ khi đề nói nhận thêm; nhận thêm cần cộng. Hãy tính lại: 164 + 34 = 198.",
+          "Chưa đúng. Không trừ khi đề nói nhận thêm; nhận thêm cần cộng. Hãy tính lại: 164 + 34 = 198."
+        ],
+        "steps": "Bước 1: Xác định dữ kiện: 164 và 34; bài yêu cầu tính tổng.\nBước 2: Chọn phép tính phù hợp với tình huống: 164 + 34 = 198.\nBước 3: Đáp số: 198 quả quýt. Đọc lại câu hỏi, kiểm tra phép tính và ghi đúng đơn vị.",
+        "mistake": "Không trừ khi đề nói nhận thêm; nhận thêm cần cộng.",
+        "tip": "“Thêm” gợi phép cộng.",
+        "level": "Cơ bản",
+        "id": "LS4-05-07",
+        "topic": "Phép tính, số liệu nông sản"
+      },
+      {
+        "q": "Ở góc nông sản quê em, tổ của Lan có 302 giỏ nông sản, đã chuyển đi 46 giỏ nông sản. Hỏi còn lại bao nhiêu giỏ nông sản?",
+        "a": [
+          "256",
+          "302",
+          "210"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! 302 − 46 = 256.",
+          "Chưa đúng. Không cộng khi đã chuyển đi; còn lại cần trừ. Hãy tính lại: 302 − 46 = 256.",
+          "Chưa đúng. Không cộng khi đã chuyển đi; còn lại cần trừ. Hãy tính lại: 302 − 46 = 256."
+        ],
+        "steps": "Bước 1: Xác định dữ kiện: 302 và 46; bài yêu cầu tính hiệu.\nBước 2: Chọn phép tính phù hợp với tình huống: 302 − 46 = 256.\nBước 3: Đáp số: 256 giỏ nông sản. Đọc lại câu hỏi, kiểm tra phép tính và ghi đúng đơn vị.",
+        "mistake": "Không cộng khi đã chuyển đi; còn lại cần trừ.",
+        "tip": "“Còn lại” gợi phép trừ.",
+        "level": "Cơ bản",
+        "id": "LS4-05-08",
+        "topic": "Phép tính, số liệu nông sản"
+      },
+      {
+        "q": "Ở phiên chợ xứ Lạng, mỗi thùng đựng 14 hộp quà quê. Có 7 thùng như vậy. Hỏi có tất cả bao nhiêu hộp quà quê?",
+        "a": [
+          "98",
+          "105",
+          "91"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! 14 × 7 = 98.",
+          "Chưa đúng. Có nhiều thùng như nhau, phải nhân số trong một thùng với số thùng. Hãy tính lại: 14 × 7 = 98.",
+          "Chưa đúng. Có nhiều thùng như nhau, phải nhân số trong một thùng với số thùng. Hãy tính lại: 14 × 7 = 98."
+        ],
+        "steps": "Bước 1: Xác định dữ kiện: 14 và 7; bài yêu cầu tính số lượng tất cả.\nBước 2: Chọn phép tính phù hợp với tình huống: 14 × 7 = 98.\nBước 3: Đáp số: 98 hộp quà quê. Đọc lại câu hỏi, kiểm tra phép tính và ghi đúng đơn vị.",
+        "mistake": "Có nhiều thùng như nhau, phải nhân số trong một thùng với số thùng.",
+        "tip": "Các nhóm bằng nhau gợi phép nhân.",
+        "level": "Cơ bản",
+        "id": "LS4-05-09",
+        "topic": "Phép tính, số liệu nông sản"
+      },
+      {
+        "q": "Ở gian hàng nông sản của lớp, có 126 túi quýt được chia đều vào 7 thùng. Mỗi thùng có bao nhiêu túi quýt?",
+        "a": [
+          "18",
+          "25",
+          "11"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! 126 : 7 = 18.",
+          "Chưa đúng. Chia đều thì lấy tổng số chia cho số thùng, không nhân. Hãy tính lại: 126 : 7 = 18.",
+          "Chưa đúng. Chia đều thì lấy tổng số chia cho số thùng, không nhân. Hãy tính lại: 126 : 7 = 18."
+        ],
+        "steps": "Bước 1: Xác định dữ kiện: 126 và 7; bài yêu cầu chia đều.\nBước 2: Chọn phép tính phù hợp với tình huống: 126 : 7 = 18.\nBước 3: Đáp số: 18 túi quýt. Đọc lại câu hỏi, kiểm tra phép tính và ghi đúng đơn vị.",
+        "mistake": "Chia đều thì lấy tổng số chia cho số thùng, không nhân.",
+        "tip": "Chia đều gợi phép chia.",
+        "level": "Cơ bản",
+        "id": "LS4-05-10",
+        "topic": "Phép tính, số liệu nông sản"
+      },
+      {
+        "q": "Trong hoạt động trưng bày, 8 hộp thạch đen có 6 gói mỗi hộp. Khách đã mua 11 gói. Còn lại bao nhiêu gói?",
+        "a": [
+          "37 gói",
+          "48 gói",
+          "43 gói"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Sau khi bán còn 48 − 11 = 37 gói.",
+          "Cần làm đúng thứ tự các bước: Ban đầu có 8 × 6 = 48 gói. Sau khi bán còn 48 − 11 = 37 gói.",
+          "Thử tính lại và kiểm tra đơn vị: Sau khi bán còn 48 − 11 = 37 gói."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1: Ban đầu có 8 × 6 = 48 gói.\nBước 2: Sau khi bán còn 48 − 11 = 37 gói.\nKết luận: 37 gói.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "NHÂN RỒI TRỪ: Tính tổng số gói trước.",
+        "id": "LS4-05-11",
+        "topic": "Phép tính, số liệu nông sản"
+      },
+      {
+        "q": "Có 5 giỏ quýt Bắc Sơn, mỗi giỏ 24 quả. Chia đều toàn bộ thành 6 phần, mỗi phần có bao nhiêu quả?",
+        "a": [
+          "20 quả",
+          "24 quả",
+          "30 quả"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Mỗi phần có 120 : 6 = 20 quả.",
+          "Cần làm đúng thứ tự các bước: Tổng số quýt là 5 × 24 = 120 quả. Mỗi phần có 120 : 6 = 20 quả.",
+          "Thử tính lại và kiểm tra đơn vị: Mỗi phần có 120 : 6 = 20 quả."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1: Tổng số quýt là 5 × 24 = 120 quả.\nBước 2: Mỗi phần có 120 : 6 = 20 quả.\nKết luận: 20 quả.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "NHÂN RỒI CHIA: Biết số giỏ và số quả mỗi giỏ.",
+        "id": "LS4-05-12",
+        "topic": "Phép tính, số liệu nông sản"
+      },
+      {
+        "q": "Mô hình nông sản có 9 giỏ, mỗi giỏ 6 bó rau, rồi bổ sung thêm 18 bó. Tất cả có bao nhiêu bó?",
+        "a": [
+          "72 bó",
+          "54 bó",
+          "81 bó"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Cộng thêm 18 bó: 54 + 18 = 72 bó.",
+          "Cần làm đúng thứ tự các bước: Chín giỏ có 9 × 6 = 54 bó. Cộng thêm 18 bó: 54 + 18 = 72 bó.",
+          "Thử tính lại và kiểm tra đơn vị: Cộng thêm 18 bó: 54 + 18 = 72 bó."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1: Chín giỏ có 9 × 6 = 54 bó.\nBước 2: Cộng thêm 18 bó: 54 + 18 = 72 bó.\nKết luận: 72 bó.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "TÌM TỔNG: Nhân trước, cộng thêm sau.",
+        "id": "LS4-05-13",
+        "topic": "Phép tính, số liệu nông sản"
+      },
+      {
+        "q": "Có 140 hộp quà quê, dành 20 hộp để giới thiệu. Số còn lại chia đều cho 4 quầy. Mỗi quầy được bao nhiêu hộp?",
+        "a": [
+          "30 hộp",
+          "35 hộp",
+          "40 hộp"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Mỗi quầy có 120 : 4 = 30 hộp.",
+          "Cần làm đúng thứ tự các bước: Còn lại 140 − 20 = 120 hộp. Mỗi quầy có 120 : 4 = 30 hộp.",
+          "Thử tính lại và kiểm tra đơn vị: Mỗi quầy có 120 : 4 = 30 hộp."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1: Còn lại 140 − 20 = 120 hộp.\nBước 2: Mỗi quầy có 120 : 4 = 30 hộp.\nKết luận: 30 hộp.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "TRỪ RỒI CHIA: Chỉ chia phần chưa dùng.",
+        "id": "LS4-05-14",
+        "topic": "Phép tính, số liệu nông sản"
+      },
+      {
+        "q": "Một quầy có 2 thùng quýt, mỗi thùng 24 túi; quầy khác có 3 thùng, mỗi thùng 18 túi. Hai quầy có tất cả bao nhiêu túi?",
+        "a": [
+          "102 túi",
+          "90 túi",
+          "126 túi"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Cả hai quầy có 48 + 54 = 102 túi.",
+          "Cần làm đúng thứ tự các bước: Quầy thứ nhất có 2 × 24 = 48 túi. Cả hai quầy có 48 + 54 = 102 túi.",
+          "Thử tính lại và kiểm tra đơn vị: Cả hai quầy có 48 + 54 = 102 túi."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1: Quầy thứ nhất có 2 × 24 = 48 túi.\nBước 2: Quầy thứ hai có 3 × 18 = 54 túi.\nBước 3: Cả hai quầy có 48 + 54 = 102 túi.\nKết luận: 102 túi.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "HAI NHÓM KHÁC NHAU: Tính từng nhóm rồi cộng.",
+        "id": "LS4-05-15",
+        "topic": "Phép tính, số liệu nông sản"
+      },
+      {
+        "q": "Buổi sáng quầy mô phỏng bán 180 gói thạch đen, buổi chiều bán ít hơn 35 gói. Cả ngày bán bao nhiêu gói?",
+        "a": [
+          "325 gói",
+          "145 gói",
+          "360 gói"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Cả ngày bán 180 + 145 = 325 gói.",
+          "Cần làm đúng thứ tự các bước: Buổi chiều bán 180 − 35 = 145 gói. Cả ngày bán 180 + 145 = 325 gói.",
+          "Thử tính lại và kiểm tra đơn vị: Cả ngày bán 180 + 145 = 325 gói."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1: Buổi chiều bán 180 − 35 = 145 gói.\nBước 2: Cả ngày bán 180 + 145 = 325 gói.\nKết luận: 325 gói.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "ÍT HƠN: Tìm lượng buổi chiều trước khi tính tổng.",
+        "id": "LS4-05-16",
+        "topic": "Phép tính, số liệu nông sản"
+      },
+      {
+        "q": "Có 8 giỏ quýt Bắc Sơn, mỗi giỏ 16 quả. Sau khi chuyển đi 48 quả, còn lại bao nhiêu quả?",
+        "a": [
+          "80 quả",
+          "128 quả",
+          "96 quả"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Còn lại 128 − 48 = 80 quả.",
+          "Cần làm đúng thứ tự các bước: Ban đầu có 8 × 16 = 128 quả. Còn lại 128 − 48 = 80 quả.",
+          "Thử tính lại và kiểm tra đơn vị: Còn lại 128 − 48 = 80 quả."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1: Ban đầu có 8 × 16 = 128 quả.\nBước 2: Còn lại 128 − 48 = 80 quả.\nKết luận: 80 quả.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "NHÂN RỒI TRỪ: Kiểm tra đơn vị là quả.",
+        "id": "LS4-05-17",
+        "topic": "Phép tính, số liệu nông sản"
+      },
+      {
+        "q": "Có 3 bàn, mỗi bàn trưng bày 25 hộp quà, sau đó bổ sung 45 hộp. Chia đều toàn bộ lên 6 kệ, mỗi kệ có bao nhiêu hộp?",
+        "a": [
+          "20 hộp",
+          "15 hộp",
+          "30 hộp"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Mỗi kệ có 120 : 6 = 20 hộp.",
+          "Cần làm đúng thứ tự các bước: Ba bàn có 3 × 25 = 75 hộp. Mỗi kệ có 120 : 6 = 20 hộp.",
+          "Thử tính lại và kiểm tra đơn vị: Mỗi kệ có 120 : 6 = 20 hộp."
+        ],
+        "level": "Thông hiểu",
+        "steps": "Bước 1: Ba bàn có 3 × 25 = 75 hộp.\nBước 2: Tổng sau bổ sung 75 + 45 = 120 hộp.\nBước 3: Mỗi kệ có 120 : 6 = 20 hộp.\nKết luận: 20 hộp.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "CỘNG VÀ CHIA: Tính đủ số hàng trước khi chia.",
+        "id": "LS4-05-18",
+        "topic": "Phép tính, số liệu nông sản"
+      },
+      {
+        "q": "Một phiên chợ mô phỏng có 6 quầy, mỗi quầy 24 túi quýt. Ban tổ chức tặng 18 túi; số còn lại chia đều cho 9 giỏ quà. Mỗi giỏ có bao nhiêu túi?",
+        "a": [
+          "14 túi",
+          "16 túi",
+          "18 túi"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Mỗi giỏ có 126 : 9 = 14 túi.",
+          "Cần làm đúng thứ tự các bước: Ban đầu có 6 × 24 = 144 túi. Mỗi giỏ có 126 : 9 = 14 túi.",
+          "Thử tính lại và kiểm tra đơn vị: Mỗi giỏ có 126 : 9 = 14 túi."
+        ],
+        "level": "Vận dụng",
+        "steps": "Bước 1: Ban đầu có 6 × 24 = 144 túi.\nBước 2: Còn 144 − 18 = 126 túi.\nBước 3: Mỗi giỏ có 126 : 9 = 14 túi.\nKết luận: 14 túi.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "BÀI TOÁN BA BƯỚC: Nhân số quầy, trừ đã tặng, chia phần còn lại.",
+        "id": "LS4-05-19",
+        "topic": "Phép tính, số liệu nông sản"
+      },
+      {
+        "q": "Hai tổ đóng được 48 và 72 gói thạch đen mô hình. Mỗi hộp đựng 8 gói, mỗi hộp bán giả định giá 30 000 đồng. Nếu bán hết, thu bao nhiêu tiền?",
+        "a": [
+          "450 000 đồng",
+          "360 000 đồng",
+          "480 000 đồng"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Tiền bán hết: 15 × 30 000 = 450 000 đồng.",
+          "Cần làm đúng thứ tự các bước: Tổng số gói là 48 + 72 = 120 gói. Tiền bán hết: 15 × 30 000 = 450 000 đồng.",
+          "Thử tính lại và kiểm tra đơn vị: Tiền bán hết: 15 × 30 000 = 450 000 đồng."
+        ],
+        "level": "Vận dụng",
+        "steps": "Bước 1: Tổng số gói là 48 + 72 = 120 gói.\nBước 2: Đóng được 120 : 8 = 15 hộp.\nBước 3: Tiền bán hết: 15 × 30 000 = 450 000 đồng.\nKết luận: 450 000 đồng.",
+        "mistake": "Không nhân giá một hộp với số gói; phải tìm số hộp.",
+        "tip": "TOÁN GẮN SINH HOẠT: Tính số hộp trước khi tính tiền.",
+        "id": "LS4-05-20",
+        "topic": "Phép tính, số liệu nông sản"
+      },
+      {
+        "q": "Một điểm thu gom có 5 thùng quýt, mỗi thùng 24 kg. Hôm sau nhận thêm 3 tạ. Đóng đều vào 7 bao lớn, mỗi bao nặng bao nhiêu ki-lô-gam?",
+        "a": [
+          "60 kg",
+          "48 kg",
+          "70 kg"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Mỗi bao nặng 420 : 7 = 60 kg.",
+          "Cần làm đúng thứ tự các bước: Năm thùng có 5 × 24 = 120 kg. Mỗi bao nặng 420 : 7 = 60 kg.",
+          "Thử tính lại và kiểm tra đơn vị: Mỗi bao nặng 420 : 7 = 60 kg."
+        ],
+        "level": "Vận dụng",
+        "steps": "Bước 1: Năm thùng có 5 × 24 = 120 kg.\nBước 2: Đổi 3 tạ = 300 kg; tổng là 120 + 300 = 420 kg.\nBước 3: Mỗi bao nặng 420 : 7 = 60 kg.\nKết luận: 60 kg.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "ĐỔI ĐƠN VỊ: Đưa tạ về kg trước khi cộng.",
+        "id": "LS4-05-21",
+        "topic": "Phép tính, số liệu nông sản"
+      },
+      {
+        "q": "Một quầy giả định bán 28 túi quýt mỗi ngày trong 5 ngày đầu. Ngày thứ sáu bán nhiều hơn một ngày trong năm ngày đầu 12 túi. Cả sáu ngày bán bao nhiêu túi?",
+        "a": [
+          "180 túi",
+          "168 túi",
+          "152 túi"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Tổng sáu ngày là 140 + 40 = 180 túi.",
+          "Cần làm đúng thứ tự các bước: Năm ngày đầu bán 28 × 5 = 140 túi. Tổng sáu ngày là 140 + 40 = 180 túi.",
+          "Thử tính lại và kiểm tra đơn vị: Tổng sáu ngày là 140 + 40 = 180 túi."
+        ],
+        "level": "Vận dụng",
+        "steps": "Bước 1: Năm ngày đầu bán 28 × 5 = 140 túi.\nBước 2: Ngày thứ sáu bán 28 + 12 = 40 túi.\nBước 3: Tổng sáu ngày là 140 + 40 = 180 túi.\nKết luận: 180 túi.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "BẢNG THỜI GIAN: Phân biệt số lượng mỗi ngày và tổng nhiều ngày.",
+        "id": "LS4-05-22",
+        "topic": "Phép tính, số liệu nông sản"
+      },
+      {
+        "q": "Góc nông sản có 240 gói quà, chia đều vào 8 thùng. Sau đó chuyển đi 3 thùng đầy. Hỏi còn lại bao nhiêu gói?",
+        "a": [
+          "150 gói",
+          "90 gói",
+          "210 gói"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Còn lại 240 − 90 = 150 gói.",
+          "Cần làm đúng thứ tự các bước: Mỗi thùng có 240 : 8 = 30 gói. Còn lại 240 − 90 = 150 gói.",
+          "Thử tính lại và kiểm tra đơn vị: Còn lại 240 − 90 = 150 gói."
+        ],
+        "level": "Vận dụng",
+        "steps": "Bước 1: Mỗi thùng có 240 : 8 = 30 gói.\nBước 2: Đã chuyển 3 × 30 = 90 gói.\nBước 3: Còn lại 240 − 90 = 150 gói.\nKết luận: 150 gói.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "CHIA ĐỀU RỒI NHÂN: Tìm lượng chuyển đi để tính còn lại.",
+        "id": "LS4-05-23",
+        "topic": "Phép tính, số liệu nông sản"
+      },
+      {
+        "q": "Ở phiên chợ giả định có 12 giỏ, mỗi giỏ 15 quả quýt. Đã bán 96 quả, phần còn lại chia đều vào 7 rổ. Mỗi rổ có bao nhiêu quả?",
+        "a": [
+          "12 quả",
+          "15 quả",
+          "18 quả"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Mỗi rổ nhận 84 : 7 = 12 quả.",
+          "Cần làm đúng thứ tự các bước: Có tất cả 12 × 15 = 180 quả. Mỗi rổ nhận 84 : 7 = 12 quả.",
+          "Thử tính lại và kiểm tra đơn vị: Mỗi rổ nhận 84 : 7 = 12 quả."
+        ],
+        "level": "Vận dụng",
+        "steps": "Bước 1: Có tất cả 12 × 15 = 180 quả.\nBước 2: Còn lại 180 − 96 = 84 quả.\nBước 3: Mỗi rổ nhận 84 : 7 = 12 quả.\nKết luận: 12 quả.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "TỪ GIỎ SANG RỔ: Tính tổng và lượng còn trước khi chia.",
+        "id": "LS4-05-24",
+        "topic": "Phép tính, số liệu nông sản"
+      },
+      {
+        "q": "Một cửa hàng có 240 hộp quà. Bốn chuyến xe, mỗi chuyến chở 35 hộp. Số còn lại chia đều vào 5 kiện. Mỗi kiện còn bao nhiêu hộp?",
+        "a": [
+          "20 hộp",
+          "28 hộp",
+          "35 hộp"
+        ],
+        "right": 0,
+        "why": [
+          "Đúng! Mỗi kiện có 100 : 5 = 20 hộp.",
+          "Cần làm đúng thứ tự các bước: Bốn chuyến chở 4 × 35 = 140 hộp. Mỗi kiện có 100 : 5 = 20 hộp.",
+          "Thử tính lại và kiểm tra đơn vị: Mỗi kiện có 100 : 5 = 20 hộp."
+        ],
+        "level": "Vận dụng",
+        "steps": "Bước 1: Bốn chuyến chở 4 × 35 = 140 hộp.\nBước 2: Còn lại 240 − 140 = 100 hộp.\nBước 3: Mỗi kiện có 100 : 5 = 20 hộp.\nKết luận: 20 hộp.",
+        "mistake": "Hãy xác định các bước cần thực hiện trước khi chọn phép tính.",
+        "tip": "VẬN DỤNG THỰC TIỄN: Nhân phần đã giao, trừ đi, rồi chia phần còn lại.",
+        "id": "LS4-05-25",
+        "topic": "Phép tính, số liệu nông sản"
+      }
+    ]
+  }
+]
