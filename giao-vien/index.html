@@ -6,6 +6,18 @@
 .assignment-preview li{margin-bottom:6px}.assign-hint{color:#597189;font-size:13px;line-height:1.5}
 .assignment-link{min-height:90px;overflow-wrap:anywhere;font-size:13px;font-family:monospace}
 @media(max-width:650px){.assignment-tools .layout{grid-template-columns:1fr}}
+
+.progress-tools{display:flex;flex-wrap:wrap;align-items:end;gap:12px;margin:13px 0}
+.progress-tools label{margin:0 0 5px}.progress-tools>div{min-width:170px;flex:1}
+.progress-tools button{flex:0 0 auto}
+.progress-panel{border:1px solid #cfe2ec;border-radius:12px;padding:15px;background:#f8fcff;margin:12px 0}
+.progress-panel[hidden]{display:none}.progress-metrics{display:flex;flex-wrap:wrap;gap:9px;margin:11px 0}
+.progress-metric{flex:1 1 145px;background:white;border:1px solid #e1ecf3;border-radius:10px;padding:11px}
+.progress-metric b{display:block;font-size:22px;color:#145476}.progress-metric span{font-size:12px;color:#586e81}
+.progress-track{background:#e4eef4;border-radius:12px;height:12px;min-width:60px;overflow:hidden}
+.progress-fill{background:#288c89;height:100%;max-width:100%}
+.progress-note{background:#fff6e7;border-left:4px solid #c88d38;padding:11px 13px;margin:11px 0;line-height:1.6;border-radius:6px}
+.progress-table{overflow-x:auto}.progress-table table{min-width:630px}.progress-micro{font-size:12px;color:#526d80;line-height:1.55}
 </style></head><body><header><h1>Toán học quê em · Không gian giáo viên</h1><div class="muted">Quản trị học liệu có đăng nhập, tạo nháp bằng AI, công bố câu hỏi và phân tích kết quả</div></header><main><div id="state" class="alert">Đang kiểm tra kết nối...</div>
 <section class="panel" id="loginPane" hidden><h2>Đăng nhập giáo viên</h2><p class="muted">Tài khoản do người quản trị dự án cấp trong Supabase Auth. Không dùng mật khẩu chung trong mã website.</p><div class="layout"><div><label for="email">Email</label><input id="email" type="email" autocomplete="username"></div><div><label for="password">Mật khẩu</label><input id="password" type="password" autocomplete="current-password"></div></div><p><button id="login">Đăng nhập</button></p></section>
 <section id="workspace" hidden>
@@ -29,6 +41,27 @@
 <div id="detailList" class="detail-list"></div>
 <p class="muted">Đây là dữ liệu học tập do trình duyệt gửi, không xác thực danh tính học sinh. Lỗi sai chỉ là tín hiệu để giáo viên kiểm tra và hỗ trợ, không đủ để kết luận nguyên nhân hoặc năng lực của học sinh.</p>
 </div></div>
+<div class="panel" id="progressArea" aria-labelledby="progressHeading">
+<h2 id="progressHeading">4. Theo dõi nhiều lượt học và hỗ trợ cá nhân</h2>
+<p class="muted">Chọn mã học sinh để xem lịch sử theo thời gian, tỷ lệ đúng theo từng lượt và các chủ đề sai lặp lại. Dữ liệu chỉ phản ánh các lượt đã tải (tối đa 500 lượt gần nhất), không xác thực danh tính hay tự khẳng định mức tiến bộ.</p>
+<div class="progress-tools">
+ <div><label for="progressClass">Lớp</label><select id="progressClass"><option value="">Chọn lớp</option></select></div>
+ <div><label for="progressStudent">Mã học sinh</label><select id="progressStudent"><option value="">Chọn mã học sinh</option></select></div>
+ <div><label for="progressTopic">Chủ đề cần theo dõi</label><select id="progressTopic"><option value="">Tất cả chủ đề</option></select></div>
+ <button type="button" class="secondary" id="exportProgress">Xuất CSV cá nhân</button>
+ <button type="button" class="secondary" id="exportClassProgress">Xuất CSV lớp</button>
+</div>
+<div class="progress-panel" id="progressContent" hidden aria-live="polite">
+ <h3 id="progressTitle">Lịch sử học tập</h3>
+ <div class="progress-metrics" id="progressMetrics"></div>
+ <div class="progress-note" id="progressInterpretation"></div>
+ <h4>Lịch sử các lượt làm theo thời gian</h4><div class="progress-table" id="progressHistory"></div>
+ <h4>Chủ đề cần theo dõi</h4><div class="progress-table" id="progressTopics"></div>
+ <div id="progressAdvice" class="suggestions"></div>
+ <p class="progress-micro">Mỗi tỷ lệ được tính trên số câu thuộc chủ đề trong lượt đó. Không so sánh trực tiếp các đề khác độ khó hoặc số lượng; kết quả 100% ở một lượt không chứng minh đã thành thạo lâu dài. Mã học sinh do người dùng nhập, không thay thế xác minh danh tính.</p>
+</div>
+<p class="muted" id="progressEmpty">Nhấn “Tải kết quả” ở mục 3 để chọn học sinh và xem lịch sử.</p>
+</div>
 </section></main>
 <script type="module">
 import {createClient} from 'https://esm.sh/@supabase/supabase-js@2';
@@ -50,7 +83,7 @@ let res;if(liveVersion){res=await db.from('published_banks').update(payload).eq(
 }catch(e){notice('Chưa công bố được: '+e.message)}};
 $('generate').onclick=async()=>{try{if(!(await teacherCheck()))throw Error('Không có quyền');$('generate').disabled=true;notice('Đang tạo bản nháp bằng AI...');const{data,error}=await db.functions.invoke('tao-cau-hoi-ai',{body:{stage:+$('stage').value,level:$('level').value,topic:$('topic').value,context:$('context').value}});if(error)throw error;if(data?.error)throw Error(data.error);draft=data.draft;if(!draft)throw Error('Không nhận được bản nháp');$('aiDraft').textContent=JSON.stringify(draft,null,2);$('aiDraft').hidden=false;$('applyDraft').hidden=false;notice('Bản nháp AI đã sẵn sàng. Giáo viên cần đọc kỹ từng phép tính và lời giải.');}catch(e){notice('Không tạo được: '+e.message)}finally{$('generate').disabled=false}};
 $('applyDraft').onclick=async()=>{try{(await editorReady()).importDraft(draft,+$('stage').value-1);$('editor').scrollIntoView({behavior:'smooth'});notice('Đã đưa bản nháp vào biểu mẫu. Hãy kiểm duyệt, bấm Lưu câu hỏi trong khung rồi mới công bố.');}catch(e){notice('Không nhập được bản nháp: '+e.message)}};
-$('refresh').onclick=async()=>{try{if(!(await teacherCheck()))throw Error('Không có quyền xem');const{data,error}=await db.from('student_attempts').select('attempt_id,created_at,class_code,student_code,stage,mode,details').order('created_at',{ascending:false}).limit(500);if(error)throw error;attempts=data||[];renderResults();notice('Đã đọc '+attempts.length+' lượt học gần nhất (tối đa 500 lượt).');}catch(e){notice('Không thể đọc: '+e.message)}};
+$('refresh').onclick=async()=>{try{if(!(await teacherCheck()))throw Error('Không có quyền xem');const{data,error}=await db.from('student_attempts').select('attempt_id,created_at,class_code,student_code,stage,mode,details').order('created_at',{ascending:false}).limit(500);if(error)throw error;attempts=data||[];renderResults();refreshProgressFilters();notice('Đã đọc '+attempts.length+' lượt học gần nhất (tối đa 500 lượt).');}catch(e){notice('Không thể đọc: '+e.message)}};
 function rawItems(r){return Array.isArray(r?.details?.items)?r.details.items:[]}
 function textNode(parent,tag,txt,cls){const el=document.createElement(tag);el.textContent=String(txt??'');if(cls)el.className=cls;parent.appendChild(el);return el;}
 function visibleDate(value){const t=new Date(value);return Number.isNaN(t.getTime())?'Không rõ':t.toLocaleString('vi-VN')}
@@ -86,6 +119,70 @@ $('copyAssignment').onclick=async()=>{const el=$('assignmentUrl');try{await navi
 $('onlyWrong').addEventListener('change',renderAttemptItems);$('levelFilter').addEventListener('change',renderAttemptItems);$('closeDetail').onclick=()=>{selectedAttempt=null;$('attemptDetail').hidden=true;$('assignmentOutput').hidden=true};
 function csvCell(x){let s=String(x??'');if(/^[\s]*[=+@-]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"'}
 $('exportDetail').onclick=()=>{const r=selectedAttempt;if(!r)return notice('Hãy chọn lượt làm bài trước.');const header=['Thoi diem','Ma lop','Ma HS','Vong','Che do','Ma cau','Chu de','Muc do','Cau hoi','Dap an HS','Dap an dung','Ket qua','Ma bai on'];const rows=[header];rawItems(r).forEach(q=>rows.push([r.created_at,r.class_code,r.student_code,r.stage,r.mode,q.questionId,q.topic,q.level,q.question,q.selectedIndex==null?'Bo trong':q.selectedAnswer,q.correctAnswer,q.correct===true?'Dung':'Sai',r.details?.assignmentCode||'']));download('chi_tiet_'+String(r.student_code||'hoc_sinh').replace(/[^A-Za-z0-9_-]/g,'')+'.csv','\ufeff'+rows.map(row=>row.map(csvCell).join(',')).join('\r\n'),'text/csv;charset=utf-8')};
+
+// V31: đọc duy nhất dữ liệu đã truy vấn theo RLS; không thay đổi bộ gửi kết quả hoặc schema.
+const progressKey=r=>String(r.class_code||'').trim()+'\u241f'+String(r.student_code||'').trim();
+const progressRecords=()=>{const cls=$('progressClass').value, student=$('progressStudent').value;
+return attempts.filter(r=>String(r.class_code||'').trim()===cls&&String(r.student_code||'').trim()===student)
+ .sort((a,b)=>new Date(a.created_at)-new Date(b.created_at));};
+const progressItems=(r,topic='')=>rawItems(r).filter(q=>!topic||String(q.topic||'Chưa phân loại')===topic);
+function refreshProgressFilters(){
+ const classes=[...new Set(attempts.map(r=>String(r.class_code||'').trim()).filter(Boolean))].sort();
+ const el=$('progressClass'), current=el.value;el.replaceChildren();el.add(new Option('Chọn lớp',''));
+ for(const c of classes)el.add(new Option(c,c));if(classes.includes(current))el.value=current;
+ refreshProgressStudents();
+}
+function refreshProgressStudents(){const cls=$('progressClass').value,el=$('progressStudent'),current=el.value;
+ const students=[...new Set(attempts.filter(r=>String(r.class_code||'').trim()===cls).map(r=>String(r.student_code||'').trim()).filter(Boolean))].sort();
+ el.replaceChildren();el.add(new Option('Chọn mã học sinh',''));for(const c of students)el.add(new Option(c,c));if(students.includes(current))el.value=current;
+ refreshProgressTopics();}
+function refreshProgressTopics(){const el=$('progressTopic'),current=el.value,records=progressRecords();
+ const ts=[...new Set(records.flatMap(r=>rawItems(r).map(q=>String(q.topic||'Chưa phân loại'))))].sort();
+ el.replaceChildren();el.add(new Option('Tất cả chủ đề',''));for(const t of ts)el.add(new Option(t,t));if(ts.includes(current))el.value=current;renderProgress();}
+function progressRate(items){return items.length?Math.round(100*items.filter(q=>q.correct===true).length/items.length):null;}
+function metric(parent,label,value){const box=textNode(parent,'div','','progress-metric');textNode(box,'b',value);textNode(box,'span',label)}
+function progTable(parent,head,rows){parent.replaceChildren();const table=document.createElement('table');let thead=document.createElement('thead'),tr=document.createElement('tr');
+ for(const h of head)textNode(tr,'th',h);thead.appendChild(tr);table.appendChild(thead);const tbody=document.createElement('tbody');
+ for(const values of rows){const row=document.createElement('tr');values.forEach(v=>textNode(row,'td',v));tbody.appendChild(row)}table.appendChild(tbody);parent.appendChild(table);}
+function historicalTopicStats(records){const m=new Map();for(const r of records)for(const q of rawItems(r)){
+ const topic=String(q.topic||'Chưa phân loại'),x=m.get(topic)||{total:0,wrong:0,attempts:new Set(),wrongAttempts:new Set(),wrongQuestions:new Set()};
+ x.total++;x.attempts.add(r.attempt_id);if(q.correct!==true){x.wrong++;x.wrongAttempts.add(r.attempt_id);if(q.questionId)x.wrongQuestions.add(String(q.questionId))}m.set(topic,x)}return m;}
+function progressRows(records,topic){return records.map(r=>{const items=progressItems(r,topic),right=items.filter(q=>q.correct===true).length;
+ return [visibleDate(r.created_at),`Vòng ${r.stage}`,r.mode==='exam'?'Thử thách':'Luyện tập',r.details?.assignmentCode||'—',`${right}/${items.length}`,items.length?`${Math.round(100*right/items.length)}%`:'Không có câu',items.length];}).filter(row=>row[6]>0);}
+function renderProgress(){const records=progressRecords(),topic=$('progressTopic').value,panel=$('progressContent');
+ panel.hidden=!records.length;$('progressEmpty').hidden=!!records.length;if(!records.length)return;
+ const cls=$('progressClass').value,student=$('progressStudent').value;const validRecords=records.filter(r=>progressItems(r,topic).length);
+ $('progressTitle').textContent=`Lịch sử: ${cls} / ${student}`+(topic?' · '+topic:'');
+ const all=validRecords.flatMap(r=>progressItems(r,topic)),correct=all.filter(q=>q.correct===true).length;
+ const metrics=$('progressMetrics');metrics.replaceChildren();metric(metrics,'Lượt có dữ liệu phù hợp',String(validRecords.length));metric(metrics,'Số câu đã làm',String(all.length));metric(metrics,'Tỷ lệ đúng gộp',all.length?Math.round(100*correct/all.length)+'%':'—');metric(metrics,'Lượt có bài ôn',String(validRecords.filter(r=>r.details?.assignmentCode).length));
+ const rows=progressRows(records,topic);progTable($('progressHistory'),['Thời điểm','Vòng','Chế độ','Mã bài ôn','Đúng/tổng','Tỷ lệ'],rows.map(x=>x.slice(0,6)));
+ const stats=historicalTopicStats(records);const selected=topic?[...stats.entries()].filter(([t])=>t===topic):[...stats.entries()];
+ selected.sort((a,b)=>b[1].wrongAttempts.size-a[1].wrongAttempts.size||b[1].wrong-a[1].wrong);
+ progTable($('progressTopics'),['Chủ đề','Sai/tổng','Lượt có lỗi','Tỷ lệ sai','Nhận xét'],selected.map(([name,v])=>[name,`${v.wrong}/${v.total}`,`${v.wrongAttempts.size}/${v.attempts.size}`,(100*v.wrong/v.total).toFixed(0)+'%',v.wrongAttempts.size>=2?'Sai ở nhiều lượt':v.wrongAttempts.size===1?'Có lỗi ở 1 lượt':'Chưa có lỗi']));
+ const note=$('progressInterpretation'),advice=$('progressAdvice');advice.replaceChildren();
+ if(validRecords.length<2){note.textContent='Mới có '+validRecords.length+' lượt chứa nội dung được chọn. Chưa đủ dữ liệu để quan sát thay đổi theo thời gian.';}
+ else{const first=progressItems(validRecords[0],topic),last=progressItems(validRecords.at(-1),topic),a=progressRate(first),b=progressRate(last);
+ const diff=b-a;note.textContent=`Lượt đầu ${a}% (${first.length} câu), lượt gần nhất ${b}% (${last.length} câu): ${diff>0?'tăng ':diff<0?'giảm ':'không đổi '}${Math.abs(diff)} điểm phần trăm về tỷ lệ đúng. Đây chỉ là mô tả hai lượt; chưa chứng minh tiến bộ hay suy giảm vì đề, mức độ và điều kiện có thể khác nhau.`;}
+ const recurring=selected.filter(([,v])=>v.wrongAttempts.size>=2);
+ if(recurring.length){textNode(advice,'strong','Các chủ đề có lỗi ở từ hai lượt trở lên:');for(const [name,v] of recurring.slice(0,5))textNode(advice,'p',`${name}: ${v.wrong} câu sai ở ${v.wrongAttempts.size} lượt. Nên hỏi học sinh giải thích cách làm, sử dụng bài tương đương rồi kiểm tra lại.`);}
+ else if(selected.some(([,v])=>v.wrong>0)){textNode(advice,'strong','Chưa thấy chủ đề sai lặp lại ở hai lượt trong dữ liệu đã tải.');textNode(advice,'p','Hãy kiểm tra trực tiếp các câu sai và giao thêm bài tương đương thay vì kết luận học sinh đã thành thạo.');}
+ else{textNode(advice,'strong','Chưa phát hiện câu sai trong phạm vi được chọn.');textNode(advice,'p','Có thể kiểm tra khả năng vận dụng bằng bộ câu khác, không nên suy ra đã thành thạo từ một vài lượt luyện.');}
+ if(attempts.length>=500)textNode(advice,'p','Chú ý: chỉ đang xem 500 lượt gần nhất. Dữ liệu cũ hơn có thể không được tính trong báo cáo.','tiny');
+}
+function exportProgressCsv(personal=true){const records=personal?progressRecords():attempts.filter(r=>String(r.class_code||'').trim()===$('progressClass').value).sort((a,b)=>new Date(a.created_at)-new Date(b.created_at));
+ if(!records.length)return notice('Chưa có dữ liệu để xuất. Hãy tải kết quả và chọn lớp hoặc mã học sinh.');const topic=personal?$('progressTopic').value:'';
+ const lines=[['Ngay','Ma lop','Ma HS','Vong','Che do','Ma bai on','Chu de','So cau','So dung','Ti le dung (%)','Ghi chu']];
+ for(const r of records){const its=progressItems(r,topic);if(!its.length)continue;let topics=topic?[topic]:[...new Set(its.map(q=>String(q.topic||'Chưa phân loại')))];
+ for(const t of topics){const qs=its.filter(q=>String(q.topic||'Chưa phân loại')===t),right=qs.filter(q=>q.correct===true).length;
+ lines.push([r.created_at,r.class_code,r.student_code,r.stage,r.mode,r.details?.assignmentCode||'',t,qs.length,right,Math.round(100*right/qs.length),'Du lieu tu khai; de chua duoc chuan hoa']);}}
+ const name=personal?'theo_doi_'+String($('progressStudent').value).replace(/[^A-Za-z0-9_-]/g,'')+'.csv':'theo_doi_lop_'+String($('progressClass').value).replace(/[^A-Za-z0-9_-]/g,'')+'.csv';
+ download(name,'\ufeff'+lines.map(row=>row.map(csvCell).join(',')).join('\r\n'),'text/csv;charset=utf-8');}
+$('progressClass').addEventListener('change',refreshProgressStudents);
+$('progressStudent').addEventListener('change',refreshProgressTopics);
+$('progressTopic').addEventListener('change',renderProgress);
+$('exportProgress').addEventListener('click',()=>exportProgressCsv(true));
+$('exportClassProgress').addEventListener('click',()=>exportProgressCsv(false));
+
 $('exportCsv').onclick=()=>{if(!attempts.length)return notice('Chưa tải dữ liệu.');const csv=[['Ngay','Ma lop','Ma HS','Vong','Che do','Dung','Tong'].join(',')];for(const r of attempts){const i=rawItems(r);csv.push([r.created_at,r.class_code,r.student_code,r.stage,r.mode,i.filter(x=>x.correct===true).length,i.length].map(csvCell).join(','))}download('tong_hop_v29.csv','\ufeff'+csv.join('\r\n'),'text/csv;charset=utf-8')};
 (async()=>{try{const resp=await fetch('../online-config.json',{cache:'no-store'});config=await resp.json();if(!config.enabled||!/^https:\/\/[^/]+\.supabase\.co$/.test(config.supabaseUrl)||!config.publishableKey)throw Error('Chưa cấu hình Supabase trong online-config.json');db=createClient(config.supabaseUrl,config.publishableKey);await updateUi();}catch(e){notice('Chưa kết nối máy chủ: '+e.message+'\nCó thể sử dụng giao diện biên tập ngoại tuyến ở tệp bien-tap.html.');}})();
 </script></body></html>
