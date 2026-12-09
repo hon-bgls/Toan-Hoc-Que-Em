@@ -1,1 +1,7 @@
-{"enabled":false,"supabaseUrl":"","publishableKey":"","autoSend":true}
+
+{
+  "enabled": true,
+  "supabaseUrl": "https://dvbozkopegybkfqpfpta.supabase.co",
+  "publishableKey": "sb_publishable_Jaff7OAOnU_UJA5Dqc0beg_i9syKopB",
+  "autoSend": true
+}
