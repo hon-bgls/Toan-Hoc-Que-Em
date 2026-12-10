@@ -28,6 +28,11 @@
 <div class="detail-wrap" id="attemptDetail" hidden aria-live="polite">
 <div class="detail-bar"><div><h3 class="detail-heading">Chi tiết lượt làm bài</h3><div id="detailMeta" class="detail-meta"></div></div><div class="tools"><button class="secondary" id="exportDetail">Xuất CSV từng câu</button><button class="secondary" id="closeDetail">Đóng chi tiết</button></div></div>
 <div id="detailSummary" class="summary"></div>
+<div class="suggestions" style="margin:12px 0" id="serverAuditBox">
+  <div class="tools"><button type="button" id="serverAuditButton" class="secondary">Đối chiếu điểm với đáp án gốc trên máy chủ</button>
+  <span id="serverAuditResult" class="muted" role="status" aria-live="polite">Chưa đối chiếu. Chỉ dùng cho giáo viên.</span></div>
+  <p class="tiny">Đây là kiểm tra tính nhất quán với bộ đáp án gốc 140 câu, không xác thực danh tính người làm và không chống gian lận hoàn toàn. Câu mới/chỉnh sửa cần cập nhật bộ đáp án máy chủ.</p>
+</div>
 <div class="filterbox"><label><input type="checkbox" id="onlyWrong" style="width:auto;vertical-align:middle"> Chỉ xem câu sai hoặc bỏ trống</label><label for="levelFilter">Mức độ</label><select id="levelFilter" style="width:auto"><option value="">Tất cả</option><option>Cơ bản</option><option>Thông hiểu</option><option>Vận dụng</option></select></div>
 <div id="detailSuggestions" class="suggestions"></div>
 <div class="assignment-tools" id="assignmentTools" hidden>
@@ -95,8 +100,35 @@ const td=document.createElement('td');const btn=document.createElement('button')
 } $('count').textContent=attempts.length+' lượt';const topics=$('topics');topics.replaceChildren();const table=document.createElement('table');table.innerHTML='<thead><tr><th>Chủ đề</th><th>Số câu sai</th><th>Tổng câu đã làm</th><th>Tỷ lệ sai</th></tr></thead>';const body=document.createElement('tbody');[...stat.entries()].sort((a,b)=>b[1].wrong-a[1].wrong).forEach(([topic,v])=>{const tr=document.createElement('tr');for(const t of [topic,String(v.wrong),String(v.total),`${Math.round(100*v.wrong/v.total)}%`])textNode(tr,'td',t);body.appendChild(tr)});table.appendChild(body);topics.appendChild(table);
 }
 function showAttempt(id){const r=attempts.find(x=>x.attempt_id===id);if(!r)return;selectedAttempt=r;$('onlyWrong').checked=false;$('levelFilter').value='';$('attemptDetail').hidden=false;const list=rawItems(r),right=list.filter(q=>q.correct===true).length;const student=String(r.student_code||'—'),cls=String(r.class_code||'—');$('detailMeta').textContent=`Mã HS: ${student} · Lớp: ${cls} · Vòng ${r.stage} · ${r.mode==='exam'?'Thử thách':'Luyện tập'}${r.details?.assignmentCode?' · Bài ôn '+r.details.assignmentCode:''} · ${visibleDate(r.created_at)}`;
+$('serverAuditResult').textContent='Chưa đối chiếu lượt này.';
 const summary=$('detailSummary');summary.replaceChildren();for(const t of [`Đúng ${right}/${list.length}`,`Cần xem lại ${list.length-right} câu`,`Mã lượt: ${r.attempt_id||'—'}`])textNode(summary,'span',t);renderAttemptItems();setupAssignment(r);$('attemptDetail').scrollIntoView({behavior:'smooth',block:'start'});
 }
+
+$('serverAuditButton').addEventListener('click',async()=>{
+ const r=selectedAttempt;
+ if(!r||!db){$('serverAuditResult').textContent='Hãy tải kết quả và mở một lượt học.';return;}
+ const btn=$('serverAuditButton');btn.disabled=true;
+ $('serverAuditResult').textContent='Đang đối chiếu với bộ đáp án trên máy chủ…';
+ try{
+   const {data,error}=await db.rpc('tqem_check_attempt',{p_attempt_id:r.attempt_id});
+   if(error)throw error;
+   const a=Array.isArray(data)?data[0]:data;
+   if(!a)throw Error('Không nhận được dữ liệu đối chiếu');
+   const state={
+      consistent_with_baseline:'Khớp với bộ đáp án gốc',
+      inconsistent_with_baseline:'CÓ SAI LỆCH — cần rà soát',
+      unknown_or_new_questions:'Có câu chưa nằm trong bộ đáp án máy chủ',
+      invalid_items:'Dữ liệu câu trả lời không hợp lệ',
+      empty_attempt:'Không có câu hỏi để đối chiếu'
+   }[a.audit_status]||'Chưa xác định';
+   const val=a.recalculated_score==null?'chưa tính được':a.recalculated_score;
+   $('serverAuditResult').textContent=state+' · Điểm đã lưu '+(a.stored_score??'?')+'/'+(a.stored_total??'?')+
+      ' · Máy chủ tính '+val+'/'+a.detail_total+' · Câu chưa có đáp án '+a.unknown_questions+
+      ' · Số điểm bất nhất '+a.inconsistency_count+'. Đây không phải điểm thi xác thực.';
+ }catch(e){$('serverAuditResult').textContent='Chưa thể đối chiếu: '+e.message+'. Kiểm tra đã chạy SQL V32 và tài khoản giáo viên.';}
+ finally{btn.disabled=false;}
+});
+
 function renderAttemptItems(){const r=selectedAttempt;if(!r)return;const items=rawItems(r);const errors=items.filter(q=>q.correct!==true);const stats=getStats(errors);const note=$('detailSuggestions');note.replaceChildren();if(errors.length){const order=[...stats.entries()].sort((a,b)=>b[1].wrong-a[1].wrong);textNode(note,'strong','Gợi ý hỗ trợ dựa trên bài đã làm:');textNode(note,'p','Ưu tiên kiểm tra lại: '+order.slice(0,3).map(([k,v])=>k+' ('+v.wrong+' câu)').join('; ')+'.');textNode(note,'p','Cho học sinh giải thích cách làm, sau đó luyện bằng câu hỏi tương đương. Không xem đây là chẩn đoán tự động.','tiny');}else{textNode(note,'strong','Chưa thấy câu sai ở lượt này.');textNode(note,'p','Có thể cho học sinh thử một bộ câu khác tương đương để kiểm tra mức độ nắm vững.','tiny')}
 const holder=$('detailList');holder.replaceChildren();let displayed=0;const onlyWrong=$('onlyWrong').checked, level=$('levelFilter').value;items.forEach((q,i)=>{if(onlyWrong&&q.correct===true)return;if(level&&q.level!==level)return;displayed++;const state=q.selectedIndex==null?'skip':q.correct===true?'right':'wrong';const card=document.createElement('article');card.className='question-item '+state;textNode(card,'h4',`Câu ${i+1}. ${q.question||'(Không có văn bản câu hỏi)'}`);const tags=document.createElement('div');for(const z of [String(q.topic||'Chưa phân loại'),String(q.level||'Chưa có mức độ'),q.correct===true?'Đúng':q.selectedIndex==null?'Bỏ trống':'Sai'])textNode(tags,'span',z,'tag');card.appendChild(tags);
 const own=q.selectedIndex==null?'Chưa trả lời':(q.selectedAnswer!==undefined&&q.selectedAnswer!=='')?q.selectedAnswer:(Number.isInteger(q.selectedIndex)?'Lựa chọn số '+(q.selectedIndex+1):'Không ghi nhận');const good=q.correctAnswer!==undefined?q.correctAnswer:(Number.isInteger(q.correctIndex)?'Lựa chọn số '+(q.correctIndex+1):'Không có dữ liệu');textNode(card,'p','Học sinh chọn: '+own,q.correct===true?'answer-correct':'answer-wrong');textNode(card,'p','Đáp án đúng: '+good,'answer-correct');if(q.questionId)textNode(card,'div','Mã câu: '+q.questionId,'tiny');holder.appendChild(card);
