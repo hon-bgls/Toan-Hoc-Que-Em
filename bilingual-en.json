@@ -1,0 +1,1262 @@
+{
+  "LS4-01-S01": {
+    "q": "A fictional inventory record shows 4,305,218 items. An says the digit 3 is worth 3,000. Choose the correct correction.",
+    "a": [
+      "The digit 3 is worth 300,000",
+      "The digit 3 is worth 30,000",
+      "An is correct"
+    ],
+    "explain": "The digit 3 is in the hundred-thousands place, so its value is 300,000."
+  },
+  "LS4-01-S02": {
+    "q": "Round 684,520 to the nearest hundred thousand.",
+    "a": [
+      "600,000",
+      "680,000",
+      "700,000"
+    ],
+    "explain": "The ten-thousands digit is 8, so 684,520 rounds up to 700,000."
+  },
+  "LS4-01-S03": {
+    "q": "Put 900,050 and 899,999 in ascending order.",
+    "a": [
+      "900,050; 899,999",
+      "The two numbers are equal",
+      "899,999; 900,050"
+    ],
+    "explain": "899,999 is less than 900,050, so it comes first."
+  },
+  "LS4-01-S04": {
+    "q": "In the number 507,040 on a data sheet, which place does the digit 7 occupy?",
+    "a": [
+      "Hundreds place",
+      "Thousands place",
+      "Ten-thousands place"
+    ],
+    "explain": "The digit 7 is in the thousands place in 507,040."
+  },
+  "LS4-01-S05": {
+    "q": "The number 2,142,719 appears in a fictional data table. What is the place value of the digit 1 in the hundred-thousands place?",
+    "a": [
+      "1",
+      "100,000",
+      "10,000"
+    ],
+    "explain": "The digit 1 is in the hundred-thousands place, so its value is 100,000."
+  },
+  "LS4-01-S06": {
+    "q": "A sample report records 137,349 transactions. What number should be written when rounding to the nearest ten thousand?",
+    "a": [
+      "140,000",
+      "130,000",
+      "137,000"
+    ],
+    "explain": "The thousands digit is 7, so 137,349 rounds to 140,000."
+  },
+  "LS4-01-S07": {
+    "q": "In a fictional problem, warehouse A has 602,826 items and warehouse B has 602,806 items. Then A receives 25 more items. How many more items does A have than B now?",
+    "a": [
+      "45 items",
+      "20 items",
+      "25 items"
+    ],
+    "explain": "A initially has 20 more items. After receiving 25 more, the difference becomes 20 + 25 = 45 items."
+  },
+  "LS4-01-S08": {
+    "q": "The number 308,029 can be written as 308 × 1,000 + 29. How many complete thousands does it contain?",
+    "a": [
+      "308 thousands",
+      "29 thousands",
+      "308,029 thousands"
+    ],
+    "explain": "There are 308 complete groups of 1,000, with 29 left over."
+  },
+  "LS4-01-S09": {
+    "q": "In a fictional data table, two distribution points record 108,936 and 100,860 items. How many more items does the first have?",
+    "a": [
+      "209,796 items",
+      "8,670 items",
+      "8,076 items"
+    ],
+    "explain": "Subtract the smaller amount from the larger: 108,936 − 100,860 = 8,076 items."
+  },
+  "LS4-01-S10": {
+    "q": "A distribution centre records 416,355 packages and receives another 17,200. What is the new total rounded to the nearest ten thousand?",
+    "a": [
+      "440,000",
+      "430,000",
+      "420,000"
+    ],
+    "explain": "The total is 433,555 packages. Since the thousands digit is 3, rounding to the nearest ten thousand gives 430,000."
+  },
+  "LS4-01-S11": {
+    "q": "Mai says, “In 2,742,719, the digit 7 in the hundred-thousands place is worth 70,000.” Choose the correct comment.",
+    "a": [
+      "Mai is correct because the digit is 7",
+      "Mai is incorrect; the correct value is 700,000",
+      "Mai is incorrect; the correct value is 7,000"
+    ],
+    "explain": "The digit 7 is in the hundred-thousands place, so its value is 7 × 100,000 = 700,000."
+  },
+  "LS4-01-S12": {
+    "q": "Binh rounds 241,443 to the nearest ten thousand and writes 250,000. Which correction is right?",
+    "a": [
+      "Change it to 241,000",
+      "Change it to 240,000",
+      "Keep 250,000"
+    ],
+    "explain": "The thousands digit is 1, so 241,443 rounds down to 240,000."
+  },
+  "LS4-01-S13": {
+    "q": "Warehouse A has 1,304 boxes of mandarins. Warehouse B has 250 fewer boxes. A truck can carry at most 2,300 boxes in one trip. How many extra boxes of capacity would the truck need to carry all the boxes in one trip?",
+    "a": [
+      "54 boxes",
+      "58 boxes",
+      "308 boxes"
+    ],
+    "explain": "Warehouse B has 1,054 boxes, making 2,358 in total. The truck would need capacity for 2,358 − 2,300 = 58 more boxes."
+  },
+  "LS4-01-S14": {
+    "q": "Consider 314,047 and 308,029. Which statement about their complete thousands is correct?",
+    "a": [
+      "Both numbers contain the same number of complete thousands",
+      "314,047 has 6 more complete thousands than 308,029",
+      "308,029 has 6 more complete thousands than 314,047"
+    ],
+    "explain": "314,047 contains 314 complete thousands; 308,029 contains 308. The difference is 6."
+  },
+  "LS4-01-S15": {
+    "q": "In a fictional data table, two delivery points record 116,340 and 105,150 items. How many more items does the first have?",
+    "a": [
+      "221,490 items",
+      "11,910 items",
+      "11,190 items"
+    ],
+    "explain": "Subtract the smaller amount from the larger: 116,340 − 105,150 = 11,190 items."
+  },
+  "LS4-01-S16": {
+    "q": "A sample record contains 435,981 entries, including 65,000 duplicates. After removing the duplicates, round the remaining number to the nearest hundred thousand.",
+    "a": [
+      "400,000",
+      "500,000",
+      "300,000"
+    ],
+    "explain": "There are 370,981 valid entries. The ten-thousands digit is 7, so the number rounds to 400,000."
+  },
+  "LS4-01-S17": {
+    "q": "Hoa says, “In 2,542,719, the digit 5 is in the ten-thousands place.” Which comment is correct?",
+    "a": [
+      "Hoa is correct because 5 is the first digit of the thousands group",
+      "Hoa is incorrect; 5 is in the hundred-thousands place",
+      "Hoa is incorrect; 5 is in the millions place"
+    ],
+    "explain": "The thousands group is 542, so the digit 5 is in the hundred-thousands place."
+  },
+  "LS4-01-S18": {
+    "q": "Nam rounds 345,537 to the nearest ten thousand and gets 340,000. Choose the correct correction.",
+    "a": [
+      "Nam is correct; keep 340,000",
+      "Change it to 350,000 because the thousands digit is 5",
+      "Change it to 346,000 because the hundreds digit is 5"
+    ],
+    "explain": "Since the thousands digit is 5, 345,537 rounds up to 350,000."
+  },
+  "LS4-01-S19": {
+    "q": "Two groups of pupils collect 782 g and 764 g of scrap paper for recycling. Group B collects another 30 g. Which group has collected more paper, and by how many grams?",
+    "a": [
+      "Group B has 12 g more",
+      "Group A has 18 g more",
+      "Both groups have the same mass"
+    ],
+    "explain": "Group B has 764 + 30 = 794 g, which is 12 g more than Group A’s 782 g."
+  },
+  "LS4-01-S20": {
+    "q": "The number 320,065 is split into 320 complete thousands and a remainder. What is the remainder?",
+    "a": [
+      "320,065",
+      "65",
+      "320"
+    ],
+    "explain": "320,065 = 320 × 1,000 + 65, so the remainder is 65."
+  },
+  "LS4-01-S21": {
+    "q": "In a fictional data table, two distribution points record 123,744 and 109,440 items. How many more items does the first have?",
+    "a": [
+      "14,304 items",
+      "233,184 items",
+      "14,034 items"
+    ],
+    "explain": "Subtract the smaller amount from the larger: 123,744 − 109,440 = 14,304 items."
+  },
+  "LS4-01-S22": {
+    "q": "A fictional report records 455,607 entries and then 49,000 more. What is the new total rounded to the nearest hundred thousand?",
+    "a": [
+      "500,000",
+      "400,000",
+      "600,000"
+    ],
+    "explain": "The new total is 504,607, which rounds to 500,000 to the nearest hundred thousand."
+  },
+  "LS4-01-S23": {
+    "q": "Lan says, “The digit 3 in 2,342,719 is worth 30,000.” Which comment is correct?",
+    "a": [
+      "Lan is correct",
+      "Lan is incorrect; the digit 3 is worth 300,000",
+      "Lan is incorrect; the digit 3 is worth 3,000"
+    ],
+    "explain": "The digit 3 is in the hundred-thousands place, so it is worth 300,000."
+  },
+  "LS4-01-S24": {
+    "q": "Round 449,631 to the nearest ten thousand.",
+    "a": [
+      "450,000",
+      "440,000",
+      "449,000"
+    ],
+    "explain": "The thousands digit is 9, so 449,631 rounds up to 450,000."
+  },
+  "LS4-01-S25": {
+    "q": "Which number is greater: 628,260 or 628,236?",
+    "a": [
+      "628,260",
+      "628,236",
+      "The two numbers are equal"
+    ],
+    "explain": "Compare from the left: 628,260 is greater than 628,236."
+  },
+  "LS4-01-S26": {
+    "q": "The number 326,083 contains 326 complete thousands. What is 326,083 − 326,000?",
+    "a": [
+      "326,083",
+      "83",
+      "326"
+    ],
+    "explain": "After removing 326 complete thousands, 83 remains."
+  },
+  "LS4-01-S27": {
+    "q": "In a fictional data table, two warehouses record 131,148 and 113,730 boxes. How many more boxes does the first have?",
+    "a": [
+      "244,878 boxes",
+      "17,481 boxes",
+      "17,418 boxes"
+    ],
+    "explain": "Subtract the smaller amount from the larger: 131,148 − 113,730 = 17,418 boxes."
+  },
+  "LS4-01-S28": {
+    "q": "Round 475,233 to the nearest hundred thousand.",
+    "a": [
+      "470,000",
+      "500,000",
+      "400,000"
+    ],
+    "explain": "The ten-thousands digit is 7, so 475,233 rounds to 500,000."
+  },
+  "LS4-01-S29": {
+    "q": "In 6,271,450, which place does the digit 2 occupy?",
+    "a": [
+      "Millions place",
+      "Ten-thousands place",
+      "Hundred-thousands place"
+    ],
+    "explain": "The digit 2 is in the hundred-thousands place in 6,271,450."
+  },
+  "LS4-01-S30": {
+    "q": "Hoa rounds 553,725 to the nearest ten thousand and gets 560,000. Which explanation is correct?",
+    "a": [
+      "Hoa is correct because the thousands digit is 3",
+      "Hoa is incorrect; the correct result is 554,000",
+      "Hoa is incorrect; the correct result is 550,000"
+    ],
+    "explain": "The thousands digit is 3, so 553,725 rounds down to 550,000."
+  },
+  "LS4-02-S01": {
+    "q": "A harvest point in Chi Lang weighs 3 quintals (ta) of custard apples. How many kilograms is that?",
+    "a": [
+      "3,000 kg",
+      "30 kg",
+      "300 kg"
+    ],
+    "explain": "3 × 100 = 300 kg."
+  },
+  "LS4-02-S02": {
+    "q": "A batch of custard apples weighs 8 Vietnamese 10-kilogram units. Binh converts it to 800 kg. Choose the correct conversion.",
+    "a": [
+      "80 kg",
+      "8 kg",
+      "800 kg"
+    ],
+    "explain": "8 × 10 = 80 kg, not 800 kg."
+  },
+  "LS4-02-S03": {
+    "q": "Two custard-apple shipments weigh 2 quintals and 5 Vietnamese 10-kilogram units. Convert both to kilograms and find their total mass.",
+    "a": [
+      "7 kg",
+      "250 kg",
+      "700 kg"
+    ],
+    "explain": "2 × 100 + 5 × 10 = 250 kg."
+  },
+  "LS4-02-S04": {
+    "q": "A store has 1 metric ton of custard apples and ships 4 quintals. How many quintals remain?",
+    "a": [
+      "96 quintals",
+      "6 quintals",
+      "4 quintals"
+    ],
+    "explain": "1 tonne = 10 quintals; 10 − 4 = 6 quintals."
+  },
+  "LS4-02-S05": {
+    "q": "A packing point has 2 quintals of custard apples. How many kilograms is that?",
+    "a": [
+      "200 kg",
+      "20 kg",
+      "2,000 kg"
+    ],
+    "explain": "2 × 100 = 200 kg."
+  },
+  "LS4-02-S06": {
+    "q": "A household weighs 4 Vietnamese 10-kilogram units of custard apples. How many kilograms is that?",
+    "a": [
+      "4 kg",
+      "40 kg",
+      "400 kg"
+    ],
+    "explain": "4 × 10 = 40 kg."
+  },
+  "LS4-02-S07": {
+    "q": "Family A harvests 5 quintals and 4 Vietnamese 10-kilogram units of custard apples. Family B harvests 80 kg less than A. How many kilograms do the two families harvest altogether?",
+    "a": [
+      "920 kg",
+      "540 kg",
+      "1,000 kg"
+    ],
+    "explain": "The first family harvests 540 kg and the second 460 kg; total = 1,000 kg."
+  },
+  "LS4-02-S08": {
+    "q": "A warehouse has 2 metric tons of produce and ships 4 quintals. Convert to quintals and calculate how much remains.",
+    "a": [
+      "16 quintals",
+      "196 quintals",
+      "24 quintals"
+    ],
+    "explain": "2 tonnes = 20 quintals; 20 − 4 = 16 quintals."
+  },
+  "LS4-02-S09": {
+    "q": "A shop sells 8 Vietnamese 10-kilogram units of custard apples in the morning and 6 Vietnamese 10-kilogram units in the afternoon. How many kilograms does it sell in all?",
+    "a": [
+      "140 kg",
+      "14 kg",
+      "1,400 kg"
+    ],
+    "explain": "(8 + 6) × 10 = 140 kg."
+  },
+  "LS4-02-S10": {
+    "q": "A truck carries 4 quintals of custard apples and delivers 7 Vietnamese 10-kilogram units. The rest is divided equally into 11 crates. How many kilograms are in each crate?",
+    "a": [
+      "30 kg",
+      "33 kg",
+      "40 kg"
+    ],
+    "explain": "4 quintals = 400 kg; 7 Vietnamese 10-kilogram units (70 kg); (400 − 70) ÷ 11 = 30 kg."
+  },
+  "LS4-02-S11": {
+    "q": "A collection point has 8 quintals of custard apples. How many kilograms is that?",
+    "a": [
+      "800 kg",
+      "80 kg",
+      "8,000 kg"
+    ],
+    "explain": "8 × 100 = 800 kg."
+  },
+  "LS4-02-S12": {
+    "q": "A household harvests 10 Vietnamese 10-kilogram units of custard apples. How many kilograms is that?",
+    "a": [
+      "100 kg",
+      "1,000 kg",
+      "10 kg"
+    ],
+    "explain": "10 × 10 = 100 kg."
+  },
+  "LS4-02-S13": {
+    "q": "Two stores hold 1 metric ton of custard apples altogether. The first stores 3 quintals and 4 Vietnamese 10-kilogram units. How many kilograms does the second store hold?",
+    "a": [
+      "760 kg",
+      "340 kg",
+      "660 kg"
+    ],
+    "explain": "1 tonne = 1,000 kg; 3 quintals 4 yến = 340 kg; 1,000 − 340 = 660 kg."
+  },
+  "LS4-02-S14": {
+    "q": "A warehouse has 2 metric tons of produce and ships 3 quintals. How many quintals remain?",
+    "a": [
+      "17 quintals",
+      "197 quintals",
+      "23 quintals"
+    ],
+    "explain": "20 − 3 = 17 quintals."
+  },
+  "LS4-02-S15": {
+    "q": "A stall sells 8 Vietnamese 10-kilogram units of custard apples in the morning and 2 Vietnamese 10-kilogram units in the afternoon. How many kilograms does it sell that day?",
+    "a": [
+      "100 kg",
+      "10 kg",
+      "1,000 kg"
+    ],
+    "explain": "(8 + 2) × 10 = 100 kg."
+  },
+  "LS4-02-S16": {
+    "q": "A collection point has 6 quintals of custard apples, packed into 25-kg crates. After delivering 8 crates, how many kilograms remain?",
+    "a": [
+      "400 kg",
+      "200 kg",
+      "592 kg"
+    ],
+    "explain": "600 − 8 × 25 = 400 kg."
+  },
+  "LS4-02-S17": {
+    "q": "A store weighs 6 quintals of custard apples. How many kilograms is that?",
+    "a": [
+      "6,000 kg",
+      "600 kg",
+      "60 kg"
+    ],
+    "explain": "6 × 100 = 600 kg."
+  },
+  "LS4-02-S18": {
+    "q": "A household weighs 7 Vietnamese 10-kilogram units of custard apples. How many kilograms is that?",
+    "a": [
+      "7 kg",
+      "70 kg",
+      "700 kg"
+    ],
+    "explain": "7 × 10 = 70 kg."
+  },
+  "LS4-02-S19": {
+    "q": "A collection point has 7 quintals of custard apples and sends out 12 crates of 35 kg each. How many kilograms remain?",
+    "a": [
+      "280 kg",
+      "420 kg",
+      "688 kg"
+    ],
+    "explain": "700 − 12 × 35 = 280 kg."
+  },
+  "LS4-02-S20": {
+    "q": "A warehouse has 2 metric tons of produce and ships 2 quintals. How many quintals remain?",
+    "a": [
+      "18 quintals",
+      "198 quintals",
+      "22 quintals"
+    ],
+    "explain": "20 − 2 = 18 quintals."
+  },
+  "LS4-02-S21": {
+    "q": "A stall sells 8 Vietnamese 10-kilogram units of custard apples in the morning and 3 Vietnamese 10-kilogram units in the afternoon. How many kilograms does it sell that day?",
+    "a": [
+      "1,100 kg",
+      "110 kg",
+      "11 kg"
+    ],
+    "explain": "(8 + 3) × 10 = 110 kg."
+  },
+  "LS4-02-S22": {
+    "q": "Household A harvests 6 Vietnamese 10-kilogram units of custard apples, and household B harvests three times as much. What is their total mass in kilograms?",
+    "a": [
+      "240 kg",
+      "180 kg",
+      "360 kg"
+    ],
+    "explain": "6 yến = 60 kg; the other household has 180 kg; total = 240 kg."
+  },
+  "LS4-02-S23": {
+    "q": "A packing point has 4 quintals of custard apples. How many kilograms is that?",
+    "a": [
+      "4,000 kg",
+      "400 kg",
+      "40 kg"
+    ],
+    "explain": "4 × 100 = 400 kg."
+  },
+  "LS4-02-S24": {
+    "q": "A truck carries 8 quintals and 2 Vietnamese 10-kilogram units of custard apples. What is the total mass in kilograms?",
+    "a": [
+      "820 kg",
+      "802 kg",
+      "82 kg"
+    ],
+    "explain": "8 × 100 + 2 × 10 = 820 kg."
+  },
+  "LS4-02-S25": {
+    "q": "A truck carries 5 quintals of custard apples and delivers 9 Vietnamese 10-kilogram units. How many kilograms are left?",
+    "a": [
+      "590 kg",
+      "41 kg",
+      "410 kg"
+    ],
+    "explain": "5 × 100 − 9 × 10 = 410 kg."
+  },
+  "LS4-02-S26": {
+    "q": "A warehouse has 2 metric tons of produce and ships 1 quintal. How many quintals remain?",
+    "a": [
+      "21 quintals",
+      "19 quintals",
+      "199 quintals"
+    ],
+    "explain": "20 − 1 = 19 quintals."
+  },
+  "LS4-02-S27": {
+    "q": "A shop sells 8 Vietnamese 10-kilogram units of custard apples in the morning and 4 Vietnamese 10-kilogram units in the afternoon. How many kilograms does it sell in all?",
+    "a": [
+      "12 kg",
+      "1,200 kg",
+      "120 kg"
+    ],
+    "explain": "(8 + 4) × 10 = 120 kg."
+  },
+  "LS4-02-S28": {
+    "q": "A collection point weighs 15 Vietnamese 10-kilogram units of custard apples. How many kilograms is that?",
+    "a": [
+      "15 kg",
+      "150 kg",
+      "1,500 kg"
+    ],
+    "explain": "15 × 10 = 150 kg."
+  },
+  "LS4-02-S29": {
+    "q": "A shipment weighs 2 quintals and 7 Vietnamese 10-kilogram units of custard apples. Express its mass in kilograms.",
+    "a": [
+      "270 kg",
+      "207 kg",
+      "2,700 kg"
+    ],
+    "explain": "2 × 100 + 7 × 10 = 270 kg."
+  },
+  "LS4-02-S30": {
+    "q": "A truck carries 9 quintals of custard apples and delivers 4 Vietnamese 10-kilogram units. How many kilograms remain?",
+    "a": [
+      "940 kg",
+      "500 kg",
+      "860 kg"
+    ],
+    "explain": "9 × 100 − 4 × 10 = 860 kg."
+  },
+  "LS4-03-S01": {
+    "q": "Two rays form a 125-degree angle. What type of angle is it?",
+    "a": [
+      "Acute angle",
+      "Right angle",
+      "Obtuse angle"
+    ],
+    "explain": "125° is between 90° and 180°, so it is an obtuse angle."
+  },
+  "LS4-03-S02": {
+    "q": "Two paths meet to form a 90-degree angle. What type of angle is it?",
+    "a": [
+      "Straight angle",
+      "Right angle",
+      "Obtuse angle"
+    ],
+    "explain": "90° is a right angle."
+  },
+  "LS4-03-S03": {
+    "q": "An calls a 60-degree angle obtuse. Choose the correct name for the angle.",
+    "a": [
+      "Straight angle",
+      "Acute angle",
+      "Right angle"
+    ],
+    "explain": "60° is less than 90°, so it is an acute angle."
+  },
+  "LS4-03-S04": {
+    "q": "A protractor has two scales. Which zero-degree mark should you use to begin measuring an angle?",
+    "a": [
+      "Always use the outer scale",
+      "The scale with larger numbers",
+      "The 0° mark on the same side as the starting ray"
+    ],
+    "explain": "Start at the 0° mark on the scale aligned with the starting ray."
+  },
+  "LS4-03-S05": {
+    "q": "Two rays form a 20-degree angle. Classify it.",
+    "a": [
+      "Right angle",
+      "Acute angle",
+      "Obtuse angle"
+    ],
+    "explain": "20° is less than 90°, so it is acute."
+  },
+  "LS4-03-S06": {
+    "q": "A route diagram labels an angle as 107 degrees. What type of angle is it?",
+    "a": [
+      "Obtuse angle",
+      "Acute angle",
+      "Straight angle"
+    ],
+    "explain": "107° is between 90° and 180°, so it is obtuse."
+  },
+  "LS4-03-S07": {
+    "q": "Three adjacent angles form a straight angle of 180 degrees. The first is 50 degrees, and the second is 20 degrees larger. What is the third angle?",
+    "a": [
+      "110°",
+      "60°",
+      "70°"
+    ],
+    "explain": "The second angle is 50° + 20° = 70°; the third is 180° − 50° − 70° = 60°."
+  },
+  "LS4-03-S08": {
+    "q": "A turning angle measures 140 degrees. How many degrees greater is it than a right angle?",
+    "a": [
+      "50°",
+      "230°",
+      "40°"
+    ],
+    "explain": "140° − 90° = 50°."
+  },
+  "LS4-03-S09": {
+    "q": "A direction pointer has turned 55 degrees. How much farther must it turn in the same direction to reach 90 degrees?",
+    "a": [
+      "35°",
+      "125°",
+      "145°"
+    ],
+    "explain": "90° − 55° = 35°."
+  },
+  "LS4-03-S10": {
+    "q": "Three adjacent angles on a straight line add to 180 degrees. The first is 45 degrees, and the second is twice the first. What is the third angle?",
+    "a": [
+      "90°",
+      "135°",
+      "45°"
+    ],
+    "explain": "The second angle is 90°; the third is 180° − 45° − 90° = 45°."
+  },
+  "LS4-03-S11": {
+    "q": "Two rays form a 33-degree angle. What type of angle is it?",
+    "a": [
+      "Obtuse angle",
+      "Right angle",
+      "Acute angle"
+    ],
+    "explain": "33° is less than 90°, so it is acute."
+  },
+  "LS4-03-S12": {
+    "q": "An angle between two rays measures 149 degrees. What type of angle is it?",
+    "a": [
+      "Obtuse angle",
+      "Acute angle",
+      "Straight angle"
+    ],
+    "explain": "149° is between 90° and 180°, so it is obtuse."
+  },
+  "LS4-03-S13": {
+    "q": "A model pointer rotates 30 degrees and then another 65 degrees in the same direction. By how many degrees does the total rotation exceed a right angle?",
+    "a": [
+      "5°",
+      "25°",
+      "95°"
+    ],
+    "explain": "30° + 65° = 95°; 95° − 90° = 5°."
+  },
+  "LS4-03-S14": {
+    "q": "An angle measures 125 degrees. How many degrees larger is it than a right angle?",
+    "a": [
+      "35°",
+      "45°",
+      "25°"
+    ],
+    "explain": "125° − 90° = 35°."
+  },
+  "LS4-03-S15": {
+    "q": "A fan blade rotates through 160 degrees. How many degrees greater is this than 90 degrees?",
+    "a": [
+      "60°",
+      "80°",
+      "70°"
+    ],
+    "explain": "160° − 90° = 70°."
+  },
+  "LS4-03-S16": {
+    "q": "A model door opens to 120 degrees, then closes by 35 degrees. What type of angle is its new opening?",
+    "a": [
+      "Right angle",
+      "Obtuse angle",
+      "Acute angle"
+    ],
+    "explain": "120° − 35° = 85°, an acute angle."
+  },
+  "LS4-03-S17": {
+    "q": "Two rays form a 46-degree angle. What type of angle is it?",
+    "a": [
+      "Right angle",
+      "Acute angle",
+      "Obtuse angle"
+    ],
+    "explain": "46° is less than 90°, so it is acute."
+  },
+  "LS4-03-S18": {
+    "q": "A learning card shows an angle of 121 degrees. What type of angle is it?",
+    "a": [
+      "Obtuse angle",
+      "Acute angle",
+      "Straight angle"
+    ],
+    "explain": "121° is between 90° and 180°, so it is obtuse."
+  },
+  "LS4-03-S19": {
+    "q": "Three adjacent angles add to 180 degrees. The first two are 70 and 35 degrees. What is the third angle?",
+    "a": [
+      "110°",
+      "75°",
+      "105°"
+    ],
+    "explain": "180° − 70° − 35° = 75°."
+  },
+  "LS4-03-S20": {
+    "q": "A model pointer turns through 110 degrees. How many degrees larger is this than a right angle?",
+    "a": [
+      "10°",
+      "30°",
+      "20°"
+    ],
+    "explain": "110° − 90° = 20°."
+  },
+  "LS4-03-S21": {
+    "q": "An angle measures 155 degrees. How many degrees greater is it than 90 degrees?",
+    "a": [
+      "55°",
+      "65°",
+      "45°"
+    ],
+    "explain": "155° − 90° = 65°."
+  },
+  "LS4-03-S22": {
+    "q": "A pointer turns 75 degrees and then another 40 degrees in the same direction. How much more must it turn to reach a total of 180 degrees?",
+    "a": [
+      "25°",
+      "115°",
+      "65°"
+    ],
+    "explain": "75° + 40° = 115°; 180° − 115° = 65°."
+  },
+  "LS4-03-S23": {
+    "q": "Two rays form a 59-degree angle. What type of angle is it?",
+    "a": [
+      "Right angle",
+      "Acute angle",
+      "Obtuse angle"
+    ],
+    "explain": "59° is less than 90°, so it is acute."
+  },
+  "LS4-03-S24": {
+    "q": "Two rays form a 163-degree angle. What type of angle is it?",
+    "a": [
+      "Obtuse angle",
+      "Acute angle",
+      "Straight angle"
+    ],
+    "explain": "163° is between 90° and 180°, so it is obtuse."
+  },
+  "LS4-03-S25": {
+    "q": "Two adjacent supplementary angles add to 180 degrees. If the first is 30 degrees, what is the second?",
+    "a": [
+      "210°",
+      "150°",
+      "60°"
+    ],
+    "explain": "180° − 30° = 150°."
+  },
+  "LS4-03-S26": {
+    "q": "A pointer has turned 35 degrees. How much farther must it turn in the same direction to reach 90 degrees?",
+    "a": [
+      "45°",
+      "65°",
+      "55°"
+    ],
+    "explain": "90° − 35° = 55°."
+  },
+  "LS4-03-S27": {
+    "q": "A direction pointer has turned 62 degrees. How much farther must it turn to reach a right angle?",
+    "a": [
+      "18°",
+      "28°",
+      "38°"
+    ],
+    "explain": "90° − 62° = 28°."
+  },
+  "LS4-03-S28": {
+    "q": "Two adjacent supplementary angles total 180 degrees. If angle A is 90 degrees, what is angle B?",
+    "a": [
+      "270°",
+      "90°",
+      "0°"
+    ],
+    "explain": "Supplementary adjacent angles sum to 180°; 180° − 90° = 90°."
+  },
+  "LS4-03-S29": {
+    "q": "Two rays form a 72-degree angle. What type of angle is it?",
+    "a": [
+      "Obtuse angle",
+      "Right angle",
+      "Acute angle"
+    ],
+    "explain": "72° is less than 90°, so it is acute."
+  },
+  "LS4-03-S30": {
+    "q": "Two rays form a 135-degree angle. What type of angle is it?",
+    "a": [
+      "Obtuse angle",
+      "Acute angle",
+      "Straight angle"
+    ],
+    "explain": "135° is between 90° and 180°, so it is obtuse."
+  },
+  "LS4-04-S01": {
+    "q": "In a lesson about Lang Son star anise, six groups each make eight paper star-anise flowers. How many paper star-anise flowers do they make altogether?",
+    "a": [
+      "40 paper star-anise flowers",
+      "48 paper star-anise flowers",
+      "56 paper star-anise flowers"
+    ],
+    "explain": "Six groups make eight paper star-anise flowers each: 6 × 8 = 48 paper star-anise flowers."
+  },
+  "LS4-04-S02": {
+    "q": "There are 72 sample bags of dried star anise, shared equally among eight boxes. How many bags are in each box?",
+    "a": [
+      "8 bags",
+      "9 bags",
+      "10 bags"
+    ],
+    "explain": "72 ÷ 8 = 9 bags per box."
+  },
+  "LS4-04-S03": {
+    "q": "A group makes 125 information cards about star anise, then 35 more. How many cards are there?",
+    "a": [
+      "170 cards",
+      "150 cards",
+      "160 cards"
+    ],
+    "explain": "125 + 35 = 160 cards."
+  },
+  "LS4-04-S04": {
+    "q": "A display area prepares 240 stickers and uses 65. How many stickers remain?",
+    "a": [
+      "175 labels",
+      "185 labels",
+      "165 labels"
+    ],
+    "explain": "240 − 65 = 175 labels."
+  },
+  "LS4-04-S05": {
+    "q": "A packing model has seven baskets with 12 packets of star anise each. How many packets are there altogether?",
+    "a": [
+      "74 packs",
+      "84 packs",
+      "94 packs"
+    ],
+    "explain": "7 × 12 = 84 packs."
+  },
+  "LS4-04-S06": {
+    "q": "A collection point has 345 bags of dried star anise and sends away 50. How many bags remain?",
+    "a": [
+      "245 bags",
+      "295 bags",
+      "345 bags"
+    ],
+    "explain": "345 − 50 = 295 bags."
+  },
+  "LS4-04-S07": {
+    "q": "Five boxes contain 14 bundles of star anise each. How many bundles are there altogether?",
+    "a": [
+      "75 bundles",
+      "65 bundles",
+      "70 bundles"
+    ],
+    "explain": "14 × 5 = 70 bundles."
+  },
+  "LS4-04-S08": {
+    "q": "A stall has 95 packets of dried star anise, shared equally among five boxes. How many packets go in each box?",
+    "a": [
+      "24 packets",
+      "14 packets",
+      "19 packets"
+    ],
+    "explain": "95 ÷ 5 = 19 packs per box."
+  },
+  "LS4-04-S09": {
+    "q": "A packing point has 168 boxes of star anise and receives 59 more. How many boxes are there now?",
+    "a": [
+      "168 boxes",
+      "227 boxes",
+      "286 boxes"
+    ],
+    "explain": "168 + 59 = 227 boxes."
+  },
+  "LS4-04-S10": {
+    "q": "A processing site has 365 trays of drying star anise and moves away 58. How many trays remain?",
+    "a": [
+      "307 trays",
+      "365 trays",
+      "249 trays"
+    ],
+    "explain": "365 − 58 = 307 trays."
+  },
+  "LS4-04-S11": {
+    "q": "There are four boxes holding ten bags of star anise each, plus 25 loose bags. How many bags are there in all?",
+    "a": [
+      "40 bags",
+      "75 bags",
+      "65 bags"
+    ],
+    "explain": "4 × 10 + 25 = 65 bags."
+  },
+  "LS4-04-S12": {
+    "q": "There are 92 bundles of star anise shared equally among four boxes. Seven bundles are removed from each box for display. How many remain in each box?",
+    "a": [
+      "23 bundles",
+      "30 bundles",
+      "16 bundles"
+    ],
+    "explain": "92 ÷ 4 − 7 = 16 bundles per box."
+  },
+  "LS4-04-S13": {
+    "q": "A simulated activity prepares 192 packets of star anise and adds 48 more, then shares them equally among six booths. How many packets does each booth receive?",
+    "a": [
+      "32 packs",
+      "48 packs",
+      "40 packs"
+    ],
+    "explain": "(192 + 48) ÷ 6 = 40 packs per stall."
+  },
+  "LS4-04-S14": {
+    "q": "A store has 385 boxes of star anise, sends away 65 and divides the rest evenly among eight large containers. How many boxes go in each container?",
+    "a": [
+      "48 boxes",
+      "56 boxes",
+      "40 boxes"
+    ],
+    "explain": "(385 − 65) ÷ 8 = 40 boxes per container."
+  },
+  "LS4-04-S15": {
+    "q": "A processing point receives 135 kg of star anise in the morning and 165 kg in the afternoon. If it is packed equally into six sacks, how many kilograms are in each sack?",
+    "a": [
+      "50 kg",
+      "45 kg",
+      "60 kg"
+    ],
+    "explain": "(135 + 165) ÷ 6 = 50 kg per sack."
+  },
+  "LS4-04-S16": {
+    "q": "Three groups prepare 48 bags of star anise each. They set aside 24 display samples and divide the rest equally among six containers. How many bags are in each container?",
+    "a": [
+      "20 bags",
+      "24 bags",
+      "28 bags"
+    ],
+    "explain": "(3 × 48 − 24) ÷ 6 = 20 bags per box."
+  },
+  "LS4-04-S17": {
+    "q": "The first truck carries four quintals of dried star anise, and the second carries 250 kg. How many kilograms do they carry in all?",
+    "a": [
+      "254 kg",
+      "290 kg",
+      "650 kg"
+    ],
+    "explain": "4 quintals = 400 kg; 400 + 250 = 650 kg."
+  },
+  "LS4-04-S18": {
+    "q": "Eight shelves hold 12 drying trays of star anise each. After 36 trays are moved away, how many remain?",
+    "a": [
+      "96 trays",
+      "72 trays",
+      "60 trays"
+    ],
+    "explain": "8 × 12 − 36 = 60 trays."
+  },
+  "LS4-04-S19": {
+    "q": "A store holds 360 kg of star anise. It sends away four sacks of 45 kg each, then shares the rest equally among six groups. How many kilograms does each group get?",
+    "a": [
+      "45 kg",
+      "60 kg",
+      "30 kg"
+    ],
+    "explain": "(360 − 4 × 45) ÷ 6 = 30 kg per group."
+  },
+  "LS4-04-S20": {
+    "q": "A facility has 240 packets of star anise and packs eight boxes of 15 packets each. The remaining packets are shared equally among six large bags. How many packets are in each bag?",
+    "a": [
+      "40 packs",
+      "15 packs",
+      "20 packs"
+    ],
+    "explain": "(240 − 8 × 15) ÷ 6 = 20 packs per large bag."
+  },
+  "LS4-04-S21": {
+    "q": "A processing facility produces 35 kg of star anise each day for four days and already has 60 kg in storage. If all of it is packed into five large sacks, how many kilograms are in each sack?",
+    "a": [
+      "40 kg",
+      "28 kg",
+      "52 kg"
+    ],
+    "explain": "(35 × 4 + 60) ÷ 5 = 40 kg per large sack."
+  },
+  "LS4-04-S22": {
+    "q": "Three groups make 72 model boxes of star anise each. They keep 48 boxes for display and divide the rest equally among six stalls. How many boxes does each stall receive?",
+    "a": [
+      "28 boxes",
+      "36 boxes",
+      "24 boxes"
+    ],
+    "explain": "(3 × 72 − 48) ÷ 6 = 28 boxes per stall."
+  },
+  "LS4-04-S23": {
+    "q": "A collection point has 150 kg of star anise and receives another two quintals. If it is shared equally among seven large sacks, how many kilograms are in each sack?",
+    "a": [
+      "50 kg",
+      "35 kg",
+      "70 kg"
+    ],
+    "explain": "(150 + 200) ÷ 7 = 50 kg per sack."
+  },
+  "LS4-04-S24": {
+    "q": "In a simulated problem, there are six containers of 18 kg of star anise each, and another 72 kg arrive. How many 9-kg bags are needed for all of it?",
+    "a": [
+      "12 bags",
+      "18 bags",
+      "20 bags"
+    ],
+    "explain": "(6 × 18 + 72) ÷ 9 = 20 bags."
+  },
+  "LS4-04-S25": {
+    "q": "A store has two quintals and six Vietnamese 10-kilogram units of star anise and ships 80 kg. If the rest is packed into 5-kg packets, how many packets can be made?",
+    "a": [
+      "52 packs",
+      "28 packs",
+      "36 packs"
+    ],
+    "explain": "(200 + 60 − 80) ÷ 5 = 36 packs."
+  },
+  "LS4-05-S01": {
+    "q": "At a display of Trang Dinh black grass jelly, four tables each hold nine sample packets. How many packets are there altogether?",
+    "a": [
+      "32 packs",
+      "36 packs",
+      "40 packs"
+    ],
+    "explain": "4 × 9 = 36 packs."
+  },
+  "LS4-05-S02": {
+    "q": "A batch of 75 Bac Son mandarins is shared equally among five baskets. How many fruits are in each basket?",
+    "a": [
+      "10 fruits",
+      "15 fruits",
+      "20 fruits"
+    ],
+    "explain": "75 ÷ 5 = 15 mandarins per basket."
+  },
+  "LS4-05-S03": {
+    "q": "A class prepares 136 information leaflets about local produce and adds 24 more. How many leaflets are there?",
+    "a": [
+      "170 sheets",
+      "150 sheets",
+      "160 sheets"
+    ],
+    "explain": "136 + 24 = 160 sheets."
+  },
+  "LS4-05-S04": {
+    "q": "A simulated local fair has 320 tickets and distributes 85. How many tickets remain?",
+    "a": [
+      "235 tickets",
+      "245 tickets",
+      "225 tickets"
+    ],
+    "explain": "320 − 85 = 235 tickets."
+  },
+  "LS4-05-S05": {
+    "q": "Six display shelves hold 14 local gift boxes each. How many gift boxes are there altogether?",
+    "a": [
+      "74 boxes",
+      "84 boxes",
+      "94 boxes"
+    ],
+    "explain": "6 × 14 = 84 gift boxes."
+  },
+  "LS4-05-S06": {
+    "q": "There are 126 packets of black grass jelly in a store, shared equally among nine boxes. How many packets are in each box?",
+    "a": [
+      "14 packets",
+      "23 packets",
+      "5 packets"
+    ],
+    "explain": "126 ÷ 9 = 14 packs per container."
+  },
+  "LS4-05-S07": {
+    "q": "Lan's team picks 164 mandarins, then receives another 34 from a nearby orchard. How many mandarins does the team have in total?",
+    "a": [
+      "232 mandarins",
+      "164 mandarins",
+      "198 mandarins"
+    ],
+    "explain": "164 + 34 = 198 mandarins."
+  },
+  "LS4-05-S08": {
+    "q": "A produce collection point has 302 packed baskets and sends away 46. How many baskets remain?",
+    "a": [
+      "210 baskets",
+      "256 baskets",
+      "302 baskets"
+    ],
+    "explain": "302 − 46 = 256 baskets."
+  },
+  "LS4-05-S09": {
+    "q": "Seven cartons of local gifts contain 14 gift boxes each. How many gift boxes are there altogether?",
+    "a": [
+      "98 gift boxes",
+      "105 gift boxes",
+      "91 gift boxes"
+    ],
+    "explain": "14 × 7 = 98 gift boxes."
+  },
+  "LS4-05-S10": {
+    "q": "There are 126 bags of mandarins shared equally among seven large containers. How many bags go in each container?",
+    "a": [
+      "11 bags",
+      "18 bags",
+      "25 bags"
+    ],
+    "explain": "126 ÷ 7 = 18 bags per container."
+  },
+  "LS4-05-S11": {
+    "q": "A black grass jelly stall has eight boxes with six packets in each. After selling 11 packets, how many are left?",
+    "a": [
+      "48 packs",
+      "43 packs",
+      "37 packs"
+    ],
+    "explain": "8 × 6 − 11 = 37 packs."
+  },
+  "LS4-05-S12": {
+    "q": "Five baskets contain 24 mandarins each. All the fruit is shared equally into six portions. How many mandarins are in each portion?",
+    "a": [
+      "24 fruits",
+      "30 fruits",
+      "20 fruits"
+    ],
+    "explain": "5 × 24 ÷ 6 = 20 mandarins per portion."
+  },
+  "LS4-05-S13": {
+    "q": "A simulated produce problem has nine baskets of vegetables with six bunches each, plus 18 more bunches. How many bunches are there altogether?",
+    "a": [
+      "81 bundles",
+      "72 bundles",
+      "54 bundles"
+    ],
+    "explain": "9 × 6 + 18 = 72 bundles."
+  },
+  "LS4-05-S14": {
+    "q": "There are 140 local gift boxes; 20 are kept as samples. The rest are divided evenly among four stalls. How many boxes does each stall get?",
+    "a": [
+      "35 boxes",
+      "40 boxes",
+      "30 boxes"
+    ],
+    "explain": "(140 − 20) ÷ 4 = 30 boxes per stall."
+  },
+  "LS4-05-S15": {
+    "q": "Stall A has two cartons with 24 bags of mandarins each. Stall B has three cartons with 18 bags each. How many bags do both stalls have in total?",
+    "a": [
+      "126 bags",
+      "102 bags",
+      "90 bags"
+    ],
+    "explain": "2 × 24 + 3 × 18 = 102 bags."
+  },
+  "LS4-05-S16": {
+    "q": "A black grass jelly stall sells 180 packets in the morning and 35 fewer in the afternoon. How many packets are sold that day?",
+    "a": [
+      "145 packs",
+      "360 packs",
+      "325 packs"
+    ],
+    "explain": "The afternoon total is 180 − 35 = 145; the whole-day total is 180 + 145 = 325 packs."
+  },
+  "LS4-05-S17": {
+    "q": "Eight baskets contain 16 mandarins each. After 48 mandarins are sent away, how many are left?",
+    "a": [
+      "96 fruits",
+      "80 fruits",
+      "128 fruits"
+    ],
+    "explain": "8 × 16 − 48 = 80 mandarins."
+  },
+  "LS4-05-S18": {
+    "q": "Three display tables each hold 25 gift boxes, then 45 more boxes are added. If all are divided equally among six shelves, how many boxes are on each shelf?",
+    "a": [
+      "20 boxes",
+      "15 boxes",
+      "30 boxes"
+    ],
+    "explain": "(3 × 25 + 45) ÷ 6 = 20 boxes per shelf."
+  },
+  "LS4-05-S19": {
+    "q": "A simulated fair has six stalls, each with 24 bags of mandarins. After giving away 18 bags, the organisers share the rest equally among nine gift baskets. How many bags go in each basket?",
+    "a": [
+      "16 bags",
+      "18 bags",
+      "14 bags"
+    ],
+    "explain": "(6 × 24 − 18) ÷ 9 = 14 bags per basket."
+  },
+  "LS4-05-S20": {
+    "q": "Two teams pack 48 and 72 packets of black grass jelly. Each box holds eight packets and has a hypothetical price of 30,000 VND. If all boxes are sold, how much money is collected?",
+    "a": [
+      "360,000 VND",
+      "480,000 VND",
+      "450,000 VND"
+    ],
+    "explain": "48 + 72 = 120 packs, or 15 boxes; 15 × 30,000 = 450,000 VND."
+  },
+  "LS4-05-S21": {
+    "q": "A produce collection point has five cartons of mandarins weighing 24 kg each and receives three more quintals the next day. If everything is shared into seven large sacks, how many kilograms are in each sack?",
+    "a": [
+      "48 kg",
+      "70 kg",
+      "60 kg"
+    ],
+    "explain": "(5 × 24 + 300) ÷ 7 = 60 kg per sack."
+  },
+  "LS4-05-S22": {
+    "q": "A stall sells 28 bags of mandarins each day for the first five days. On the sixth day it sells 12 more bags than on each of those first five days. How many bags does it sell in all six days?",
+    "a": [
+      "152 bags",
+      "180 bags",
+      "168 bags"
+    ],
+    "explain": "The first five days total 5 × 28 = 140 bags. On day six the stall sells 28 + 12 = 40 bags. The six-day total is 180 bags."
+  },
+  "LS4-05-S23": {
+    "q": "There are 240 gift packets shared equally among eight boxes. After three full boxes are sent away, how many packets remain?",
+    "a": [
+      "150 packs",
+      "90 packs",
+      "210 packs"
+    ],
+    "explain": "Each container holds 240 ÷ 8 = 30 packs; 240 − 3 × 30 = 150 packs."
+  },
+  "LS4-05-S24": {
+    "q": "A simulated fair has 12 baskets with 15 mandarins in each. After 96 are sold, the rest are shared equally among seven baskets. How many fruits go in each basket?",
+    "a": [
+      "12 fruits",
+      "15 fruits",
+      "18 fruits"
+    ],
+    "explain": "(12 × 15 − 96) ÷ 7 = 12 mandarins per basket."
+  },
+  "LS4-05-S25": {
+    "q": "A store has 240 gift boxes. Four truck trips carry 35 boxes each. The remaining boxes are shared equally among five parcels. How many boxes are in each parcel?",
+    "a": [
+      "28 boxes",
+      "35 boxes",
+      "20 boxes"
+    ],
+    "explain": "(240 − 4 × 35) ÷ 5 = 20 boxes per package."
+  }
+}
